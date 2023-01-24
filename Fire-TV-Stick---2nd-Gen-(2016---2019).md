@@ -1,9 +1,9 @@
 ## Current Support Overview
-| Check              | Status | Last Update                                                                    | Related Info |
-| ------------------ |  ----  | -----------------------------------------------------------------------------  | ------------ |
-| Firemote Support   | Pending| Jan 24 2023                                                                    | @PRProd      |
-| Author Verified    | Yes    | Jan 24 2023                                                                    | @PRProd      |
-| Community Verified | N/A    |                                                                                |              |
+| Check              | Status | Last Update                                                                       | Related Info |
+| ------------------ |  ----  | --------------------------------------------------------------------------------  | ------------ |
+| Firemote Support   | Yes    | Jan 24 2023 [v1.10.2](https://github.com/PRProd/HA-Firemote/releases/tag/v1.10.2) | @PRProd      |
+| Author Verified    | Yes    | Jan 24 2023 [v1.10.2](https://github.com/PRProd/HA-Firemote/releases/tag/v1.10.2) | @PRProd      |
+| Community Verified | N/A    |                                                                                   |              |
 
 ***
 
@@ -28,4 +28,5 @@
 
 ## Firemote device specific settings and button overrides
  * **Default Event Setting:** event4
+ * **Power:** media_player.turn_on or media_player.turn_off depending on power state
 
