@@ -3,7 +3,7 @@
 | ------------------ |  ------  | -------------------------------------------------------------------------------- | ------------ |
 | Firemote Support   |          |                                                                                  |              |
 | Author Verified    |          |                                                                                  |              |
-| Community Verified |          |  #29 - Request from [@raymatos](https://github.com/raymatos)                     | [@raymatos](https://github.com/raymatos)    |
+| Community Verified |          |  [#29](https://github.com/PRProd/HA-Firemote/issues/29) - Request from [@raymatos](https://github.com/raymatos)                     | [@raymatos](https://github.com/raymatos)    |
 
 ***
 
@@ -12,6 +12,7 @@
 
 
 ## Device Interrogation
+Provided by community member [@raymatos](https://github.com/raymatos) in [issue #29](https://github.com/PRProd/HA-Firemote/issues/29)
 | Name                       | Path               | Description                 |
 | -------------------------- | ------------------ | --------------------------- |
 | aml_keypad                 | /dev/input/event0  |                             |
