@@ -15,7 +15,7 @@ It is possible to execute this command through the Home Assistant UI in just a f
 1. Choose your entity (the one you sent the command to)
 1. Copy and paste the "Attributes" data under the heading "adb_response:" into your app request issue submission
 
-For example, when the YouTube app is open, following these steps will provide this useful output (or similar)
+For example, when the Netflix app is open, following these steps will provide this useful output (or similar)
 
 > adb_response: mSurface=Surface(name=)/@0x96250e2<br>
 >  mSurface=Surface(name=com.netflix.ninja/com.netflix.ninja.MainActivity)/@0x7802d27<br>
