@@ -1,5 +1,6 @@
 # HA Firemote - Wiki Home
 
+
 | ![Fire TV Remote Style 5](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF5.png) | ![Fire TV Remote Style 4](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF4.png) | ![Fire TV Remote Style 3](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF3.png) | ![Fire TV Remote Style 2](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF2.png) | ![Fire TV Remote Style 1](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF1.png) |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 
@@ -43,8 +44,8 @@ Which Xiaomi Mi device do I own?
 ## OR Install Manually
 1. [Turn on ADB Debugging](https://www.youtube.com/watch?v=40iVXrTWcPU) on your Amazon device
 1. Set up the Home Assistant [Android TV Integration](https://www.home-assistant.io/integrations/androidtv/) and connect it to your Amazon Fire Device
-1. Download a copy of [HA-Firemote.js](https://github.com/PRProd/HA-Firemote/blob/main/HA-Firemote.js) and place it in your Home Assistant /config/www directory
-1. [Register this file as a new resource](https://developers.home-assistant.io/docs/frontend/custom-ui/registering-resources/)
+1. Download the contents of the [dist/](https://github.com/PRProd/HA-Firemote/blob/main/dist/) directory, and place it in your Home Assistant /config/www directory
+1. [Register the HA-Firemote.js file that you just installed as a new resource](https://developers.home-assistant.io/docs/frontend/custom-ui/registering-resources/)
 
 <br>
 <br>
@@ -92,8 +93,8 @@ Options:
 | device_family | string | yes      | amazon-fire<br>nvidia-shield<br>xiaomi                        | Manufacturer Family                    |
 | device_type   | string | yes      | [fire_tv_toshiba_v35](https://github.com/PRProd/HA-Firemote/wiki/Smart-TV---Toshiba-V35-Series-LED-FHD-HD---Fire-TV-(2021)) <br> [fire_tv_4_series](https://github.com/PRProd/HA-Firemote/wiki/Smart-TV---Fire-TV-4-Series-(2021)) <br> [fire_tv_cube_third_gen](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Cube---3rd-Gen-(2022)) <br> [fire_tv_cube_second_gen](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Cube---2nd-Gen-(2019)) <br> [fire_tv_cube_first_gen](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Cube---1st-Gen-(2018)) <br> [fire_tv_stick_4k_max](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick-4K-Max---1st-Gen-(2021)) <br> [fire_tv_3rd_gen](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick---3rd-Gen-(2020)) <br> [fire_tv_stick_lite](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick-Lite---1st-Gen-(2020)) <br> [fire_stick_4k](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick-4K---1st-Gen-(2018)) <br> [fire_stick_second_gen](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick---2nd-Gen-(2016---2019)) <br> [fire_stick_first_gen](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick-1st-Gen-(2014)) <br> shield-tv-2017 <br> shield-tv-pro-2017 <br> shield-tv-2019 <br> shield-tv-pro-2019 <br> mi-box-s | The type of device you are controlling<br>[Which devices are supported?](https://github.com/PRProd/HA-Firemote/wiki/Existing-Amazon-Devices---Support-Chart)<br>[Which device do I own?](https://developer.amazon.com/docs/fire-tv/device-specifications.html) |
 | compatibility_mode | string | no | default <br> strong <br> event0 <br> event1 <br> event2 <br> event3 <br> event4 <br> event5 <br> event6 <br> event7 <br> event8 <br> event9 <br> event10 <br> event11 <br> event12 <br> event13 | Adjust this value only if your buttons are completely unresponsive<br>[FAQ Available for additional help](https://github.com/PRProd/HA-Firemote#faq) |
-|defaultRemoteStyle_override | string | no | AF1 <br> AF2 <br> AF3 <br> AF4 <br> AF5 <br> NS1 <br> NS2 <br> XM2 | Optionally select a style of remote different from the one that shipped with your device |
-| app_launch_1<br>app_launch_2<br>app_launch_3<br>app_launch_4<br>app_launch_5<br>app_launch_6<br>app_launch_7<br>app_launch_8<br>app_launch_9<br>app_launch_10 | string | no | [ See App Launch Button Customization section for options](#app-launch-button-customization) | Quick launch apps customization |
+|defaultRemoteStyle_override | string | no | AF1 <br> AF2 <br> AF3 <br> AF4 <br> AF5 <br> NS1 <br> NS2 <br> XM2 <br> AL1 <br> AL2 | Optionally select a style of remote different from the one that shipped with your device |
+| app_launch_1<br>app_launch_2<br>app_launch_3<br>app_launch_4<br>app_launch_5<br>etc... | string | no | [ See App Launch Button Customization section for options](#app-launch-button-customization) | Quick launch apps customization |
 |hdmi_1<br>hdmi_2<br>hdmi_3</br>hdmi_4| string | no | Personalized name for this HDMI input | The name entered here will appear on the button (truncated to 8 characters to fit)|
 | scale       | integer| no       | Any positive number                                           | Change the size of this card by percentage. The default size is 100 |
 | button_overrides | object | no | Button name and HA script name are required.| Details are in the Button Overrides section of the [README.md](https://github.com/PRProd/HA-Firemote/edit/main/README.md#button-overrides) file |
@@ -119,10 +120,13 @@ Options:
 | cnn                     | CNN                     | ✓                   | ✓                     | ✓                 |
 | crave-tv                | Crave TV (CA)           | ✓                   |                       |                   |
 | cyberghost              | CyberGhost VPN          | ✓                   | ✓                     | ✓                 |
+| dazn                    | DAZN                    | ✓                   | ✓                     | ✓                 |
 | directv-stream          | DIRECTV stream          | ✓                   | ✓                     | ✓                 |
 | disney-plus             | Disney +                | ✓                   | ✓                     | ✓                 |
+| ds-video                | DS Video                | ✓                   | ✓                     | ✓                 |
 | emby                    | Emby                    | ✓                   | ✓                     | ✓                 |
 | espn                    | ESPN                    | ✓                   | ✓                     | ✓                 |
+| firetv-store            | FireTV Store            | ✓                   |                       |                   |
 | freevee                 | freevee                 | ✓                   | ✓                     | ✓                 |
 | google-play-store       | Google Play Store       |                     | ✓                     | ✓                 |
 | hbo-max                 | HBO Max                 | ✓                   | ✓                     | ✓                 |
@@ -137,10 +141,12 @@ Options:
 | nordvpn                 | Nord VPN                | ✓                   | ✓                     | ✓                 |
 | now-tv                  | Now TV                  | ✓                   |                       |                   |
 | npo                     | NPO (NL)                |                     | ✓                     | ✓                 |
+| ott-navigator           | OTT Navigator           | ✓                   | ✓                     | ✓                 |
 | oqee-by-free            | OQEE by Free (FR)       | ✓                   |                       |                   |
 | pandora                 | Pandora                 | ✓                   | ✓                     | ✓                 |
 | paramount-plus          | Paramount+              | ✓                   | ✓                     | ✓                 |
-| paramount-plus-de       | Paramount+ (DE)         | ✓                   | ✓                     | ✓                 |
+| paramount-plus-de       | Paramount+ (alt)        | ✓                   | ✓                     | ✓                 |
+| peacock                 | Peacock                 | ✓                   | ✓                     | ✓                 |
 | plex                    | Plex                    | ✓                   | ✓                     | ✓                 |
 | prime-video             | Prime Video             | ✓                   | ✓                     | ✓                 |
 | private-internet-access | Private Internet Access |                     | ✓                     | ✓                 |
@@ -149,6 +155,7 @@ Options:
 | showtime                | Showtime                | ✓                   | ✓                     | ✓                 |
 | sky-news                | Sky News                | ✓                   | ✓                     | ✓                 |
 | smart-tube-next         | Smart Tube Next         | ✓                   | ✓                     | ✓                 |
+| smart-tube-next-beta    | Smart Tube Next Beta    | ✓                   | ✓                     | ✓                 |
 | spotify                 | Spotify                 | ✓                   | ✓                     | ✓                 |
 | starz                   | Starz                   | ✓                   | ✓                     | ✓                 |
 | streamz                 | streamz (BE)            |                     | ✓                     | ✓                 |
