@@ -1,5 +1,4 @@
 # HA Firemote - Wiki Home
-
 | ![Fire TV Remote Style 6](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF6.png) | ![Fire TV Remote Style 5](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF5.png) | ![Fire TV Remote Style 4](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF4.png) | ![Fire TV Remote Style 3](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF3.png) 
 | ------------- | ------------- | ------------- | ------------- |
 
@@ -114,6 +113,7 @@ Custom app launch buttons are not limited to the few that came printed on your r
 Options:
 | Value for YAML File     | App / Physical Input    | Amazon Fire Support | NVIDIA Shield Support | Xiaomi Mi Support |
 | ----------------------- | ----------------------- | :-----------------: | :-------------------: | :---------------: |
+| abc-iview               | ABC iview (AU)          | ✓                   | ✓                     | ✓                 |
 | amc-plus                | AMC+                    | ✓                   | ✓                     | ✓                 |
 | app-opener              | App Opener              | ✓                   |                       |                   |
 | apple-tv                | Apple TV                | ✓                   | ✓                     | ✓                 |
@@ -136,14 +136,18 @@ Options:
 | hulu                    | Hulu                    | ✓                   | ✓                     |                   |
 | ipvanish                | IPVanish VPN            | ✓                   | ✓                     | ✓                 |
 | jellyfin                | Jellyfin                | ✓                   | ✓                     | ✓                 |
+| kayo                    | Kayo Sports (AU)        | ✓                   | ✓                     | ✓                 |
 | kodi                    | Kodi                    | ✓                   | ✓                     | ✓                 |
+| live-channels           | Live Channels           |                     | ✓                     | ✓                 |
 | magenta-tv              | Magenta TV              | ✓                   | ✓                     | ✓                 |
+| movistar-plus           | Movistar Plus+          | ✓                   | ✓                     | ✓                 |
 | myCanal                 | my CANAL                | ✓                   | ✓                     | ✓                 |
 | netflix                 | Netflix                 | ✓                   | ✓                     | ✓                 |
 | news                    | News by Fire TV         | ✓                   |                       |                   |
 | nordvpn                 | Nord VPN                | ✓                   | ✓                     | ✓                 |
 | now-tv                  | Now TV                  | ✓                   |                       |                   |
 | npo                     | NPO (NL)                |                     | ✓                     | ✓                 |
+| optus-sport             | Optus Sport (AU)        | ✓                   | ✓                     | ✓                 |
 | ott-navigator           | OTT Navigator           | ✓                   | ✓                     | ✓                 |
 | oqee-by-free            | OQEE by Free (FR)       | ✓                   |                       |                   |
 | pandora                 | Pandora                 | ✓                   | ✓                     | ✓                 |
@@ -154,12 +158,15 @@ Options:
 | prime-video             | Prime Video             | ✓                   | ✓                     | ✓                 |
 | private-internet-access | Private Internet Access |                     | ✓                     | ✓                 |
 | raiplay                 | RaiPlay (IT)            | ✓                   | ✓                     | ✓                 |
+| sbs-on-demand           | SBS On Demand (AU)      | ✓                   | ✓                     | ✓                 |
 | shophq                  | ShopHQ                  | ✓                   |                       |                   |
 | showtime                | Showtime                | ✓                   | ✓                     | ✓                 |
 | sky-news                | Sky News                | ✓                   | ✓                     | ✓                 |
+| sky-sport-now           | Sky Sport Now           | ✓                   | ✓                     | ✓                 |
 | smart-tube-next         | Smart Tube Next         | ✓                   | ✓                     | ✓                 |
 | smart-tube-next-beta    | Smart Tube Next Beta    | ✓                   | ✓                     | ✓                 |
 | spotify                 | Spotify                 | ✓                   | ✓                     | ✓                 |
+| stan                    | Stan (AU)               | ✓                   | ✓                     | ✓                 |
 | starz                   | Starz                   | ✓                   | ✓                     | ✓                 |
 | streamz                 | streamz (BE)            |                     | ✓                     | ✓                 |
 | stremio                 | Stremio                 | ✓                   | ✓                     | ✓                 |
@@ -177,6 +184,7 @@ Options:
 | vrt-max                 | VRT MAX (BE)            |                     | ✓                     | ✓                 |
 | vlc                     | VLC                     |                     | ✓                     | ✓                 |
 | waipuTV                 | Waipu TV (DE)           | ✓                   |                       |                   |
+| xciptv-player           | XCIPTV Player           | ✓                   | ✓                     | ✓                 |
 | xfinityStream           | Xfinity Stream          | ✓                   | ✓                     |                   |
 | youtube                 | YouTube                 | ✓                   | ✓                     | ✓                 |
 | youtubekids             | YouTube Kids            | ✓                   | ✓                     | ✓                 |
