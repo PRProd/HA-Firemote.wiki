@@ -1,13 +1,14 @@
 ## Details for App Requests
-One of the most helpful ways to fast track a new app shortcut request is to provide some additional technical details by running one ADB command.
+One of the most helpful ways to fast track a new app shortcut request is to provide some additional technical details by running this one ADB command: 
+```
+adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp|mInputMethodTarget|mSurface'
+```
 
-ADB command: `adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp|mInputMethodTarget|mSurface'`
-
-It is possible to execute this command through the Home Assistant UI in just a few steps:
+#### You can do this through the Home Assistant UI by following these steps:
 1. Open the app on your Android device **FIRST**
 1. In Home Assistant, Open Developer Tools
 1. Click the Services Tab
-1. Select "Android TV: ADB Command" service
+1. Select "Android Debug Bridge: ADB command" service
 1. Choose your device by clicking on the entity button
 1. Enter `adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp|mInputMethodTarget|mSurface'` into the command field
 1. Click the CALL SERVICE button
@@ -33,7 +34,7 @@ ADB command: `adb shell dumpsys input`
 It is possible to execute this command through the Home Assistant UI in just a few steps:
 1. Open Developer Tools
 1. Click the Services Tab
-1. Select "Android TV: ADB Command" service
+1. Select "Android Debug Bridge: ADB command" service
 1. Choose your device by clicking on the entity button
 1. Enter `adb shell dumpsys input` into the command field
 1. Click the CALL SERVICE button
