@@ -29,7 +29,9 @@ For example, when the Netflix app is open, following these steps will provide th
 ## Device Interrogation for New Device Support
 In order to discover the best and fastest way for Home Assistant to communicate with an android device, we can send a simple adb command to the device and examine the output.
 
-ADB command: `adb shell dumpsys input`
+```
+adb shell dumpsys input
+```
 
 It is possible to execute this command through the Home Assistant UI in just a few steps:
 1. Open Developer Tools
