@@ -14,7 +14,14 @@ Learn more about CEC
 <br>
 
 ## Enabling CEC
-Depending on your Amazon Fire or Android TV device, the process for enabling CEC controls might differ.  Here are some step by step tutorials for an [Amazon FireTV](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#firetv-stick) device, a [Chromecast](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#chromecast) Device, and a [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#nvidia-shield) device.
+Depending on your Amazon Fire or Android TV device, the process for enabling CEC controls might differ. Here are some step by step tutorials to help you get started.
+
+Jump to:
+ - [Amazon FireTV](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#firetv-stick)
+ - [Chromecast](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#chromecast)
+ - [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#nvidia-shield)
+
+ At this time, there doesn't appear to be a way to use CEC controls for volume when operating a Xiaomi Android device.
 <br>
 <br>
 
