@@ -14,9 +14,10 @@ Learn more about CEC
 <br>
 
 ## Enabling CEC
-Depending on your Amazon Fire or Android TV device, the process for enabling CEC controls might differ.  Here are some real-world examples from equipment that I own:
+Depending on your Amazon Fire or Android TV device, the process for enabling CEC controls might differ.  Here are some step by step tutorials for an [Amazon FireTV](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#firetv-stick) device, a [Chromecast](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#chromecast) Device, and a [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#nvidia-shield) device.
 <br>
 <br>
+
 ### FireTV Stick
 From the home screen, navigate over to the gear icon
 ![Amazon FireTV Stick gear icon](https://github.com/PRProd/HA-Firemote/assets/25486599/b8dadb3c-bffe-4a1b-810b-7233d8eb5c08)
@@ -55,4 +56,17 @@ Inside the blue square, you can see the current configuration of your device.  I
 
 
 ### NVIDIA Shield
-(todo)
+From the home screen, navigate to the gear icon in the upper right hand corner and select it
+![NVIDIA Shield Gear Icon](https://github.com/PRProd/HA-Firemote/assets/25486599/d241dbfd-f167-447e-9460-b184ab37fc7b)
+
+Scroll down to Device Preferences, and select it
+![NVIDIA Shield Settings Menu](https://github.com/PRProd/HA-Firemote/assets/25486599/ea3cbf44-9a93-4191-9d37-3e5acad71f8a)
+
+In this menu, select Display & Sound
+![NVIDIA Shield Device Preferences](https://github.com/PRProd/HA-Firemote/assets/25486599/0c65a017-fd09-48e8-9991-f82a6c7a3503)
+
+Scroll down to find the HDMI-CEC Enable option.  Press the select button to toggle this setting on or off
+![NVIDIA Shield HDMI-CEC Enable](https://github.com/PRProd/HA-Firemote/assets/25486599/a8fa38ad-9cee-430e-a500-f3871eeef275)
+
+With this option enabled, CEC can be selected or de-selected for Power Control and Volume Control from this same menu
+![NVIDIA Shield CEC options](https://github.com/PRProd/HA-Firemote/assets/25486599/a03a4504-0bf5-4c03-ab1b-93d519b853de)
