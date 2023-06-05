@@ -17,6 +17,25 @@ Learn more about CEC
 Depending on your Amazon Fire or Android TV device, the process for enabling CEC controls might differ.  Here are some real-world examples from equipment that I own:
 <br>
 <br>
+### FireTV Stick
+From the home screen, navigate over to the gear icon
+![Amazon FireTV Stick gear icon](https://github.com/PRProd/HA-Firemote/assets/25486599/b8dadb3c-bffe-4a1b-810b-7233d8eb5c08)
+
+From here, press the down button, navigate over to Display & Sounds and select it
+![Amazon Fire TV Stick Settings menu](https://github.com/PRProd/HA-Firemote/assets/25486599/6bcf5b9f-4268-4dda-9ad1-ba1d121569c3)
+
+Scroll down to HDMI CEC Device Control.  Press the center button to toggle this on or off
+![Amazon Fire TV Stick CEC Control](https://github.com/PRProd/HA-Firemote/assets/25486599/3d518128-8707-491d-ae1f-c6b2fd8357e4)
+
+Optionally, to access some additional controls, press the back button to return to the settings menu.  From here navigate over to Equipment Control, and select it
+![Amazon Fire TV Stick Settings menu](https://github.com/PRProd/HA-Firemote/assets/25486599/b91d7470-d601-4ab0-9835-69ae9e02f9f3)
+
+Use the two menu options here to configure the CEC controls in a way that best fits your situation
+![Amazon Fire TV Stick Equipment Control](https://github.com/PRProd/HA-Firemote/assets/25486599/8b42cd31-62a3-4c50-866e-3ddeb1416d56)
+
+<br>
+<br>
+
 ### Chromecast
 From the home screen, navigate over to the gear icon
 ![Chromecast Select Gear Icon](https://github.com/PRProd/HA-Firemote/assets/25486599/a51eae65-87fc-4df6-9169-aaa34e86f7bd)
@@ -33,9 +52,7 @@ Next, select "Set up remote buttons"
 Inside the blue square, you can see the current configuration of your device.  In the example pictured above, CEC is selected which enables the Firemote to use your Chromecast to send CEC commands to other devices.
 <br>
 <br>
-### FireTV
-(todo)
-<br>
-<br>
+
+
 ### NVIDIA Shield
 (todo)
