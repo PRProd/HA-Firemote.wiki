@@ -2,10 +2,10 @@
 | ![Fire TV Remote Style 6](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF6.png) | ![Fire TV Remote Style 5](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF5.png) | ![Fire TV Remote Style 4](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF4.png) | ![Fire TV Remote Style 3](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF3.png) | ![Fire TV Remote Style 2](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF2.png)
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 
-| ![Fire TV Remote Style 1](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF1.png) | ![NVIDIA Shield Remote 2](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/NS2.png) | ![NVIDIA Shield Remote 1](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/NS1.png) | ![Xiaomi Mi Remote 2](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/XM2.png) | ![Chromecast Remote](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/chromecastRemote.png)
+| ![Fire TV Remote Style 1](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AF1.png) | ![NVIDIA Shield Remote 2](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/NS2.png) | ![NVIDIA Shield Remote 1](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/NS1.png) | ![Xiaomi Mi Remote 2](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/XM2.png) |  ![Chromecast Remote](https://github.com/PRProd/HA-Firemote/assets/25486599/36a14224-b46f-4d4c-97ec-b1217e99b272)
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 
-| ![App Launcher 1](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AL1.png) | ![App Launcher 2](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AL2.png)
+| ![App Launcher 1](https://github.com/PRProd/HA-Firemote/raw/main/Example%20Images/AL1.png) | ![App Launcher 2](https://github.com/PRProd/HA-Firemote/assets/25486599/9531fd5f-9003-41f1-bc05-a6d3962e346b)
 | ------------- | ------------- |
 
 <br>
@@ -64,7 +64,7 @@ Which Chromecast device do I own?
 1. If you are setting up something other than an Amazon Fire device, select the Associated Android TV Remote Entity that points to the same device as your Android Debug Bridge entity.  This step is not required, but it will greatly improve the speed and reliability of your Firemote card
 1. Make any other optional changes to your card, then click "SAVE"  Other options include changing the app launch buttons to apps that you use most often, or changing the style of your remote control to look like something completely different from what shipped with your device.  You can even add names and adjust the size of your Firemote card too!
 
-![UIConfig](https://github.com/PRProd/HA-Firemote/assets/25486599/8a144d25-c50d-4d56-9f12-913534ca3d40)
+![UIConfig](https://github.com/PRProd/HA-Firemote/assets/25486599/2fccafde-0267-4226-9775-ff803c5ecb86)
 
 <br>
 <br>
@@ -125,6 +125,8 @@ Options:
 | visible_name_text       | string | no      | Any text                                                         | Optional device label for your firemote|
 | name_position           | string | no      | hidden<br>bottom<br>top<br>                                      | Position for your optional device label|
 | visible_name_text_color | hex color value | no | Any hex color value e.g.: #ffffff                            | Optional text color for the device name label |
+| show_version_number     | bool   | no      | true<br>false                                                    | Optionally display the Firemote Version number on the card|
+| hide_button_highlights  | bool   | no      | true<br>false                                                    | Optionally hide the status higlighting decorations for the power, home, and play/pause buttons |
 
 <br>
 <br>
@@ -148,6 +150,7 @@ Options:
 | cosmote-tv              | COSMOTE TV              |              | ✓                  | ✓              | ✓              |
 | crave-tv                | Crave TV (CA)           | ✓            |                    |                |                |
 | crunchyroll             | Crunchyroll             | ✓            | ✓                  | ✓              | ✓              |
+| curiosity-stream        | Curiosity Stream        | ✓            | ✓                  | ✓              | ✓              |
 | cyberghost              | CyberGhost VPN          | ✓            | ✓                  | ✓              | ✓              |
 | dazn                    | DAZN                    | ✓            | ✓                  | ✓              | ✓              |
 | directv-stream          | DIRECTV stream          | ✓            | ✓                  | ✓              | ✓              |
@@ -158,12 +161,15 @@ Options:
 | eon-tv                  | EON TV                  |              | ✓                  | ✓              | ✓              |
 | ertflix                 | ERT FLIX                |              | ✓                  | ✓              | ✓              |
 | espn                    | ESPN                    | ✓            | ✓                  | ✓              | ✓              |
+| f-droid                 | F-Droid                 | ✓            | ✓                  | ✓              | ✓              |
 | f1-tv                   | F1 TV                   | ✓            | ✓                  | ✓              | ✓              |
 | firetv-store            | FireTV Store            | ✓            |                    |                |                |
 | freevee                 | freevee                 | ✓            | ✓                  | ✓              | ✓              |
+| gcn-plus                | GCN+                    | ✓            | ✓                  | ✓              | ✓              |
 | go-play                 | GOPLAY                  | ✓            | ✓                  | ✓              | ✓              |
 | google-play-store       | Google Play Store       |              | ✓                  | ✓              | ✓              |
-| hbo-max                 | HBO Max                 | ✓            | ✓                  | ✓              | ✓              |
+| hbo-max                 | Max                     | ✓            | ✓                  | ✓              | ✓              |
+| home-assistant          | Home Assistant          | ✓            |                    |                |                |
 | hulu                    | Hulu                    | ✓            | ✓                  | ✓              |                |
 | ipvanish                | IPVanish VPN            | ✓            | ✓                  | ✓              | ✓              |
 | israel-station          | Israel Station          | ✓            | ✓                  | ✓              | ✓              |
@@ -172,10 +178,15 @@ Options:
 | kodi                    | Kodi                    | ✓            | ✓                  | ✓              | ✓              |
 | live-channels           | Live Channels           |              | ✓                  | ✓              | ✓              |
 | magenta-tv              | Magenta TV              | ✓            |                    | ✓              | ✓              |
+| mediaset-infinity       | Mediaset Infinity       | ✓            | ✓                  | ✓              | ✓              |
+| mediaset-infinity-alt   | Mediaset Infinity (alt) | ✓            | ✓                  | ✓              | ✓              |
 | movistar-plus           | Movistar Plus+          | ✓            | ✓                  | ✓              | ✓              |
 | myCanal                 | my CANAL                | ✓            | ✓                  | ✓              | ✓              |
+| my-family-cinema        | My Family Cinema        | ✓            | ✓                  | ✓              | ✓              |
 | netflix                 | Netflix                 | ✓            | ✓                  | ✓              | ✓              |
+| nebula                  | Nebula                  | ✓            | ✓                  | ✓              | ✓              |
 | news                    | News by Fire TV         | ✓            |                    |                |                |
+| nlziet                  | NLZIET                  | ✓            | ✓                  | ✓              | ✓              |
 | nordvpn                 | Nord VPN                | ✓            | ✓                  | ✓              | ✓              |
 | now-tv                  | Now TV                  | ✓            |                    |                |                |
 | npo                     | NPO (NL)                |              | ✓                  | ✓              | ✓              |
@@ -190,7 +201,9 @@ Options:
 | prime-video             | Prime Video             | ✓            | ✓                  | ✓              | ✓              |
 | private-internet-access | Private Internet Access |              | ✓                  | ✓              | ✓              |
 | raiplay                 | RaiPlay (IT)            | ✓            | ✓                  | ✓              | ✓              |
+| redplay                 | RedPlay                 | ✓            | ✓                  | ✓              | ✓              |
 | sbs-on-demand           | SBS On Demand (AU)      | ✓            | ✓                  | ✓              | ✓              |
+| shaw-bluecurve-tv       | Shaw Bluecurve TV (CA)  | ✓            | ✓                  | ✓              | ✓              |
 | shophq                  | ShopHQ                  | ✓            |                    |                |                |
 | showtime                | Showtime                | ✓            | ✓                  | ✓              | ✓              |
 | sky-news                | Sky News                | ✓            | ✓                  | ✓              | ✓              |
@@ -206,12 +219,15 @@ Options:
 | stremio                 | Stremio                 | ✓            | ✓                  | ✓              | ✓              |
 | surfshark-vpn           | Surfshark VPN           | ✓            | ✓                  | ✓              | ✓              |
 | svt-play                | SVT Play                |              | ✓                  | ✓              | ✓              |
+| t2-tv                   | T-2 TV                  | ✓            | ✓                  | ✓              | ✓              |
 | telenet-tv              | Telenet TV (BE)         | ✓            | ✓                  | ✓              | ✓              |
 | tennis-channel          | Tennis Channel          | ✓            |                    |                |                |
 | threenow                | Three Now (NZ)          | ✓            | ✓                  | ✓              | ✓              |
+| tidal                   | Tidal                   | ✓            | ✓                  | ✓              | ✓              |
 | tivimate                | TiviMate IPTV Player    | ✓            | ✓                  | ✓              | ✓              |
 | tubi                    | tubi                    | ✓            | ✓                  | ✓              | ✓              |
 | tvnz-plus               | TVNZ+ (NZ)              | ✓            | ✓                  | ✓              | ✓              |
+| twire                   | Twire                   | ✓            | ✓                  | ✓              | ✓              |
 | twitch                  | Twitch                  | ✓            | ✓                  | ✓              | ✓              |
 | videoland               | Videoland (NL)          |              | ✓                  | ✓              | ✓              |
 | vlc                     | VLC                     |              | ✓                  | ✓              | ✓              |
@@ -224,6 +240,7 @@ Options:
 | youtubekids             | YouTube Kids            | ✓            | ✓                  | ✓              | ✓              |
 | youtubeTV               | YouTube TV              | ✓            | ✓                  | ✓              | ✓              |
 | zattoo                  | Zattoo                  | ✓            |                    |                |                |
+| ziggo-go                | Ziggo Go                | ✓            | ✓                  | ✓              | ✓              |
 | function-app-switch     | Built-in App Switcher   |              | ✓                  | ✓              | ✓              |
 | function-find-my-remote | Shield's Remote Locator |              |                    | ✓              |                |
 | function-mute           | Mutes your device       | ✓            |                    | ✓              | ✓              |
@@ -286,17 +303,18 @@ Valid button names are as follows:
  - input-button
  - programmable-one-button
  - programmable-two-button
+ - restart-button
  
 <br>
 <br>
 <br>
 
 ## FAQ
-###  Why won't the volume, mute, and/or power buttons work for my Amazon Fire device?
-In many cases, your Amazon remote control sends commands for volume, mute, and power to your TV or receiver using the IR emitter on the front of the physical remote control.  Since this is the case, these commands cannot be emulated through the same means that Firemote sends other commands.
+###  Why won't the volume, mute, and/or power buttons work from my Firemote card?
+In many cases, your remote control sends commands for volume, mute, and power to your TV or receiver using the IR emitter on the front of the physical remote control.  Since this is the case, these IR commands cannot be emulated through the same means that Firemote sends other commands.
 <br>
 
-In these cases, you might still be able to control your devices (TVs, Receivers, etc.) using [Button Overrides](https://github.com/PRProd/HA-Firemote#button-overrides).  If you can control your non-fire devices through Home Assistant, you can write a HA script and attach that script to a button on your Firemote.
+In these cases, you might still have options.  If your Amazon Fire or Android TV media device AND the device they are connected to both offer CEC options, then activating them will allow the Firemote controls to work as expected.  [Click here](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls) to learn more about how to [configure CEC to work with your Firemote](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls).  Another option might be to control your devices (TVs, Receivers, etc.) using [Button Overrides](https://github.com/PRProd/HA-Firemote#button-overrides).  If you can control those kinds of devices through Home Assistant, you can write a HA script and attach that script to a button on your Firemote.
 <br>
 <br>
 
