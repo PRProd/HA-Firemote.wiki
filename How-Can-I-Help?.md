@@ -1,3 +1,6 @@
+<a href="https://www.buymeacoffee.com/PRProd" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+
+
 ## Details for App Requests
 One of the most helpful ways to fast track a new app shortcut request is to provide some additional technical details by running this one ADB command: 
 ```
