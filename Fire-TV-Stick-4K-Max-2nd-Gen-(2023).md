@@ -8,7 +8,17 @@
 ***
 
 ## Device Interrogation
-(pending)
+| Name                       | Path              | Description                 |
+| -------------------------- | ----------------- | --------------------------- |
+| hdmipower                  | /dev/input/event0 |                             |
+| WOBLE_INPUT_DEVICE         | /dev/input/event1 | Game Controller             |
+| amazon_touch               | /dev/input/event2 | Touchscreen Controller      |
+| WOW_INPUT_DEVICE           | /dev/input/event3 |                             |
+| kcmouse                    | /dev/input/event4 | mouse                       |
+| amzkeyboard                | /dev/input/event5 | Amazon Keyboard             |
+| Amazon Fire TV Remote      | /dev/input/event6 | A physical remote control   |
+
+content provided by [@Jeppedy](https://github.com/Jeppedy) in [#201](https://github.com/PRProd/HA-Firemote/issues/201)
 
 ***
 
