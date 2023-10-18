@@ -15,8 +15,7 @@
 | amazon_touch               | /dev/input/event2 | Touchscreen Controller      |
 | WOW_INPUT_DEVICE           | /dev/input/event3 |                             |
 | kcmouse                    | /dev/input/event4 | mouse                       |
-| amzkeyboard                | /dev/input/event5 | Amazon Keyboard             |
-| Amazon Fire TV Remote      | /dev/input/event6 | A physical remote control   |
+| Amazon Fire TV Remote      | /dev/input/event5 | A physical remote control   |
 
 content provided by [@Jeppedy](https://github.com/Jeppedy) in [#201](https://github.com/PRProd/HA-Firemote/issues/201)
 
@@ -31,4 +30,4 @@ content provided by [@Jeppedy](https://github.com/Jeppedy) in [#201](https://git
 ***
 
 ## Firemote device specific settings and button overrides
- * **Default Event Setting:** Pending
+ * **Default Event Setting:** event5
