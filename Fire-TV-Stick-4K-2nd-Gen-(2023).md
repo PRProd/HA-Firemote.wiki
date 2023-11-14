@@ -11,7 +11,7 @@
 | Community Verified | No     |                                                                                |              |
 ***
 
-## Device Interrogation
+## Device Inputs
 | Name                       | Path              | Description                 |
 | -------------------------- | ----------------- | --------------------------- |
 | hdmipower                  | /dev/input/event0 |                             |
@@ -30,6 +30,7 @@ _Note: These are NOT accessible using ADB commands on this model.  Amazon has ad
    * (event5 would be the appropriate choice, but an Amazon permissions setting prevents this from working)
 
 ***
+
 ## ADB Commands
 
 ### ADB Commands for Existing Buttons
@@ -43,8 +44,8 @@ _Note: These are NOT accessible using ADB commands on this model.  Amazon has ad
 | D-Pad Left      | `adb shell input keyevent KEYCODE_DPAD_LEFT`<br>`adb shell input keyevent 21` |
 | D-Pad Right     | `adb shell input keyevent KEYCODE_DPAD_RIGHT`<br>`adb shell input keyevent 22`<br>`adb shell input keyevent 61` |
 | Select / Enter  | `adb shell input keyevent KEYCODE_DPAD_CENTER`<br>`adb shell input keyevent 23`<br>`adb shell input keyevent 62`<br>`adb shell input keyevent 66`<br>`adb shell input keyevent 96`<br>`adb shell input keyevent 98`<br>`adb shell input keyevent 99`<br>`adb shell input keyevent 101`<br>`adb shell input keyevent 106`<br>`adb shell input keyevent 107`<br>`adb shell input keyevent 108`<br>`adb shell input keyevent 160`<br>`adb shell input keyevent 191`<br>`adb shell input keyevent 194`<br>`adb shell input keyevent 195`<br>`adb shell input keyevent 196`<br>`adb shell input keyevent 197`<br>`adb shell input keyevent 198`<br>`adb shell input keyevent 199`<br>`adb shell input keyevent 200`<br>`adb shell input keyevent 202`|
-| Back            | `adb shell input keyevent KEYCODE_BACK`<br>`adb shell input keyevent KEYCODE_ESCAPE`<br>`adb shell input keyevent 97`<br>`adb shell input keyevent 100` |
-| Home            | `adb shell input keyevent KEYCODE_HOME`<br>`adb shell input keyevent 3 `                          |
+| Back            | `adb shell input keyevent KEYCODE_BACK`<br>`adb shell input keyevent KEYCODE_ESCAPE`<br>`adb shell input keyevent 4`<br>`adb shell input keyevent 97`<br>`adb shell input keyevent 100` |
+| Home            | `adb shell input keyevent KEYCODE_HOME`<br>`adb shell input keyevent 3`                           |
 | Hamburger Menu  | `adb shell input keyevent KEYCODE_MENU`<br>`adb shell input keyevent 82`<br>`adb shell input keyevent 109`<br>`adb shell input keyevent 110` |
 | Rewind          | `adb shell input keyevent KEYCODE_MEDIA_REWIND`<br>`adb shell input keyevent 89`                  |
 | Play / Pause    | `adb shell input keyevent KEYCODE_MEDIA_PLAY_PAUSE`<br>`adb shell input keyevent 85`              |
@@ -66,7 +67,7 @@ _Note: These are NOT accessible using ADB commands on this model.  Amazon has ad
 | Choose Input Method       | `adb shell input keyevent 63`  |                                                            |
 | Web Browser               | `adb shell input keyevent KEYCODE_EXPLORER`<br>`adb shell input keyevent 64`  |             |
 | Take a Screenshot         | `adb shell input keyevent KEYCODE_SYSRQ`<br>`adb shell input keyevent 120` | Screenshots are stored in /sdcard/Pictures/Screenshots/ |
-| Settings Menu             | `input keyevent KEYCODE_SETTINGS`<br>`adb shell input keyevent 176` |                       |
+| Settings Menu             | `adb shell input keyevent KEYCODE_SETTINGS`<br>`adb shell input keyevent 176` |             |
 | "1" Button                | `adb shell input keyevent 188` | Optional programmable button on the Pro Remote             |
 | Hulu                      | `adb shell input keyevent 189` |                                                            |
 | Add Bluetooth Device      | `adb shell input keyevent 190` |                                                            |
@@ -87,6 +88,3 @@ _Note: These are NOT accessible using ADB commands on this model.  Amazon has ad
 | Sleep                     | `adb shell input keyevent KEYCODE_SLEEP`|                                                   |
 | Wake                      | `adb shell input keyevent KEYCODE_WAKEUP`|                                                  |
 | Apps                      | `adb shell am start -n com.amazon.venezia/com.amazon.venezia.grid.AppsGridLauncherActivity` | |
-
-
-
