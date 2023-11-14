@@ -11,7 +11,7 @@
 
 ***
 
-## Device Interrogation
+## Device Inputs
 | Name                       | Path              | Description                 |
 | -------------------------- | ----------------- | --------------------------- |
 | hdmipower                  | /dev/input/event0 |                             |
