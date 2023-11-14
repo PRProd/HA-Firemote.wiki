@@ -61,31 +61,32 @@ _Note: These are NOT accessible using ADB commands on this model.  Amazon has ad
 <br>
 
 ### ADB Commands for other functions
-| Action                    | ADB Command(s)                 | Additional Info                                         |
-| ------------------------- | ------------------------------ | ------------------------------------------------------- |
-| Choose Input Method       | `adb shell input keyevent 63`  |                                                         |
-| Web Browser               | `adb shell input keyevent KEYCODE_EXPLORER`<br>`adb shell input keyevent 64`  |          |
+| Action                    | ADB Command(s)                 | Additional Info                                            |
+| ------------------------- | ------------------------------ | ---------------------------------------------------------- |
+| Choose Input Method       | `adb shell input keyevent 63`  |                                                            |
+| Web Browser               | `adb shell input keyevent KEYCODE_EXPLORER`<br>`adb shell input keyevent 64`  |             |
 | Take a Screenshot         | `adb shell input keyevent KEYCODE_SYSRQ`<br>`adb shell input keyevent 120` | Screenshots are stored in /sdcard/Pictures/Screenshots/ |
-| Settings Menu             | `input keyevent KEYCODE_SETTINGS`<br>`adb shell input keyevent 176` |                    |
-| "1" Button                | `adb shell input keyevent 188` | Optional programmable button on the Pro Remote          |
-| Hulu                      | `adb shell input keyevent 189` |                                                         |
-| Add Bluetooth Device      | `adb shell input keyevent 190` |                                                         |
-| freevee                   | `adb shell input keyevent 201` |                                                         |
-| Brightness +              | `adb shell input keyevent KEYCODE_BRIGHTNESS_UP`<br>`adb shell input keyevent 220` |     |
-| Brightness -              | `adb shell input keyevent KEYCODE_BRIGHTNESS_DOWN`<br>`adb shell input keyevent 221` |   |
-| Screensaver               | `adb shell input keyevent 276` |                                                         |
-| Toggle Voice view         | `adb shell input keyevent 301` | Voice view is an accessibility setting                  |
-| Screen Magnifier          | `adb shell input keyevent 302` | Screen Magnifier is an accessibility setting            |
-| Recents                   | `adb shell input keyevent KEYCODE_RECENTS`<br>`adb shell input keyevent 307` |           |
-| Luna                      | `adb shell input keyevent 308` |                                                         |
-| Restart                   | `adb shell input keyevent 309` |                                                         |
-| Reset to Factory Defaults | `adb shell input keyevent 310` | **Use caution with this one!**                          |
-| Cycle through Resolutions | `adb shell input keyevent 314` |                                                         |
-| 711 Page                  | `adb shell input keyevent 315` | Device connection information popup                     |
-| Search                    | `adb shell input keyevent 322` | Search with an onscreen keyboard                        |
-| Captions Menu             | `adb shell input keyevent KEYCODE_CAPTIONS` |                                            |
-| Sleep                     | `adb shell input keyevent KEYCODE_SLEEP`|                                                |
-| Wake                      | `adb shell input keyevent KEYCODE_WAKEUP`|                                               |
+| Settings Menu             | `input keyevent KEYCODE_SETTINGS`<br>`adb shell input keyevent 176` |                       |
+| "1" Button                | `adb shell input keyevent 188` | Optional programmable button on the Pro Remote             |
+| Hulu                      | `adb shell input keyevent 189` |                                                            |
+| Add Bluetooth Device      | `adb shell input keyevent 190` |                                                            |
+| freevee                   | `adb shell input keyevent 201` |                                                            |
+| Brightness +              | `adb shell input keyevent KEYCODE_BRIGHTNESS_UP`<br>`adb shell input keyevent 220` |        |
+| Brightness -              | `adb shell input keyevent KEYCODE_BRIGHTNESS_DOWN`<br>`adb shell input keyevent 221` |      |
+| Screensaver               | `adb shell input keyevent 276` |                                                            |
+| Toggle Voice view         | `adb shell input keyevent 301` | Voice view is an accessibility setting                     |
+| Screen Magnifier          | `adb shell input keyevent 302` | Screen Magnifier is an accessibility setting               |
+| Recents                   | `adb shell input keyevent KEYCODE_RECENTS`<br>`adb shell input keyevent 307` |              |
+| Luna                      | `adb shell input keyevent 308` |                                                            |
+| Restart                   | `adb shell reboot`<br>`adb shell input keyevent 309` |                                      |
+| Reset to Factory Defaults | `adb shell input keyevent 310` | **Use caution with this one!**                             |
+| Cycle through Resolutions | `adb shell input keyevent 314` |                                                            |
+| 711 Page                  | `adb shell input keyevent 315` | Device connection information popup                        |
+| Search                    | `adb shell input keyevent 322` | Search with an onscreen keyboard                           |
+| Captions Menu             | `adb shell input keyevent KEYCODE_CAPTIONS` |                                               |
+| Sleep                     | `adb shell input keyevent KEYCODE_SLEEP`|                                                   |
+| Wake                      | `adb shell input keyevent KEYCODE_WAKEUP`|                                                  |
+| Apps                      | `adb shell am start -n com.amazon.venezia/com.amazon.venezia.grid.AppsGridLauncherActivity` | |
 
 
 
