@@ -1,10 +1,14 @@
-## Current Support Overview
+| Specs | Image |
+| ------------------------- | :-------------------------: |
+|**Product Page:** [https://developer.amazon.com/docs/fire-tv/device-specifications-fire-tv-streaming-media-player.html?v=ftvstick4k_gen2_8](https://developer.amazon.com/docs/fire-tv/device-specifications-fire-tv-streaming-media-player.html?v=ftvstick4k_gen2_8)<br><br>**Build Model:** AFTKM<br><br>**Shell:** karat<br><br>**HDMI Inputs:** No | ![Fire TV Stick 4K 2nd Gen (2023)](https://github.com/PRProd/HA-Firemote/assets/25486599/6e61fbc6-5463-4de6-8910-874c31bd1c42) |
+
+
+## Current Firemote Support
 | Check              | Status | Last Update                                                                    | Related Info |
 | ------------------ |  ----  | -----------------------------------------------------------------------------  | ------------ |
 | Firemote Support   | Beta   |                                                                                |              |
 | Author Verified    | No     |                                                                                |              |
 | Community Verified | No     |                                                                                |              |
-
 ***
 
 ## Device Interrogation
@@ -17,17 +21,65 @@
 | kcmouse                    | /dev/input/event4 | mouse                       |
 | Amazon Fire TV Remote      | /dev/input/event5 | A physical remote control   |
 
-content provided by [jezzamine](https://github.com/jezzamine) in [#225](https://github.com/PRProd/HA-Firemote/issues/225)
-
-***
-
-## Misc Device Details
-![Fire TV Stick 4K 2nd Gen 2023](https://m.media-amazon.com/images/G/01/mobile-apps/dex/firetv/FTV_4kMAX_2G_8_2.png)
- * **Product Page:** [https://developer.amazon.com/docs/fire-tv/device-specifications-fire-tv-streaming-media-player.html?v=ftvstick4k_gen2_8](https://developer.amazon.com/docs/fire-tv/device-specifications-fire-tv-streaming-media-player.html?v=ftvstick4k_gen2_8)
- * **Build Model:** AFTKM
- * **HDMI Inputs:** No
+_Note: These are NOT accessible using ADB commands on this model.  Amazon has adjusted the permissions on this device which restrict our access to do this_
 
 ***
 
 ## Firemote device specific settings and button overrides
- * **Default Event Setting:** event5
+ * **Default Event Setting:** None/Strong 
+   * (event5 would be the appropriate choice, but an Amazon permissions setting prevents this from working)
+
+***
+
+## ADB Commands for Existing Buttons
+| Action          | ADB Command(s)                                                   |
+| --------------- | ---------------------------------------------------------------- |
+| Toggle Power    | `adb shell input keyevent 306`                                   |
+| Power Off       | `adb shell input keyevent 6`<br>`adb shell input keyevent 223`   |
+| Alexa Button    | `adb shell input keyevent 165`                                   |
+| D-Pad Up        | `adb shell input keyevent 19`                                    |
+| D-Pad Down      | `adb shell input keyevent 20`                                    |
+| D-Pad Left      | `adb shell input keyevent 21`                                    |
+| D-Pad Right     | `adb shell input keyevent 22`<br>`adb shell input keyevent 61`   |
+| Select / Enter  | `adb shell input keyevent 23`<br>`adb shell input keyevent 62`<br>`adb shell input keyevent 66`<br>`adb shell input keyevent 96`<br>`adb shell input keyevent 98`<br>`adb shell input keyevent 99`<br>`adb shell input keyevent 101`<br>`adb shell input keyevent 106`<br>`adb shell input keyevent 107`<br>`adb shell input keyevent 108`<br>`adb shell input keyevent 160`<br>`adb shell input keyevent 191`<br>`adb shell input keyevent 194`<br>`adb shell input keyevent 195`<br>`adb shell input keyevent 196`<br>`adb shell input keyevent 197`<br>`adb shell input keyevent 198`<br>`adb shell input keyevent 199`<br>`adb shell input keyevent 200`<br>`adb shell input keyevent 202`|
+| Back            | `adb shell input keyevent 97`<br>`adb shell input keyevent 100`  |
+| Home            | `adb shell input keyevent 3 `<br>`input keyevent KEYCODE_HOME`                                    |
+| Hamburger Menu  | `adb shell input keyevent 82`<br>`adb shell input keyevent 109`<br>`adb shell input keyevent 110` |
+| Rewind          |                                                                                                   |
+| Play / Pause    |                                                                                                   |
+| Fast Forward    |                                                                                                   |
+| Mute            |                                                                                                   |
+| Volume Up       |                                                                                                   |
+| Volume Down     |                                                                                                   |
+| Live TV         | `adb shell input keyevent 300`                                                                    |
+| Prime Video     | `adb shell input keyevent 294`                                                                    |
+| Netflix         | `adb shell input keyevent 293`                                                                    |
+| DIRECTV         | `adb shell input keyevent 295`                                                                    |
+| peacock         | `adb shell input keyevent 299`                                                                    |
+
+
+## ADB Commands for other functions
+| Action                    | ADB Command(s)                 | Additional Info                                         |
+| ------------------------- | ------------------------------ | ------------------------------------------------------- |
+| Choose Input Method       | `adb shell input keyevent 63`  |                                                         |
+| Web Browser               | `adb shell input keyevent 64`  |                                                         |
+| Take a Screenshot         | `adb shell input keyevent 120` | Screenshots are stored in /sdcard/Pictures/Screenshots/ |
+| Shortcuts Menu            | `adb shell input keyevent 176` |                                                         |
+| "1" Button                | `adb shell input keyevent 188` | Optional programmable button on the Pro Remote          |
+| Hulu                      | `adb shell input keyevent 189` |                                                         |
+| Add Bluetooth Device      | `adb shell input keyevent 190` |                                                         |
+| freevee                   | `adb shell input keyevent 201` |                                                         |
+| Brightness +              | `adb shell input keyevent 220` |                                                         |
+| Brightness -              | `adb shell input keyevent 221` |                                                         |
+| Screensaver               | `adb shell input keyevent 276` |                                                         |
+| Toggle Voice view         | `adb shell input keyevent 301` | Voice view is an accessibility setting                  |
+| Screen Magnifier          | `adb shell input keyevent 302` | Screen Magnifier is an accessibility setting            |
+| Recents                   | `adb shell input keyevent 307` |                                                         |
+| Luna                      | `adb shell input keyevent 308` |                                                         |
+| Restart                   | `adb shell input keyevent 309` |                                                         |
+| Reset to Factory Defaults | `adb shell input keyevent 310` | **Use caution with this one!**                          |
+| Cycle through Resolutions | `adb shell input keyevent 314` |                                                         |
+| 711 Page                  | `adb shell input keyevent 315` | Device connection information popup                     |
+| Search                    | `adb shell input keyevent 322` | Search with an onscreen keyboard                        |
+
+
