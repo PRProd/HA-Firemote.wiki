@@ -1,6 +1,21 @@
 # HA Firemote - Wiki Home
 <a href="https://www.buymeacoffee.com/PRProd" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
+ - Introduction
+ - Resources
+   - Forums
+   - Device Support Information
+   - App Launcher Buttons
+     - Existing Buttons
+     - Request a New Button
+     - Create a Custom Button for Yourself
+     - Create a Custom Button for the Community
+   - CEC for Volume, Power, and other controls
+   - How Does Firemote Send commands to my devices?
+ - FAQ
+ - How can I contribute?
+<br>
+
 ## Introduction
 If you're new to Firemote, and you haven't looked through the [README.md](https://github.com/PRProd/HA-Firemote/blob/main/README.md) file yet, I recommend doing that first before opening a new discussion or issue.  If you cannot find the answer you are looking for, then the resources below may be useful for you.
 
@@ -28,10 +43,75 @@ Please keep in mind that in order to add your device request to the Firemote car
 
 Since it is personally expensive for me to purchase, evaluate, and develop support for all of your device requests, I've set up an [Amazon Wish List (US)](https://www.amazon.com/hz/wishlist/ls/2UDS10RPJ6F5K?ref_=wl_share) and an [Amazon Wish List (DE)](https://www.amazon.de/hz/wishlist/ls/HFABU3R70GWE?ref_=wl_share) for any of you who are feeling incredibly generous and want to send me something that I don't already own.  
 ***
-### App Launcher Buttons
-[existing](https://github.com/PRProd/HA-Firemote/wiki/Firemote-App-Launchers)
+### App/Function Launcher Buttons
+The availability of applications can vary by region and from device to device.  Currently, Firemote supports **OVER 200** unique launcher buttons for applications, device input switching, and special device features.  The majority of these options were added by community request.
+<br><br>
+#### Existing Buttons:
+A complete list of existing launcher options and device compatibility can be found [here](https://github.com/PRProd/HA-Firemote/wiki/Firemote-App-Launchers)
+<br><br>
+#### Request a New Button
+Do you have an app that you'd like to launch from Firemote, but it's not yet available?  No problem!  This is the BEST way to get your app shortcut added quickly:
+ - Review the [instructions](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests) for providing App Launcher Request details
+   - [Amazon Fire, Chromecast, NVIDIA Shield, and Xiaomi Android devices](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests#for-fire-tv-chromecast-nvidia-shield-xiaomi-mi-and-other-android-based-devices)
+   - [Apple TV Devices](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests#for-apple-tv-devices)
+ - Open a new [App Shortcut Request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=New+App+Shortcut%2Cenhancement&projects=&template=App_Shortcut_Request.yaml&title=%5BNew+App+Shortcut%5D%3A+) from the issues tab.
+ - After you have submitted the request, if the app on the platform you requested is available to download for free in the U.S. region, your request will likely be completed and added to the next Firemote release.  If it is not available for me to easily download and confirm that it's working, I will contact you to request more information.  Please do your best to reply in a timely manner.  I don't like having too many issues open at once.
+<br><br>
+#### Create a Custom Button for Yourself
+This functionality is not officially available, but can be found the the latest beta release [v3.1.0b3](https://github.com/PRProd/HA-Firemote/releases/tag/v3.1.0b3).  It is slated to be officially released with Firemote versions 3.1.0 and newer
+<br><br>
+#### Create a Custom Button for the Community
+If you are comfortable with Git and understand how to make a pull request, here is a list of the standards (subject to change) and the locations of where to make your code modifications.
 
-[New](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests)
+Inside the const **fastappchoices** is a JSON structure that defines a button.  Locate the section _alphabetically_ where your button should go, and insert JSON in the following format:
+```json
+  "{unique-lowercase-app-name}": {
+      "button": "{value}",
+      "friendlyName": "{value}",
+      "className": "{value}",
+      "deviceFamily": ["amazon-fire", "apple-tv", "chromecast", "nvidia-shield", "xiaomi"],
+      "amazon-fire": {
+          "appName": "{value}",
+          "androidName": "{value}",
+          "adbLaunchCommand": "{value}",
+      "apple-tv": {
+          "appName": "{value}",
+      },
+      "chromecast": {
+          "appName": "{value}",
+          "androidName": "{value}",
+          "adbLaunchCommand": "{value}",
+      },
+      "nvidia-shield": {
+          "appName": "{value}",
+          "androidName": "{value}",
+          "adbLaunchCommand": "{value}",
+      },
+      "xiaomi": {
+          "appName": "{value}",
+          "androidName": "{value}",
+          "adbLaunchCommand": "{value}",
+      },
+  },
+```
+| Key          | Value |
+| ------------ | ----- |
+| button       | Single quoted, small in length SVG xml blob that represents the button's artwork |
+| friendlyName | Human readable friendly name that will appear in the UI app dropdown menu        |
+| className    | CSS class name that points to the css class describing the background (and/or other attributes) of this button |
+| deviceFamily | Array value containing one or more of the example values listed above. Any device family listed here MUST have a corresponding key below |
+| appName      | The **source:** attribute found in Home Assistant developer tools when this app is active |
+| androidName  | For Android Devices Only<br>The **app_id:** attribute found in Home Assistant developer tools when this app is active, typically the same as appName |
+| adbLaunchCommand | For Android Devices Only<br>Optional, but recommended for speed<br>An ADB shell command that will launch this app, typically beginning with `adb shell am start -n ` followed by a value found from the output of following the directions [here](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests#for-fire-tv-chromecast-nvidia-shield-xiaomi-mi-and-other-android-based-devices)|
+
+Inside the static **styles** scroll down until you see app names listed, then continue scrolling to where your **className** would fit _alphabetically_ in the list.  Insert a small CSS block describing the background of the button
+```css
+          .myButtonClassName {
+            background: #ffffff;
+          }
+```
+
+
 ***
 ### CEC for Volume, Power, and other controls
 If you need help or would like to read more about using CEC controls with Firemote, the [Using CEC Controls](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls) page is a great place to start.
@@ -41,8 +121,54 @@ If you need help or would like to read more about using CEC controls with Firemo
    - [Chromecast](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#chromecast)
    - [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#nvidia-shield)
 <br><br>
-
+### How Does Firemote Send commands to my devices?
+ TODO
+<br><br>
 ## FAQ
+###  Why won't the volume, mute, and/or power buttons work from my Firemote card?
+In many cases, your remote control sends commands for volume, mute, and power to your TV or receiver using the IR emitter on the front of the physical remote control.  These IR commands cannot be sent in a traditional Home Assistant setup.
+<br>
+
+If your player device AND the device they are connected to both offer CEC options, then activating CEC will allow the Firemote card controls to work as expected.  [Click here](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls) to learn more about how to [configure CEC to work with your Firemote](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls).  Another option might be to control your devices (TVs, Receivers, etc.) using [Button Overrides](https://github.com/PRProd/HA-Firemote#button-overrides).  If you can control those kinds of devices through Home Assistant, you can write a HA script and attach that script to a button on your Firemote.
+<br>
+
+Due to the way the Apple TV Home Assistant integration is built, an Apple TV style Firemote cannot properly simulate a "Mute" button press.  A [Button Override](https://github.com/PRProd/HA-Firemote#button-overrides) will be required in this case.
+<br>
+<br>
+
+### Why don't any of the buttons on the Firemote work at all? ###
+ * If your Firemote used to work perfectly, and some or all of the buttons suddenly stopped working, it could be that all you need to do is press one button (any button) on your Fire TV device's physical remote control.  After doing that step, try your Firemote again.  This step most commonly fixes the issue in Amazon Fire devices after they are powered on, restarted, or updated.
+ * Check your card configuration:
+   * Is the correct Android device selected?
+   * Is the correct Device Family selected?
+   * Is the correct Device type selected?
+   * If you are using it, is the correct matching Android TV Remote Entity selected?
+   * Is Compatibility Mode set to Default?
+ * If the Default Compatibility Mode is not working on your device, and you've checked every other step, slowly choose "event0", "event1", etc. and test your remote buttons under each mode.  One of these will work.
+<br>
+
+### Why isn't my Amazon Fire Device supported?
+There are over 40 kinds of Amazon Fire devices, so it will take a while to gain properly tested support for all of them.  If Firemote doesn't support your Amazon Fire device yet, you can still use Firemote!  Simply choose a supported device that is similar to the one that you have (preferably a remote that looks the same as your physical remote), then you can test different compatibility modes to find out which one works the best.<br>
+
+For extra credit, you could submit a request to have your device added!  It's simple!  Click on the [Issues](https://github.com/PRProd/HA-Firemote/issues) button on the top of this page, click 'New Issue' and then click the "Get Started" button next to the "Device Support Request" option.  Your help is VERY appreciated!
+<br>
+<br>
+
+### Why do only some of the Firemote buttons for the Apps that came with my Apple TV work properly, while others don't?
+Apple TV app shortcuts work simply by passing the name of the app to the apple tv remote entity.  Firemote is built and tested against an environment that uses English as the primary language.  In some scenarios, built-in Apple TV apps use language app specific names, which is why asking it to open the English version of that app's name does not work.  In order to overcome this, I request that you click the [Issues](https://github.com/PRProd/HA-Firemote/issues) button at the top of this page so we can work together and make all of these buttons work in your native language.
+<br>
+<br>
+
+### I want a shortcut button for an app I use frequently, but it's not on the list.  Can it be added?
+Absolutely!  Simply ask!  Here's how: Click the [Issues](https://github.com/PRProd/HA-Firemote/issues) button at the top of this page, click 'New Issue' and then click the "Get Started" button next to the "App Shortcut Request" option.  Your request is important to you and likely important to others as well!  If the app is easily downloaded through your device's official store (not sideloaded), your request will be granted ASAP.
+<br>
+<br>
+
+### How do I report a problem, make a request, or talk about stuff?
+Click on the [Issues](https://github.com/PRProd/HA-Firemote/issues) button at the top of this page, click 'New Issue', and select the appropriate category for your needs.  You're also welcome to join or begin a new [discussion](https://github.com/PRProd/HA-Firemote/discussions) if that suits your needs.
+<br>
+<br>
+
 
 <br><br>
 
