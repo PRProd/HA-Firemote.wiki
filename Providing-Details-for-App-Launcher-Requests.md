@@ -1,5 +1,3 @@
-# Providing Details for a New App Launcher Request
-
 ## For Fire TV, Chromecast, NVIDIA Shield, Xiaomi Mi, and other Android based devices
 One of the most helpful ways to fast track a new app shortcut request is to provide some additional technical details by running this one ADB command: 
 ```
