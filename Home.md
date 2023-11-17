@@ -37,7 +37,7 @@ There are a few conversation threads on [Reddit](https://www.reddit.com/search/?
 
 If you believe you have found a bug, or would like to request a feature, then the [Issues](https://github.com/PRProd/HA-Firemote/issues) page is a great place to look first.  If there isn't an open issue concerning your topic, then you may want to [open a new issue](https://github.com/PRProd/HA-Firemote/issues/new/choose).
 
-If you would like to share the Firemote project with a friend or on a forum, post this code:
+If you would like to share the Firemote project with a friend or on a forum, you can post this link https://github.com/PRProd/HA-Firemote or if the forum supports it, you can post this code:
 ```
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://camo.githubusercontent.com/d20afdeaa87e4b5eb55d72ab709263151bfed2f2f121712ee852aa8cb730f4ad/68747470733a2f2f6d792e686f6d652d617373697374616e742e696f2f6261646765732f686163735f7265706f7369746f72792e737667)](https://my.home-assistant.io/redirect/hacs_repository/?owner=PRProd&repository=HA-Firemote&category=plugin)
 ```
@@ -59,7 +59,7 @@ If you own a device from a new device family that you want added to this project
 
 Please keep in mind that in order to add your device request to the Firemote card, I will likely need to have the device in my hand for proper testing, or I will need to work closely with you (frequent communication) to work out the details.  Each device seems to have its own unique characteristics.  
 
-Since it is personally expensive for me to purchase, evaluate, and develop support for all of your device requests, I've set up an [Amazon Wish List (US)](https://www.amazon.com/hz/wishlist/ls/2UDS10RPJ6F5K?ref_=wl_share) and an [Amazon Wish List (DE)](https://www.amazon.de/hz/wishlist/ls/HFABU3R70GWE?ref_=wl_share) for any of you who are feeling incredibly generous and want to send me something that I don't already own.  
+Since it is expensive for me to personally purchase, evaluate, and develop support for all of your device requests, I've set up an [Amazon Wish List (US)](https://www.amazon.com/hz/wishlist/ls/2UDS10RPJ6F5K?ref_=wl_share) and an [Amazon Wish List (DE)](https://www.amazon.de/hz/wishlist/ls/HFABU3R70GWE?ref_=wl_share) for any of you who are feeling incredibly generous and want to send me something that I don't already own.  
 ***
 ### App/Function Launcher Buttons
 The availability of applications can vary by region and from device to device.  Currently, Firemote supports **OVER 200** unique launcher buttons for applications, device input switching, and special device features.  The majority of these options were added by community request.
@@ -124,9 +124,9 @@ Inside the const **fastappchoices** is a JSON structure that defines a button.  
 
 Inside the static **styles** scroll down until you see app names listed, then continue scrolling to where your **className** would fit _alphabetically_ in the list.  Insert a small CSS block describing the background of the button
 ```css
-          .myButtonClassName {
-            background: #ffffff;
-          }
+    .myButtonClassName {
+        background: #ffffff;
+    }
 ```
 
 
