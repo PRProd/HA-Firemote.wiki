@@ -1,19 +1,25 @@
 # HA Firemote - Wiki Home
 <a href="https://www.buymeacoffee.com/PRProd" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
- - Introduction
- - Resources
-   - Forums
-   - Device Support Information
-   - App Launcher Buttons
-     - Existing Buttons
-     - Request a New Button
-     - Create a Custom Button for Yourself
-     - Create a Custom Button for the Community
-   - CEC for Volume, Power, and other controls
-   - How Does Firemote Send commands to my devices?
- - FAQ
- - How can I contribute?
+ - [Introduction](https://github.com/PRProd/HA-Firemote/wiki#introduction)
+ - [Resources](https://github.com/PRProd/HA-Firemote/wiki#resources)
+   - [Forums](https://github.com/PRProd/HA-Firemote/wiki#forums)
+   - [Device Support Information](https://github.com/PRProd/HA-Firemote/wiki#devices-officially-supported-by-firemote)
+   - [App/Function Launcher Buttons](https://github.com/PRProd/HA-Firemote/wiki#appfunction-launcher-buttons)
+     - [Existing Buttons](https://github.com/PRProd/HA-Firemote/wiki#existing-buttons)
+     - [Request a New Button](https://github.com/PRProd/HA-Firemote/wiki#request-a-new-button)
+     - [Create a Custom Button for Yourself](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-yourself)
+     - [Create a Custom Button for the Community](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-the-community)
+   - [CEC for Volume, Power, and other controls](https://github.com/PRProd/HA-Firemote/wiki#cec-for-volume-power-and-other-controls)
+   - [How Does Firemote Send commands to my devices?](https://github.com/PRProd/HA-Firemote/wiki#how-does-firemote-send-commands-to-my-devices)
+ - [FAQ](https://github.com/PRProd/HA-Firemote/wiki#faq)
+   - [Why won't the volume, mute, and/or power buttons work from my Firemote card?](https://github.com/PRProd/HA-Firemote/wiki#why-wont-the-volume-mute-andor-power-buttons-work-from-my-firemote-card)
+   - [Why don't any of the buttons on the Firemote work at all?](https://github.com/PRProd/HA-Firemote/wiki#why-dont-any-of-the-buttons-on-the-firemote-work-at-all)
+   - [Why isn't my Amazon Fire Device supported?](https://github.com/PRProd/HA-Firemote/wiki#why-isnt-my-amazon-fire-device-supported)
+   - [Why do only some of the Firemote buttons for the Apps that came with my Apple TV work properly, while others don't?](https://github.com/PRProd/HA-Firemote/wiki#why-do-only-some-of-the-firemote-buttons-for-the-apps-that-came-with-my-apple-tv-work-properly-while-others-dont)
+   - [I want a shortcut button for an app I use frequently, but it's not on the list. Can it be added?](https://github.com/PRProd/HA-Firemote/wiki#i-want-a-shortcut-button-for-an-app-i-use-frequently-but-its-not-on-the-list--can-it-be-added)
+   - [How do I report a problem, make a request, or talk about stuff?](https://github.com/PRProd/HA-Firemote/wiki#how-do-i-report-a-problem-make-a-request-or-talk-about-stuff)
+ - [How can I contribute?](https://github.com/PRProd/HA-Firemote/wiki#how-can-i-contribute)
 <br>
 
 ## Introduction
@@ -25,7 +31,19 @@ If you're new to Firemote, and you haven't looked through the [README.md](https:
 ### Forums
 The Firemote [Discussions](https://github.com/PRProd/HA-Firemote/discussions) page is a great place to look for answers to your questions.
 
+Feel free to join us over at the [FIREMOTE-GENERAL-CHAT Discord channel](https://discord.gg/2JaTmxX7) (English)
+
+There are a few conversation threads on [Reddit](https://www.reddit.com/search/?q=firemote) and on the [Home Assistant Community Forum](https://community.home-assistant.io/search?q=Firemote) but if you want the attention of the project maintainer, your safest bet is to communicate here through GitHub.
+
 If you believe you have found a bug, or would like to request a feature, then the [Issues](https://github.com/PRProd/HA-Firemote/issues) page is a great place to look first.  If there isn't an open issue concerning your topic, then you may want to [open a new issue](https://github.com/PRProd/HA-Firemote/issues/new/choose).
+
+If you would like to share the Firemote project with a friend or on a forum, post this code:
+```
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://camo.githubusercontent.com/d20afdeaa87e4b5eb55d72ab709263151bfed2f2f121712ee852aa8cb730f4ad/68747470733a2f2f6d792e686f6d652d617373697374616e742e696f2f6261646765732f686163735f7265706f7369746f72792e737667)](https://my.home-assistant.io/redirect/hacs_repository/?owner=PRProd&repository=HA-Firemote&category=plugin)
+```
+It will generate this graphical link:
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://camo.githubusercontent.com/d20afdeaa87e4b5eb55d72ab709263151bfed2f2f121712ee852aa8cb730f4ad/68747470733a2f2f6d792e686f6d652d617373697374616e742e696f2f6261646765732f686163735f7265706f7369746f72792e737667)](https://my.home-assistant.io/redirect/hacs_repository/?owner=PRProd&repository=HA-Firemote&category=plugin)
+
 ***
 ### Devices Officially Supported by Firemote
 Firemote has tested and currently supports devices from the following families of products.  Click on a product family for more details.
