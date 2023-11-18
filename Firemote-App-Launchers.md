@@ -20,11 +20,12 @@ Options:
 | apple-tv-shows             | TV Shows                  | ✓             |              |                    |                |                |
 | ard-mediathek              | ARD Mediathek             | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | arte                       | ARTE                      | ✓             | ✓            | ✓                  | ✓              | ✓              |
-| bbc-iplayer                | BBC iPlayer (UK)          |               | ✓            | ✓                  | ✓              |                |
+| bbc-iplayer                | BBC iPlayer (UK)          | ✓             | ✓            | ✓                  | ✓              |                |
 | bell-fibe-tv               | Bell Fibe TV (CA)         |               | ✓            |                    |                |                |
 | bgtime-tv                  | bgtime.tv                 | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | binge-au                   | Binge (AU)                | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | bookmarker-1               | Bookmarker 1              |               | ✓            |                    |                |                |
+| channel-four               | Channel 4                 | ✓             |              |                    |                |                |
 | channels-dvr               | Channels: whole home DVR  | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | cnn                        | CNN                       | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | cosmote-tv                 | COSMOTE TV                |               |              | ✓                  | ✓              | ✓              |
@@ -38,6 +39,7 @@ Options:
 | discovery-plus             | Discovery +               | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | dish-anywhere              | Dish Anywhere             |               | ✓            | ✓                  | ✓              | ✓              |
 | disney-plus                | Disney +                  | ✓             | ✓            | ✓                  | ✓              | ✓              |
+| dropout                    | DROPOUT                   | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | drtv                       | DRTV                      | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | ds-video                   | DS Video                  | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | emby                       | Emby                      | ✓             | ✓            | ✓                  | ✓              | ✓              |
@@ -66,9 +68,11 @@ Options:
 | internet-silk-browser      | internet (Silk Browser)   |               | ✓            |                    |                |                |
 | i-play-tv                  | iPlayTV                   | ✓             |              |                    |                |                |
 | iptv-extreme-pro           | IPTV Extreme Pro          |               | ✓            | ✓                  | ✓              | ✓              |
+| iptv-smarters-pro          | IPTV Smarters Pro         |               | ✓            | ✓                  | ✓              | ✓              |
 | iptvx                      | IPTVX                     | ✓             |              |                    |                |                |
 | ipvanish                   | IPVanish VPN              |               | ✓            | ✓                  | ✓              | ✓              |
 | iqiyi                      | iQIYI                     | ✓             | ✓            | ✓                  | ✓              | ✓              |
+| itvx                       | ITVX                      | ✓             |              |                    |                |                |
 | israel-station             | Israel Station            |               | ✓            | ✓                  | ✓              | ✓              |
 | iVysílání-České-televize   | iVysílání                 | ✓             |              | ✓                  | ✓              | ✓              |
 | jellyfin                   | Jellyfin                  |               | ✓            | ✓                  | ✓              | ✓              |
@@ -125,6 +129,7 @@ Options:
 | redplay                    | RedPlay                   |               | ✓            | ✓                  | ✓              | ✓              |
 | rumble                     | rumble                    | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | s0und-tv                   | S0undTV                   |               | ✓            | ✓                  | ✓              | ✓              |
+| salt-tv                    | Salt.tv                   | ✓             |              |                    |                |                |
 | sbs-on-demand              | SBS On Demand (AU)        | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | seven-plus                 | 7plus (AU)                | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | seznam                     | Seznam.cz                 |               |              | ✓                  | ✓              | ✓              |
