@@ -12,7 +12,7 @@
      - [Create a Custom Button for the Community](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-the-community)
    - [CEC for Volume, Power, and other controls](https://github.com/PRProd/HA-Firemote/wiki#cec-for-volume-power-and-other-controls)
    - [How Does Firemote Send commands to my devices?](https://github.com/PRProd/HA-Firemote/wiki#how-does-firemote-send-commands-to-my-devices)
-   - [Which languages are currently supported](https://github.com/PRProd/HA-Firemote/wiki/Home/_edit#which-languages-are-currently-supported)
+   - [Which languages are currently supported](https://github.com/PRProd/HA-Firemote/wiki/#which-languages-are-currently-supported)
  - [FAQ](https://github.com/PRProd/HA-Firemote/wiki#faq)
    - [Why won't the volume, mute, and/or power buttons work from my Firemote card?](https://github.com/PRProd/HA-Firemote/wiki#why-wont-the-volume-mute-andor-power-buttons-work-from-my-firemote-card)
    - [Why don't any of the buttons on the Firemote work at all?](https://github.com/PRProd/HA-Firemote/wiki#why-dont-any-of-the-buttons-on-the-firemote-work-at-all)
