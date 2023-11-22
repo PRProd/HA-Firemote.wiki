@@ -37,3 +37,77 @@ None
  * **Default Event Setting:** event0
  * **DPad Center Button:** sendevent /dev/input/event0 1 28 1 && /dev/input/event0 0 0 0 && /dev/input/event0 1 28 0 && /dev/input/event0 0 0 0
  * **Fast Forward Button:** sendevent /dev/input/event0 1 159 1 && sendevent /dev/input/event0 0 0 0 && sendevent /dev/input/event0 1 159 0 && sendevent /dev/input/event0 0 0 0'
+
+
+***
+
+## ADB Commands
+
+### ADB Commands for Existing Buttons
+| Action          | ADB Command(s)                                                                |
+| --------------- | ----------------------------------------------------------------------------- |
+| Toggle Power    | `adb shell input keyevent KEYCODE_POWER`<BR>`adb shell input keyevent 26`<br>`adb shell input keyevent 303`|
+| Alexa Button    |                                                                               |
+| D-Pad Up        | `adb shell input keyevent KEYCODE_DPAD_UP`<br>`adb shell input keyevent 19`   |
+| D-Pad Down      | `adb shell input keyevent KEYCODE_DPAD_DOWN`<br>`adb shell input keyevent 20` |
+| D-Pad Left      | `adb shell input keyevent KEYCODE_DPAD_LEFT`<br>`adb shell input keyevent 21` |
+| D-Pad Right     | `adb shell input keyevent KEYCODE_DPAD_RIGHT`<br>`adb shell input keyevent 22`<br>`adb shell input keyevent 61` |
+| Select / Enter  | `adb shell input keyevent KEYCODE_DPAD_CENTER`<br>`adb shell input keyevent 23`<br>`adb shell input keyevent 62`<br>`adb shell input keyevent 66`<br>`adb shell input keyevent 96`<br>`adb shell input keyevent 98`<br>`adb shell input keyevent 99`<br>`adb shell input keyevent 101`<br>`adb shell input keyevent 106`<br>`adb shell input keyevent 107`<br>`adb shell input keyevent 108`<br>`adb shell input keyevent 160`<br>`adb shell input keyevent 191`<br>`adb shell input keyevent 192`<br>`adb shell input keyevent 193`<br>`adb shell input keyevent 194`<br>`adb shell input keyevent 195`<br>`adb shell input keyevent 196`<br>`adb shell input keyevent 197`<br>`adb shell input keyevent 198`<br>`adb shell input keyevent 199`<br>`adb shell input keyevent 200`<br>`adb shell input keyevent 202`|
+| Back            | `adb shell input keyevent KEYCODE_BACK`<br>`adb shell input keyevent KEYCODE_ESCAPE`<br>`adb shell input keyevent 4`<br>`adb shell input keyevent 97`<br>`adb shell input keyevent 100` |
+| Home            | `adb shell input keyevent KEYCODE_HOME`<br>`adb shell input keyevent 3`                           |
+| Hamburger Menu  | `adb shell input keyevent KEYCODE_MENU`<br>`adb shell input keyevent 82`<br>`adb shell input keyevent 109`<br>`adb shell input keyevent 110` |
+| Rewind          | `adb shell input keyevent KEYCODE_MEDIA_REWIND`<br>`adb shell input keyevent 89`                  |
+| Play / Pause    | `adb shell input keyevent KEYCODE_MEDIA_PLAY_PAUSE`<br>`adb shell input keyevent 85`              |
+| Fast Forward    | `adb shell input keyevent KEYCODE_MEDIA_FAST_FORWARD`<br>`adb shell input keyevent 90`            |
+| Mute            | `adb shell input keyevent KEYCODE_VOLUME_MUTE`<br>`adb shell input keyevent 91`<br>`adb shell input keyevent 164` |
+| Volume Up       | `adb shell input keyevent KEYCODE_VOLUME_UP`<br>`adb shell input keyevent 24`<br>`adb shell input keyevent 300`|
+| Volume Down     | `adb shell input keyevent KEYCODE_VOLUME_DOWN`<br>`adb shell input keyevent 25`<br>`adb shell input keyevent 301`|
+| Channel Up      | `adb shell input keyevent KEYCODE_CHANNEL_UP`<br>`adb shell input keyevent 166`                   |
+| Channel Down    | `adb shell input keyevent KEYCODE_CHANNEL_DOWN`<br>`adb shell input keyevent 167`                 |
+| Settings Menu   | `adb shell input keyevent KEYCODE_SETTINGS`<br>`adb shell input keyevent 176`                     |
+| Live TV         | `adb shell input keyevent 297`                                                                    |
+| Prime Video     | `adb shell input keyevent 291`                                                                    |
+| Netflix         | `adb shell input keyevent 290`                                                                    |
+| Disney+         | `adb shell input keyevent 292`                                                                    |
+| Hulu            | `adb shell input keyevent 189`<br>`adb shell input keyevent 296`                                  |
+
+<br>
+
+### ADB Commands for other functions
+| Action                    | ADB Command(s)                 | Additional Info                                            |
+| ------------------------- | ------------------------------ | ---------------------------------------------------------- |
+| Antenna/Cable Input       | `adb shell input keyevent KEYCODE_TV`<br>`adb shell input keyevent 170` |                   |
+| Antenna/Cable Switch      | `adb shell input keyevent KEYCODE_TV_ANTENNA_CABLE`<br>`adb shell input keyevent 242`       |
+| Menu - Change Keyboard    | `adb shell input keyevent 63`  |                                                            |
+| Web Browser               | `adb shell input keyevent KEYCODE_EXPLORER`<br>`adb shell input keyevent 64`  |             |
+| "1" Button                | `adb shell input keyevent 188` | Optional programmable button on the Pro Remote             |
+| Add Bluetooth Device      | `adb shell input keyevent 190` |                                                            |
+| freevee                   | `adb shell input keyevent 201` |                                                            |
+| Voice view                | `adb shell input keyevent 298` | Voice view is an accessibility setting                     |
+| Screen Magnifier          | `adb shell input keyevent 302` | Screen Magnifier is an accessibility setting               |
+| Recents                   | `adb shell input keyevent KEYCODE_RECENTS`<br>`adb shell input keyevent 304` |              |
+| Luna                      | `adb shell input keyevent 305` |                                                            |
+| Restart                   | `adb shell reboot`<br>`adb shell input keyevent 306` |                                      |
+| Reset to Factory Defaults | `adb shell input keyevent 307` | **Use caution with this one!**                             |
+| Cycle through Resolutions | `adb shell input keyevent 311` |                                                            |
+| Search                    | `adb shell input keyevent 319` | Search with an onscreen keyboard                           |
+| Captions Menu             | `adb shell input keyevent KEYCODE_CAPTIONS`<br>`adb shell input keyevent 175` |             |
+| Sleep                     | `adb shell input keyevent KEYCODE_SLEEP`<br>`adb shell input keyevent 223` |                | 
+| Wake                      | `adb shell input keyevent KEYCODE_WAKEUP`<br>`adb shell input keyevent 224` |               |
+| Apps                      | `adb shell am start -n com.amazon.venezia/com.amazon.venezia.grid.AppsGridLauncherActivity` | |
+| 0                       | `adb shell input keyevent KEYCODE_NUMPAD_0`<br>`adb shell input keyevent 7`<br>`adb shell input keyevent 144`||
+| 1                       | `adb shell input keyevent KEYCODE_NUMPAD_1`<br>`adb shell input keyevent 8`<br>`adb shell input keyevent 145`||
+| 2                       | `adb shell input keyevent KEYCODE_NUMPAD_2`<br>`adb shell input keyevent 9`<br>`adb shell input keyevent 146`||
+| 3                       | `adb shell input keyevent KEYCODE_NUMPAD_3`<br>`adb shell input keyevent 10`<br>`adb shell input keyevent 147`||
+| 4                       | `adb shell input keyevent KEYCODE_NUMPAD_4`<br>`adb shell input keyevent 11`<br>`adb shell input keyevent 148`||
+| 5                       | `adb shell input keyevent KEYCODE_NUMPAD_5`<br>`adb shell input keyevent 12`<br>`adb shell input keyevent 149`||
+| 6                       | `adb shell input keyevent KEYCODE_NUMPAD_6`<br>`adb shell input keyevent 13`<br>`adb shell input keyevent 150`||
+| 7                       | `adb shell input keyevent KEYCODE_NUMPAD_7`<br>`adb shell input keyevent 14`<br>`adb shell input keyevent 151`||
+| 8                       | `adb shell input keyevent KEYCODE_NUMPAD_8`<br>`adb shell input keyevent 15`<br>`adb shell input keyevent 152`||
+| 9                       | `adb shell input keyevent KEYCODE_NUMPAD_9`<br>`adb shell input keyevent 16`<br>`adb shell input keyevent 153`||
+| Alexa Voice Button      | `adb shell input keyevent 165`   |                                                            |
+| Switch Input (side menu)| `adb shell input keyevent KEYCODE_TV_INPUT`<br>`adb shell input keyevent 178` |               |
+| HDMI1                   | `adb shell input keyevent KEYCODE_TV_INPUT_HDMI_1`<br>`adb shell input keyevent 243`|         |
+| HDMI2                   | `adb shell input keyevent KEYCODE_TV_INPUT_HDMI_2`<br>`adb shell input keyevent 244`|         |
+| HDMI3                   | `adb shell input keyevent KEYCODE_TV_INPUT_HDMI_3`<br>`adb shell input keyevent 245`|         |
+| HDMI4                   | `adb shell input keyevent KEYCODE_TV_INPUT_HDMI_4`<br>`adb shell input keyevent 246`|         |
