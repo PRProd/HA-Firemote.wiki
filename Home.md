@@ -12,6 +12,7 @@
      - [Create a Custom Button for the Community](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-the-community)
    - [CEC for Volume, Power, and other controls](https://github.com/PRProd/HA-Firemote/wiki#cec-for-volume-power-and-other-controls)
    - [How Does Firemote Send commands to my devices?](https://github.com/PRProd/HA-Firemote/wiki#how-does-firemote-send-commands-to-my-devices)
+   - [Which languages are currently supported](https://github.com/PRProd/HA-Firemote/wiki/Home/_edit#which-languages-are-currently-supported)
  - [FAQ](https://github.com/PRProd/HA-Firemote/wiki#faq)
    - [Why won't the volume, mute, and/or power buttons work from my Firemote card?](https://github.com/PRProd/HA-Firemote/wiki#why-wont-the-volume-mute-andor-power-buttons-work-from-my-firemote-card)
    - [Why don't any of the buttons on the Firemote work at all?](https://github.com/PRProd/HA-Firemote/wiki#why-dont-any-of-the-buttons-on-the-firemote-work-at-all)
@@ -141,6 +142,17 @@ If you need help or would like to read more about using CEC controls with Firemo
 <br><br>
 ### How Does Firemote Send commands to my devices?
  TODO
+<br><br>
+### Which languages are currently supported?
+The Firemote project is written in English.  Occasionally this causes issues for Apple TV users who might be unable to launch the Apple native apps with Firemote.  It could also cause some confusion when it comes to setup and configuration for new users.
+
+Currently supported languages:
+ - da
+ - en
+ - nl
+ - pt
+ - pt-BR
+
 <br><br>
 ## FAQ
 ###  Why won't the volume, mute, and/or power buttons work from my Firemote card?
