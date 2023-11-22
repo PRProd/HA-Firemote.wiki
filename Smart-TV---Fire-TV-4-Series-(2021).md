@@ -47,7 +47,7 @@ None
 | Action          | ADB Command(s)                                                                |
 | --------------- | ----------------------------------------------------------------------------- |
 | Toggle Power    | `adb shell input keyevent KEYCODE_POWER`<BR>`adb shell input keyevent 26`<br>`adb shell input keyevent 303`|
-| Alexa Button    |                                                                               |
+| Alexa Button    | `adb shell sendevent /dev/input/event0 1 217 1 && sendevent /dev/input/event0 0 0 0 && sendevent /dev/input/event0 1 217 0 && sendevent /dev/input/event0 0 0 0`  |
 | D-Pad Up        | `adb shell 'sendevent /dev/input/event0 1 103 1 && sendevent /dev/input/event0 0 0 0 && sendevent /dev/input/event0 1 103 0 && sendevent /dev/input/event0 0 0 0'`<br>`adb shell input keyevent KEYCODE_DPAD_UP`<br>`adb shell input keyevent 19`   |
 | D-Pad Down      | `adb shell 'sendevent /dev/input/event0 1 108 1 && sendevent /dev/input/event0 0 0 0 && sendevent /dev/input/event0 1 108 0 && sendevent /dev/input/event0 0 0 0'`<br>`adb shell input keyevent KEYCODE_DPAD_DOWN`<br>`adb shell input keyevent 20` |
 | D-Pad Left      | `adb shell 'sendevent /dev/input/event0 1 105 1 && sendevent /dev/input/event0 0 0 0 && sendevent /dev/input/event0 1 105 0 && sendevent /dev/input/event0 0 0 0'`<br>`adb shell input keyevent KEYCODE_DPAD_LEFT`<br>`adb shell input keyevent 21` |
