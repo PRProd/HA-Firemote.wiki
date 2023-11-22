@@ -144,7 +144,7 @@ If you need help or would like to read more about using CEC controls with Firemo
  TODO
 <br><br>
 ### Which languages are currently supported?
-The Firemote project is written in English.  Occasionally this causes issues for Apple TV users who might be unable to launch the Apple native apps with Firemote.  It could also cause some confusion when it comes to setup and configuration for new users.
+The Firemote project is written in English.  Occasionally this causes issues for Apple TV users who might be unable to launch the Apple native apps with Firemote.  It could also cause some confusion when it comes to setup and configuration for new users.  If your language is not currently supported, please consider opening a [new language support request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=Region+Issue%2Cenhancement&projects=&template=New_Language_Support.yaml&title=%5BNew+Language+Support%5D%3A+)
 
 Currently supported languages:
  - da
@@ -185,7 +185,7 @@ For extra credit, you could submit a request to have your device added!  It's si
 <br>
 
 ### Why do only some of the Firemote buttons for the Apps that came with my Apple TV work properly, while others don't?
-Apple TV app shortcuts work simply by passing the name of the app to the apple tv remote entity.  Firemote is built and tested against an environment that uses English as the primary language.  In some scenarios, built-in Apple TV apps use language app specific names, which is why asking it to open the English version of that app's name does not work.  In order to overcome this, I request that you click the [Issues](https://github.com/PRProd/HA-Firemote/issues) button at the top of this page so we can work together and make all of these buttons work in your native language.
+Apple TV app shortcuts work simply by passing the name of the app to the apple tv remote entity.  Firemote is built and tested against an environment that uses English as the primary language.  In some scenarios, built-in Apple TV apps use language app specific names, which is why asking it to open the English version of that app's name does not work.  In order to overcome this, I request that you open a [new language support request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=Region+Issue%2Cenhancement&projects=&template=New_Language_Support.yaml&title=%5BNew+Language+Support%5D%3A+) so we can work together and make all of these buttons work as intended.
 <br>
 <br>
 
