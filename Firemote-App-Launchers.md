@@ -108,6 +108,7 @@ Options:
 | nostv                  | NOSTV                 | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | now-tv                 | Now TV                |               | ✓            |                    |                |                |
 | npo                    | NPO (NL)              | ✓             |              | ✓                  | ✓              | ✓              |
+| nrk-tv                 | NRK TV                | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | optus-sport            | Optus Sport (AU)      | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | ott-navigator          | OTT Navigator         |               | ✓            | ✓                  | ✓              | ✓              |
 | oqee-by-free           | OQEE by Free (FR)     | ✓             | ✓            | ✓                  |                |                |
@@ -153,6 +154,7 @@ Options:
 | stream-tv              | StreamTV              |               | ✓            | ✓                  | ✓              | ✓              |
 | streamz                | streamz (BE)          | ✓             |              | ✓                  | ✓              | ✓              |
 | stremio                | Stremio               |               | ✓            | ✓                  | ✓              | ✓              |
+| strim                  | Strim                 | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | surfshark-vpn          | Surfshark VPN         |               | ✓            | ✓                  | ✓              | ✓              |
 | svt-play               | SVT Play              | ✓             |              | ✓                  | ✓              | ✓              |
 | swiftfin               | Swiftfin              | ✓             |              |                    |                |                |
@@ -183,6 +185,7 @@ Options:
 | videoland              | Videoland (NL)        | ✓             |              | ✓                  | ✓              | ✓              |
 | vlc                    | VLC                   | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | volleyball-tv          | Volleyball TV         | ✓             |              | ✓                  | ✓              | ✓              |
+| voyo-cz                | Voyo.cz               | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | vtm-go                 | VTM GO (BE)           | ✓             |              | ✓                  | ✓              | ✓              |
 | vrt-max                | VRT MAX (BE)          | ✓             |              | ✓                  | ✓              | ✓              |
 | waipuTV                | Waipu TV (DE)         |               | ✓            | ✓                  | ✓              | ✓              |
