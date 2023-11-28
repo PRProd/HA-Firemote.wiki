@@ -16,7 +16,8 @@
  - [FAQ](https://github.com/PRProd/HA-Firemote/wiki#faq)
    - [Why won't the volume, mute, and/or power buttons work from my Firemote card?](https://github.com/PRProd/HA-Firemote/wiki#why-wont-the-volume-mute-andor-power-buttons-work-from-my-firemote-card)
    - [Why don't any of the buttons on the Firemote work at all?](https://github.com/PRProd/HA-Firemote/wiki#why-dont-any-of-the-buttons-on-the-firemote-work-at-all)
-   - [Why isn't my Amazon Fire Device supported?](https://github.com/PRProd/HA-Firemote/wiki#why-isnt-my-amazon-fire-device-supported)
+   - [How do I get a new kind of device added?](https://github.com/PRProd/HA-Firemote/wiki/Home/_edit#i-own-a-device-that-isnt-a-part-of-any-of-the-existing-device-families-can-it-be-added)
+   - [Why isn't my Amazon Fire Device supported?](https://github.com/PRProd/HA-Firemote/wiki/Home/_edit#why-isnt-the-model-of-my-amazon-fire-device-supported)
    - [Why do only some of the Firemote buttons for the Apps that came with my Apple TV work properly, while others don't?](https://github.com/PRProd/HA-Firemote/wiki#why-do-only-some-of-the-firemote-buttons-for-the-apps-that-came-with-my-apple-tv-work-properly-while-others-dont)
    - [I want a shortcut button for an app I use frequently, but it's not on the list. Can it be added?](https://github.com/PRProd/HA-Firemote/wiki#i-want-a-shortcut-button-for-an-app-i-use-frequently-but-its-not-on-the-list--can-it-be-added)
    - [How do I report a problem, make a request, or talk about stuff?](https://github.com/PRProd/HA-Firemote/wiki#how-do-i-report-a-problem-make-a-request-or-talk-about-stuff)
@@ -79,8 +80,62 @@ Do you have an app that you'd like to launch from Firemote, but it's not yet ava
  - After you have submitted the request, if the app on the platform you requested is available to download for free in the U.S. region, your request will likely be completed and added to the next Firemote release.  If it is not available for me to easily download and confirm that it's working, I will contact you to request more information.  Please do your best to reply in a timely manner.  I don't like having too many issues open at once.
 <br><br>
 #### Create a Custom Button for Yourself
-This functionality is not officially available, but can be found the the latest beta release [v3.1.0b3](https://github.com/PRProd/HA-Firemote/releases/tag/v3.1.0b3).  It is slated to be officially released with Firemote versions 3.1.0 and newer
-<br><br>
+You are not limited to only using the launcher buttons that come with Firemote.  Through YAML, you can define your own working buttons in one of two ways: defining a script or constructing a service call.
+
+Example:
+```yaml
+type: custom:firemote-card
+entity: media_player.fire_tv_192_168_107_88
+device_family: amazon-fire
+device_type: fire_tv_4_series
+compatibility_mode: default
+custom_launchers:
+  - friendly_name: flash the light
+    label: FLASH
+    image_path: https://upload.wikimedia.org/wikipedia/commons/2/28/Flash-outlined-thin-circular-button.svg
+    color: red
+    background: white
+    script: flashthelablight
+  - friendly_name: Red Lamp
+    label: red
+    icon: mdi:lamp
+    color: red
+    background: blue
+    service: light.toggle
+    target:
+      entity_id: light.bedroom_lamp
+    data:
+      color_name: red
+      transition: 2
+      brightness_pct: 100
+app_launch_1: customlauncher flash the light
+app_launch_2: customlauncher Red Lamp
+scale: '110'
+```
+<br>
+
+YAML usage:
+| Key           | Value           | Required                  | Description                                                                     |
+| ------------- | --------------- | ------------------------- | ------------------------------------------------------------------------------- |
+| friendly_name | string          | yes                       | This is the name that will appear in the GUI app selector dropdown              |
+| label         | string          | no                        | The text that will appear on the button                                         |
+| icon          | mdi icon name   | no                        | a valid mdi icon name<br> ex: mdi:lamp                                          |
+| image_path    | url             | no                        | path to an image resource                                                       |
+| color         | css color value | no                        | custom color for your text label or your mdi icon<br>ex: white<br>ex: '#ff0000' |
+| background    | css color value | no                        | custom color for your button's background<br>ex: green<br>ex: '#ffffff'         |
+| script        | string          | yes if calling a script   | The name of your Home Assistant script                                          |
+| service       | string          | yes if not using a script | The name of the Home Assistant service you want to call                         |
+| target        | object          | yes if not using a script | Define the entity for your service to act upon                                  |
+| data          | object          | no                        | optional parameters for your service call                                       |
+
+
+Once defined, a custom button can be assigned to a Firemote button location through the YAML config itself, or it can be selected through the Visual Editor dropdown
+
+![image](https://github.com/PRProd/HA-Firemote/assets/25486599/ce6ccb6c-fae1-4757-8ee8-087831e4b5b5)
+
+<br>
+<br>
+
 #### Create a Custom Button for the Community
 If you are comfortable with Git and understand how to make a pull request, here is a list of the standards (subject to change) and the locations of where to make your code modifications.
 
@@ -143,7 +198,7 @@ If you need help or would like to read more about using CEC controls with Firemo
    - [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#nvidia-shield)
 <br><br>
 ### How Does Firemote Send commands to my devices?
- TODO
+Firemote isn't an integration, it's just a Home Assistant (lovelace) card that is designed to interact with your media player devices in the most efficient way possible.  EVERYTHING that Firemote can do, you could do too through scripts and commands.
 <br><br>
 ### Which languages are currently supported?
 The Firemote project is written in English.  Occasionally this causes issues for Apple TV users who might be unable to launch the Apple native apps with Firemote.  It could also cause some confusion when it comes to setup and configuration for new users.  If your language is not currently supported, please consider opening a [new language support request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=Region+Issue%2Cenhancement&projects=&template=New_Language_Support.yaml&title=%5BNew+Language+Support%5D%3A+)
@@ -179,10 +234,15 @@ Due to the way the Apple TV Home Assistant integration is built, an Apple TV sty
  * If the Default Compatibility Mode is not working on your device, and you've checked every other step, slowly choose "event0", "event1", etc. and test your remote buttons under each mode.  One of these will work.
 <br>
 
-### Why isn't my Amazon Fire Device supported?
+### I own a device that isn't a part of any of the existing device families, can it be added?
+Yes!  In fact, there is a poll in the discussion group called [Vote for what gets added next](https://github.com/PRProd/HA-Firemote/discussions/41) where the community can help decide which new device family will gain Firemote support next.  If your device isn't on the ballot, no problem!  Just vote for "Other" and write the name of your device in the discussion thread below.
+<br>
+<br>
+
+### Why isn't the model of my Amazon Fire Device supported?
 There are over 40 kinds of Amazon Fire devices, so it will take a while to gain properly tested support for all of them.  If Firemote doesn't support your Amazon Fire device yet, you can still use Firemote!  Simply choose a supported device that is similar to the one that you have (preferably a remote that looks the same as your physical remote), then you can test different compatibility modes to find out which one works the best.<br>
 
-For extra credit, you could submit a request to have your device added!  It's simple!  Click on the [Issues](https://github.com/PRProd/HA-Firemote/issues) button on the top of this page, click 'New Issue' and then click the "Get Started" button next to the "Device Support Request" option.  Your help is VERY appreciated!
+The **BEST** option for everyone is if you would submit a request to have your device added!  It's simple!  Just open a new [Amazon Fire TV Device Support Request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=New+Device+Support%2Cenhancement&projects=&template=device_support_request.yaml&title=%5BAmazon+Fire+TV+Device+Support%5D%3A+), fill out the quick and easy form, and you're done!
 <br>
 <br>
 
@@ -192,7 +252,7 @@ Apple TV app shortcuts work simply by passing the name of the app to the apple t
 <br>
 
 ### I want a shortcut button for an app I use frequently, but it's not on the list.  Can it be added?
-Absolutely!  Simply ask!  Here's how: Click the [Issues](https://github.com/PRProd/HA-Firemote/issues) button at the top of this page, click 'New Issue' and then click the "Get Started" button next to the "App Shortcut Request" option.  Your request is important to you and likely important to others as well!  If the app is easily downloaded through your device's official store (not sideloaded), your request will be granted ASAP.
+Absolutely!  Simply ask!  Here's how: From the [Issues](https://github.com/PRProd/HA-Firemote/issues) menu, simply start a new [App Shortcut Request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=New+App+Shortcut%2Cenhancement&projects=&template=App_Shortcut_Request.yaml&title=%5BNew+App+Shortcut%5D%3A+).  If you absolutely cannot wait, you can also [build your own launcher button](https://github.com/PRProd/HA-Firemote#launcher-button-customizations) using YAML.
 <br>
 <br>
 
@@ -205,6 +265,7 @@ Click on the [Issues](https://github.com/PRProd/HA-Firemote/issues) button at th
 <br><br>
 
 ## How can I contribute?
+ - Did you install Firemote through HACS?  If you did, and it was easy, visit the [HACS Github Page](https://github.com/hacs/default) and give their project a star!  There should be thousands, but for some reason they don't have many.  Give them some love!
  - Give this GitHub project a star!  Not only does it help more people see it, but it also kicks off an automation that plays an encouraging little tune at my workstation.  It's great!
  - Take a look at the current [discussions board](https://github.com/PRProd/HA-Firemote/discussions) to see if anything is tagged with "Help Wanted".
  - Since it is personally expensive for me to purchase, evaluate, and develop integrations for all of your requests, I've set up an [Amazon Wish List (US)](https://www.amazon.com/hz/wishlist/ls/2UDS10RPJ6F5K?ref_=wl_share) and an [Amazon Wish List (DE)](https://www.amazon.de/hz/wishlist/ls/HFABU3R70GWE?ref_=wl_share) for any of you who are feeling incredibly generous and want to send me something that I don't already own.
