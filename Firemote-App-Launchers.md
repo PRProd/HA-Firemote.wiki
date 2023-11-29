@@ -39,6 +39,7 @@ Options:
 | discovery-plus         | Discovery +           | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | dish-anywhere          | Dish Anywhere         |               | ✓            | ✓                  | ✓              | ✓              |
 | disney-plus            | Disney +              | ✓             | ✓            | ✓                  | ✓              | ✓              |
+| downloader             | Downloader            |               | ✓            | ✓                  | ✓              | ✓              |
 | dropout                | DROPOUT               | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | drtv                   | DRTV                  | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | ds-video               | DS Video              | ✓             | ✓            | ✓                  | ✓              | ✓              |
@@ -76,6 +77,7 @@ Options:
 | israel-station         | Israel Station        |               | ✓            | ✓                  | ✓              | ✓              |
 | iVysílání-České-televize | iVysílání           | ✓             |              | ✓                  | ✓              | ✓              |
 | jellyfin               | Jellyfin              |               | ✓            | ✓                  | ✓              | ✓              |
+| joyn                   | Joyn                  |               | ✓            | ✓                  | ✓              | ✓              |
 | justwatch-streaming-guide | JustWatch - Streaming Guide | ✓    | ✓            | ✓                  | ✓              | ✓              |
 | kayo                   | Kayo Sports (AU)      | ✓             | ✓            |                    | ✓              | ✓              |
 | КиноПоиск              | КиноПоиск             |               | ✓            | ✓                  | ✓              | ✓              |
@@ -196,6 +198,7 @@ Options:
 | xfinityStream          | Xfinity Stream        | ✓             | ✓            |                    | ✓              |                |
 | youtube                | YouTube               | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | youtubekids            | YouTube Kids          | ✓             | ✓            | ✓                  | ✓              | ✓              |
+| youtube-revanced       | YouTube ReVanced      |               | ✓            | ✓                  | ✓              | ✓              |
 | youtubeTV              | YouTube TV            | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | zattoo                 | Zattoo                |               | ✓            |                    |                |                |
 | zdf-mediathek          | ZDF Mediathek         | ✓             | ✓            | ✓                  | ✓              | ✓              |
