@@ -205,6 +205,7 @@ The Firemote project is written in English.  Occasionally this causes issues for
 
 Currently supported languages:
  - da
+ - de (Visual Editor Only - Apple TV App name translations might still be needed)
  - en
  - nl
  - pt
