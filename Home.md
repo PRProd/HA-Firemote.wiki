@@ -1,5 +1,4 @@
 # HA Firemote - Wiki Home
-<a href="https://www.buymeacoffee.com/PRProd" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
  - [Introduction](https://github.com/PRProd/HA-Firemote/wiki#introduction)
  - [Resources](https://github.com/PRProd/HA-Firemote/wiki#resources)
@@ -14,10 +13,11 @@
    - [How Does Firemote Send commands to my devices?](https://github.com/PRProd/HA-Firemote/wiki#how-does-firemote-send-commands-to-my-devices)
    - [Which languages are currently supported](https://github.com/PRProd/HA-Firemote/wiki/#which-languages-are-currently-supported)
  - [FAQ](https://github.com/PRProd/HA-Firemote/wiki#faq)
+   - [I installed the Firemote Card, but I can't find it to add in my dashboard](https://github.com/PRProd/HA-Firemote/wiki#i-installed-the-firemote-card-but-i-cant-find-it-to-add-in-my-dashboard)
    - [Why won't the volume, mute, and/or power buttons work from my Firemote card?](https://github.com/PRProd/HA-Firemote/wiki#why-wont-the-volume-mute-andor-power-buttons-work-from-my-firemote-card)
    - [Why don't any of the buttons on the Firemote work at all?](https://github.com/PRProd/HA-Firemote/wiki#why-dont-any-of-the-buttons-on-the-firemote-work-at-all)
-   - [How do I get a new kind of device added?](https://github.com/PRProd/HA-Firemote/wiki/Home/_edit#i-own-a-device-that-isnt-a-part-of-any-of-the-existing-device-families-can-it-be-added)
-   - [Why isn't my Amazon Fire Device supported?](https://github.com/PRProd/HA-Firemote/wiki/Home/_edit#why-isnt-the-model-of-my-amazon-fire-device-supported)
+   - [How do I get a new kind of device added?](https://github.com/PRProd/HA-Firemote/wiki#i-own-a-device-that-isnt-a-part-of-any-of-the-existing-device-families-can-it-be-added)
+   - [Why isn't my Amazon Fire Device supported?](https://github.com/PRProd/HA-Firemote/wiki#why-isnt-the-model-of-my-amazon-fire-device-supported)
    - [Why do only some of the Firemote buttons for the Apps that came with my Apple TV work properly, while others don't?](https://github.com/PRProd/HA-Firemote/wiki#why-do-only-some-of-the-firemote-buttons-for-the-apps-that-came-with-my-apple-tv-work-properly-while-others-dont)
    - [I want a shortcut button for an app I use frequently, but it's not on the list. Can it be added?](https://github.com/PRProd/HA-Firemote/wiki#i-want-a-shortcut-button-for-an-app-i-use-frequently-but-its-not-on-the-list--can-it-be-added)
    - [How do I report a problem, make a request, or talk about stuff?](https://github.com/PRProd/HA-Firemote/wiki#how-do-i-report-a-problem-make-a-request-or-talk-about-stuff)
@@ -213,6 +213,11 @@ Currently supported languages:
 
 <br><br>
 ## FAQ
+### I installed the Firemote Card, but I can't find it to add in my dashboard
+This tends to happen when your Home Assistant UI needs a refresh.  The best way to do this is through [force clearing your Home Assistant cache](https://github.com/PRProd/HA-Firemote/wiki/Force-a-Refresh) and trying again.
+<br>
+<br>
+
 ###  Why won't the volume, mute, and/or power buttons work from my Firemote card?
 In many cases, your remote control sends commands for volume, mute, and power to your TV or receiver using the IR emitter on the front of the physical remote control.  These IR commands cannot be sent in a traditional Home Assistant setup.
 <br>
