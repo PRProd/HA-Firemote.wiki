@@ -1,9 +1,9 @@
 ## Current Support Overview
 | Check              | Status  | Last Update                                                                    | Related Info |
 | ------------------ |  ----   | -----------------------------------------------------------------------------  | ------------ |
-| Firemote Support   | Pending |                                                                                | @PRProd      |
+| Firemote Support   | Yes     |                                                                                | @PRProd      |
 | Author Verified    | No      |                                                                                |              |
-| Community Verified | No      | [Issue #43](https://github.com/PRProd/HA-Firemote/issues/43) currently open    | @berta17     |
+| Community Verified | Yes     |                                                                                | @berta17     |
 
 ***
 
