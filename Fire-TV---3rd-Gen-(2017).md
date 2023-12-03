@@ -1,9 +1,9 @@
 ## Current Support Overview
 | Check              | Status  | Last Update                                                                    | Related Info |
 | ------------------ |  -----  | -----------------------------------------------------------------------------  | ------------ |
-| Firemote Support   | Pending |                                      | [#64](https://github.com/PRProd/HA-Firemote/issues/64) |
+| Firemote Support   | Yes     |                                      | [#64](https://github.com/PRProd/HA-Firemote/issues/64) |
 | Author Verified    | No      |                                                                                |              |
-| Community Verified | Pending |                                                    | [@PlayedIn](https://github.com/PlayedIn) |
+| Community Verified | Yes     |                                                    | [@PlayedIn](https://github.com/PlayedIn) |
 
 ***
 
