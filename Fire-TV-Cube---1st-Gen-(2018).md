@@ -1,9 +1,9 @@
 ## Current Support Overview
 | Check              | Status   | Last Update                                                                      | Related Info |
 | ------------------ |  ------  | -------------------------------------------------------------------------------- | ------------ |
-| Firemote Support   |          |                                                                                  |              |
-| Author Verified    |          |                                                                                  |              |
-| Community Verified |          |  [#29](https://github.com/PRProd/HA-Firemote/issues/29) - Request from [@raymatos](https://github.com/raymatos)                     | [@raymatos](https://github.com/raymatos)    |
+| Firemote Support   |  Yes     |                                                                                  |              |
+| Author Verified    |  No      |                                                                                  |              |
+| Community Verified |  No      |                                                   | [@raymatos](https://github.com/raymatos)    |
 
 ***
 
