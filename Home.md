@@ -207,6 +207,7 @@ Currently supported languages:
  - da
  - de (Visual Editor Only - Apple TV App name translations might still be needed)
  - en
+ - lt (Visual Editor Only - Apple TV App name translations might still be needed)
  - nl
  - pt
  - pt-BR
