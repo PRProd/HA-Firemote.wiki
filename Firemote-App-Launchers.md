@@ -25,6 +25,8 @@ Options:
 | bgtime-tv              | bgtime.tv             | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | binge-au               | Binge (AU)            | ✓             | ✓            | ✓                  | ✓              | ✓              |
 | bookmarker-1           | Bookmarker 1          |               | ✓            |                    |                |                |
+| cctv-viewer            | CCTV Viewer           | ✓             |              |                    |                |                |
+| cgates-tv              | Cgates TV             |               | ✓            | ✓                  | ✓              | ✓              |
 | channel-four           | Channel 4             | ✓             |              |                    |                |                |
 | channels-dvr           | Channels: whole home DVR  | ✓         | ✓            | ✓                  | ✓              | ✓              |
 | cnn                    | CNN                   | ✓             | ✓            | ✓                  | ✓              | ✓              |
