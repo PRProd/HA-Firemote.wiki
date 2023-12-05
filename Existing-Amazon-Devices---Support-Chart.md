@@ -45,7 +45,7 @@ If your device is listed here, and is not yet officially supported by Firemote, 
 * [Fire TV Stick - Basic Edition (2017)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick---Basic-Edition-(2017)) - **Supported**
 * [Fire TV Stick - 1st Gen (2014)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick-1st-Gen-(2014)) - **Supported**
 * [Fire TV - 3rd Gen (2017)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV---3rd-Gen-(2017)) - **Supported**
-* [Fire TV - 2nd Gen (2015)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-%E2%80%90-2nd-Gen-(2015)) - **Coming Soon**
+* [Fire TV - 2nd Gen (2015)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-%E2%80%90-2nd-Gen-(2015)) - **Supported**
 * Fire TV - 1st Gen (2014)
 
 
