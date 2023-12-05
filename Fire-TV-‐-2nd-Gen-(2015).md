@@ -5,9 +5,9 @@
 ## Current Firemote Support
 | Check              | Status | Last Update                                                                    | Related Info |
 | ------------------ |  ----  | -----------------------------------------------------------------------------  | ------------ |
-| Firemote Support   | Pending|                                                                                |              |
+| Firemote Support   | Yes    |                                                                                |              |
 | Author Verified    | No     |                                                                                |              |
-| Community Verified | No     |                                    | [#268](https://github.com/PRProd/HA-Firemote/issues/268) |
+| Community Verified | Yes    |                                    | [#268](https://github.com/PRProd/HA-Firemote/issues/268) |
 
 ***
 
@@ -20,10 +20,11 @@
 | WOWLAN                     | /dev/input/event3 |                             |
 | amazon_touch               | /dev/input/event4 |                             |
 | kcmouse                    | /dev/input/event5 | mouse                       |
+| Amazon Fire TV Remote      | /dev/input/event6 | A physical remote control that appears only when a remote is currently attached/associated with this device |
 
 
 ***
 
 ## Firemote device specific settings and button overrides
- * **Default Event Setting:** event3
+ * **Default Event Setting:** event6
 
