@@ -198,7 +198,13 @@ If you need help or would like to read more about using CEC controls with Firemo
    - [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#nvidia-shield)
 <br><br>
 ### How Does Firemote Send commands to my devices?
-Firemote isn't an integration, it's just a Home Assistant (lovelace) card that is designed to interact with your media player devices in the most efficient way possible.  EVERYTHING that Firemote can do, you could do too through scripts and commands.
+Firemote isn't an integration, it is a Home Assistant (lovelace) card.  This card is designed to interact with your media player devices in the most efficient way possible.  Because it is not an integration, Firemote requires Home Assistant integrations to work.  Any function that Firemote is capable of preforming could also be done without the Firemote card through Home Assistant commands and scripts.
+
+The Firemote project exists to accomplish two main goals:
+ 1. To provide a Home Assistant card that not only visually matches the physical remote control that shipped with a media player device, but also to allow the flexibility to configure the remote buttons in a way that works best for each individual user.
+ 2. To save its users from the time and hassle of researching, programming, and testing Home Assistant commands to fully control their devices through Home Assistant by doing that work for them.
+
+Can Firemote controls be exposed to scripts and voice commands?  No.  As far as I'm aware, there isn't a way to glue a card's buttons and functions to a script or voice command.
 <br><br>
 ### Which languages are currently supported?
 The Firemote project is written in English.  Occasionally this causes issues for Apple TV users who might be unable to launch the Apple native apps with Firemote.  It could also cause some confusion when it comes to setup and configuration for new users.  If your language is not currently supported, please consider opening a [new language support request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=Region+Issue%2Cenhancement&projects=&template=New_Language_Support.yaml&title=%5BNew+Language+Support%5D%3A+)
