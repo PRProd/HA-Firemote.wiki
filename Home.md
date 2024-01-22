@@ -1,6 +1,7 @@
 # HA Firemote - Wiki Home
 
  - [Introduction](https://github.com/PRProd/HA-Firemote/wiki#introduction)
+   - [How Does Firemote Send commands to my devices?](https://github.com/PRProd/HA-Firemote/wiki#how-does-firemote-send-commands-to-my-devices)
  - [Resources](https://github.com/PRProd/HA-Firemote/wiki#resources)
    - [Forums](https://github.com/PRProd/HA-Firemote/wiki#forums)
    - [Device Support Information](https://github.com/PRProd/HA-Firemote/wiki#devices-officially-supported-by-firemote)
@@ -10,8 +11,6 @@
      - [Create a Custom Button for Yourself](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-yourself)
      - [Create a Custom Button for the Community](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-the-community)
    - [CEC for Volume, Power, and other controls](https://github.com/PRProd/HA-Firemote/wiki#cec-for-volume-power-and-other-controls)
-   - [How Does Firemote Send commands to my devices?](https://github.com/PRProd/HA-Firemote/wiki#how-does-firemote-send-commands-to-my-devices)
-   - [Which languages are currently supported](https://github.com/PRProd/HA-Firemote/wiki/#which-languages-are-currently-supported)
  - [FAQ](https://github.com/PRProd/HA-Firemote/wiki#faq)
    - [I installed the Firemote Card, but I can't find it to add in my dashboard](https://github.com/PRProd/HA-Firemote/wiki#i-installed-the-firemote-card-but-i-cant-find-it-to-add-in-my-dashboard)
    - [Why won't the volume, mute, and/or power buttons work from my Firemote card?](https://github.com/PRProd/HA-Firemote/wiki#why-wont-the-volume-mute-andor-power-buttons-work-from-my-firemote-card)
@@ -19,7 +18,9 @@
    - [How do I get a new kind of device added?](https://github.com/PRProd/HA-Firemote/wiki#i-own-a-device-that-isnt-a-part-of-any-of-the-existing-device-families-can-it-be-added)
    - [Why isn't my Amazon Fire Device supported?](https://github.com/PRProd/HA-Firemote/wiki#why-isnt-the-model-of-my-amazon-fire-device-supported)
    - [Why do only some of the Firemote buttons for the Apps that came with my Apple TV work properly, while others don't?](https://github.com/PRProd/HA-Firemote/wiki#why-do-only-some-of-the-firemote-buttons-for-the-apps-that-came-with-my-apple-tv-work-properly-while-others-dont)
+   - [Can Firemote controls be exposed to scripts and voice commands?](https://github.com/PRProd/HA-Firemote/wiki#can-firemote-controls-be-exposed-to-scripts-and-voice-commands)
    - [I want a shortcut button for an app I use frequently, but it's not on the list. Can it be added?](https://github.com/PRProd/HA-Firemote/wiki#i-want-a-shortcut-button-for-an-app-i-use-frequently-but-its-not-on-the-list--can-it-be-added)
+   - [Which languages are currently supported?](https://github.com/PRProd/HA-Firemote/wiki/#which-languages-are-currently-supported)
    - [How do I report a problem, make a request, or talk about stuff?](https://github.com/PRProd/HA-Firemote/wiki#how-do-i-report-a-problem-make-a-request-or-talk-about-stuff)
  - [How can I contribute?](https://github.com/PRProd/HA-Firemote/wiki#how-can-i-contribute)
 <br>
@@ -28,8 +29,14 @@
 If you're new to Firemote, and you haven't looked through the [README.md](https://github.com/PRProd/HA-Firemote/blob/main/README.md) file yet, I recommend doing that first before opening a new discussion or issue.  If you cannot find the answer you are looking for, then the resources below may be useful for you.
 
 If German is your native language, you might find this Youtube video to be helpful: https://www.youtube.com/watch?v=GdFiCbyN4Lk
+<br><br>
+### How Does Firemote Send commands to my devices?
+Firemote isn't an integration, it is a Home Assistant (lovelace) card.  This card is designed to interact with your media player devices in the most efficient way possible.  Because it is not an integration, Firemote requires Home Assistant integrations to work.  Any function that Firemote is capable of preforming could also be done without the Firemote card through Home Assistant commands and scripts.
 
-<br>
+The Firemote project exists to accomplish two main goals:
+ 1. To provide a Home Assistant card that not only visually matches the physical remote control that shipped with a media player device, but also to allow the flexibility to configure the remote buttons in a way that works best for each individual user.
+ 2. To save its users from the time and hassle of researching, programming, and testing Home Assistant commands to fully control their devices through Home Assistant by doing that work for them.
+
 
 ## Resources
 ### Forums
@@ -37,16 +44,11 @@ The Firemote [Discussions](https://github.com/PRProd/HA-Firemote/discussions) pa
 
 Feel free to join us over at the [FIREMOTE-GENERAL-CHAT Discord channel](https://discord.gg/2JaTmxX7) (English)
 
-There are a few conversation threads on [Reddit](https://www.reddit.com/search/?q=firemote) and on the [Home Assistant Community Forum](https://community.home-assistant.io/search?q=Firemote) but if you want the attention of the project maintainer, your safest bet is to communicate here through GitHub.
+There are a few conversation threads on [Reddit](https://www.reddit.com/search/?q=firemote) and on the [Home Assistant Community Forum](https://community.home-assistant.io/search?q=Firemote) but if you want the attention of the project maintainer, the best option is to communicate here through GitHub.
 
 If you believe you have found a bug, or would like to request a feature, then the [Issues](https://github.com/PRProd/HA-Firemote/issues) page is a great place to look first.  If there isn't an open issue concerning your topic, then you may want to [open a new issue](https://github.com/PRProd/HA-Firemote/issues/new/choose).
 
-If you would like to share the Firemote project with a friend or on a forum, you can post this link https://github.com/PRProd/HA-Firemote or if the forum supports it, you can post this code:
-```
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://camo.githubusercontent.com/d20afdeaa87e4b5eb55d72ab709263151bfed2f2f121712ee852aa8cb730f4ad/68747470733a2f2f6d792e686f6d652d617373697374616e742e696f2f6261646765732f686163735f7265706f7369746f72792e737667)](https://my.home-assistant.io/redirect/hacs_repository/?owner=PRProd&repository=HA-Firemote&category=plugin)
-```
-It will generate this graphical link:
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://camo.githubusercontent.com/d20afdeaa87e4b5eb55d72ab709263151bfed2f2f121712ee852aa8cb730f4ad/68747470733a2f2f6d792e686f6d652d617373697374616e742e696f2f6261646765732f686163735f7265706f7369746f72792e737667)](https://my.home-assistant.io/redirect/hacs_repository/?owner=PRProd&repository=HA-Firemote&category=plugin)
+If you would like to share the Firemote project with a friend or on a forum, you can post this link https://github.com/PRProd/HA-Firemote
 
 ***
 ### Devices Officially Supported by Firemote
@@ -196,27 +198,6 @@ If you need help or would like to read more about using CEC controls with Firemo
    - [Amazon Fire Devices](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#firetv-stick)
    - [Chromecast](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#chromecast)
    - [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#nvidia-shield)
-<br><br>
-### How Does Firemote Send commands to my devices?
-Firemote isn't an integration, it is a Home Assistant (lovelace) card.  This card is designed to interact with your media player devices in the most efficient way possible.  Because it is not an integration, Firemote requires Home Assistant integrations to work.  Any function that Firemote is capable of preforming could also be done without the Firemote card through Home Assistant commands and scripts.
-
-The Firemote project exists to accomplish two main goals:
- 1. To provide a Home Assistant card that not only visually matches the physical remote control that shipped with a media player device, but also to allow the flexibility to configure the remote buttons in a way that works best for each individual user.
- 2. To save its users from the time and hassle of researching, programming, and testing Home Assistant commands to fully control their devices through Home Assistant by doing that work for them.
-
-Can Firemote controls be exposed to scripts and voice commands?  No.  As far as I'm aware, there isn't a way to glue a card's buttons and functions to a script or voice command.
-<br><br>
-### Which languages are currently supported?
-The Firemote project is written in English.  Occasionally this causes issues for Apple TV users who might be unable to launch the Apple native apps with Firemote.  It could also cause some confusion when it comes to setup and configuration for new users.  If your language is not currently supported, please consider opening a [new language support request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=Region+Issue%2Cenhancement&projects=&template=New_Language_Support.yaml&title=%5BNew+Language+Support%5D%3A+)
-
-Currently supported languages:
- - da
- - de (Visual Editor Only - Apple TV App name translations might still be needed)
- - en
- - lt (Visual Editor Only - Apple TV App name translations might still be needed)
- - nl
- - pt
- - pt-BR
 
 <br><br>
 ## FAQ
@@ -264,18 +245,33 @@ Apple TV app shortcuts work simply by passing the name of the app to the apple t
 <br>
 <br>
 
+### Can Firemote controls be exposed to scripts and voice commands?
+No.  As far as I'm aware, there isn't a way to glue a card's buttons and functions to a script or voice command.
+<br>
+<br>
+
 ### I want a shortcut button for an app I use frequently, but it's not on the list.  Can it be added?
 Absolutely!  Simply ask!  Here's how: From the [Issues](https://github.com/PRProd/HA-Firemote/issues) menu, simply start a new [App Shortcut Request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=New+App+Shortcut%2Cenhancement&projects=&template=App_Shortcut_Request.yaml&title=%5BNew+App+Shortcut%5D%3A+).  If you absolutely cannot wait, you can also [build your own launcher button](https://github.com/PRProd/HA-Firemote#launcher-button-customizations) using YAML.
 <br>
+<br>
+
+### Which languages are currently supported?
+The Firemote project is written in English.  Occasionally this causes issues for Apple TV users who might be unable to launch the Apple native apps with Firemote.  It could also cause some confusion when it comes to setup and configuration for new users.  If your language is not currently supported, please consider opening a [new language support request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=Region+Issue%2Cenhancement&projects=&template=New_Language_Support.yaml&title=%5BNew+Language+Support%5D%3A+)
+
+Currently supported languages:
+ - da
+ - de (Visual Editor Only - Apple TV App name translations might still be needed)
+ - en
+ - lt (Visual Editor Only - Apple TV App name translations might still be needed)
+ - nl
+ - pt
+ - pt-BR
 <br>
 
 ### How do I report a problem, make a request, or talk about stuff?
 Click on the [Issues](https://github.com/PRProd/HA-Firemote/issues) button at the top of this page, click 'New Issue', and select the appropriate category for your needs.  You're also welcome to join or begin a new [discussion](https://github.com/PRProd/HA-Firemote/discussions) if that suits your needs.
 <br>
 <br>
-
-
-<br><br>
 
 ## How can I contribute?
  - Did you install Firemote through HACS?  If you did, and it was easy, visit the [HACS Github Page](https://github.com/hacs/default) and give their project a star!  There should be thousands, but for some reason they don't have many.  Give them some love!
