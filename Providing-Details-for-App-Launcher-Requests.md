@@ -49,3 +49,24 @@ Given the example above, I would copy and paste this text into the request form:
 
 <br>
 <br>
+
+
+## For Roku Devices
+When submitting a request to add an app button for a Roku device, the following procedure is required.
+
+IMPORTANT: Open the app on your Roku device **FIRST**
+1. Click on **Developer Tools**
+2. Open the **STATES** tab
+3. (optional) Type the name of your Roku media player entity to help you sort through the list
+4. Under the **Attributes** column, copy and paste the contents of **app_id**, **app_name**, and **source** into your app request submission.
+
+![image](https://github.com/PRProd/HA-Firemote/assets/25486599/7030b85a-511b-46b2-838f-01f98fecfe66)
+
+
+Given the example above, I would copy and paste this text into the request form:
+> app_id: 12<br>
+> app_name: Netflix<br>
+> source: Netflix<br>
+
+<br>
+<br>
