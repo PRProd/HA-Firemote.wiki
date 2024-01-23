@@ -79,6 +79,7 @@ Do you have an app that you'd like to launch from Firemote, but it's not yet ava
  - Review the [instructions](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests) for providing App Launcher Request details
    - [Amazon Fire, Chromecast, NVIDIA Shield, and Xiaomi Android devices](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests#for-fire-tv-chromecast-nvidia-shield-xiaomi-mi-and-other-android-based-devices)
    - [Apple TV Devices](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests#for-apple-tv-devices)
+   - [Roku Devices](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests#for-roku-devices)
  - Open a new [App Shortcut Request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=New+App+Shortcut%2Cenhancement&projects=&template=App_Shortcut_Request.yaml&title=%5BNew+App+Shortcut%5D%3A+) from the issues tab.
  - After you have submitted the request, if the app on the platform you requested is available to download for free in the U.S. region, your request will likely be completed and added to the next Firemote release.  If it is not available for me to easily download and confirm that it's working, I will contact you to request more information.  Please do your best to reply in a timely manner.  I don't like having too many issues open at once.
 <br><br>
@@ -259,10 +260,11 @@ Absolutely!  Simply ask!  Here's how: From the [Issues](https://github.com/PRPro
 ### Which languages are currently supported?
 The Firemote project is written in English.  Occasionally this causes issues for Apple TV users who might be unable to launch the Apple native apps with Firemote.  It could also cause some confusion when it comes to setup and configuration for new users.  If your language is not currently supported, please consider opening a [new language support request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=Region+Issue%2Cenhancement&projects=&template=New_Language_Support.yaml&title=%5BNew+Language+Support%5D%3A+)
 
-Currently supported languages:
+Currently supported languages: (listed as [ISO 639](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) language codes)
  - da
  - de (Visual Editor Only - Apple TV App name translations might still be needed)
  - en
+ - he (Visual Editor Only - Apple TV App name translations might still be needed)
  - lt (Visual Editor Only - Apple TV App name translations might still be needed)
  - nl
  - pt
