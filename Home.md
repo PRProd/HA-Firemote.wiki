@@ -57,7 +57,7 @@ Firemote has tested and currently supports devices from the following families o
  - [Apple TV](https://github.com/PRProd/HA-Firemote/wiki/Apple-TV-Device-Support-Chart)
  - Chromecast
  - [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Existing-NVIDIA-Shield-Devices-Support-Chart) 6/6 devices supported
- - Roku
+ - [Roku](https://github.com/PRProd/HA-Firemote/wiki/Roku-Device-Support-Chart)
  - Xiaomi Mi
 ### Devices Not Officially Supported by Firemote
 If you own a device that **IS** in one of the families listed above, but that device does not yet have official Firemote support, then I invite you to open a new [Device Support Request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=New+Device+Support%2Cenhancement&projects=&template=device_support_request.yaml&title=%5BNew+Device+Support%5D%3A+)
