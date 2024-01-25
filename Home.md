@@ -10,6 +10,7 @@
      - [Request a New Button](https://github.com/PRProd/HA-Firemote/wiki#request-a-new-button)
      - [Create a Custom Button for Yourself](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-yourself)
      - [Create a Custom Button for the Community](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-the-community)
+     - [Simulate a Long Button Press event]()
    - [CEC for Volume, Power, and other controls](https://github.com/PRProd/HA-Firemote/wiki#cec-for-volume-power-and-other-controls)
  - [FAQ](https://github.com/PRProd/HA-Firemote/wiki#faq)
    - [I installed the Firemote Card, but I can't find it to add in my dashboard](https://github.com/PRProd/HA-Firemote/wiki#i-installed-the-firemote-card-but-i-cant-find-it-to-add-in-my-dashboard)
@@ -192,7 +193,36 @@ Inside the static **styles** scroll down until you see app names listed, then co
         background: #ffffff;
     }
 ```
+<br>
+<br>
 
+#### Simulate a Long Button Press event
+The Firemote card does not currently have a way of sensing a "long press" on a remote button.  However, using the built in [custom launchers](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-yourself) feature, you can use a custom command to simulate the pressing and holding of a button on a physical remote.
+
+For example, In [discussion #270](https://github.com/PRProd/HA-Firemote/discussions/270) I provided this solution when asked how to simulate a long press on the Center/OK button of a Fire TV remote:
+```yaml
+type: custom:firemote-card
+entity: {YOUR ENTITY ID HERE}
+device_family: amazon-fire
+device_type: fire_stick_4k
+compatibility_mode: default
+custom_launchers:
+  - friendly_name: Longpress Select
+    label: L Select
+    color: red
+    background: white
+    service: androidtv.adb_command
+    target:
+      entity_id: {YOUR ENTITY ID HERE}
+    data:
+      command: >-
+        sendevent /dev/input/event4 1 28 1 && sendevent /dev/input/event4 0 0 0
+        && sleep 1 && sendevent /dev/input/event4 1 28 0 && sendevent
+        /dev/input/event4 0 0 0
+app_launch_1: customlauncher Longpress Select
+```
+<br>
+<br>
 
 ***
 ### CEC for Volume, Power, and other controls
