@@ -21,6 +21,7 @@
    - [Can Firemote controls be exposed to scripts and voice commands?](https://github.com/PRProd/HA-Firemote/wiki#can-firemote-controls-be-exposed-to-scripts-and-voice-commands)
    - [I want a shortcut button for an app I use frequently, but it's not on the list. Can it be added?](https://github.com/PRProd/HA-Firemote/wiki#i-want-a-shortcut-button-for-an-app-i-use-frequently-but-its-not-on-the-list--can-it-be-added)
    - [Why aren't there keyboard controls for Apple or Roku devices?](https://github.com/PRProd/HA-Firemote/wiki#why-arent-there-keyboard-controls-for-apple-or-roku-devices)
+   - [Why do I still need the ADB integration when there is an Android Remote Integration?](https://github.com/PRProd/HA-Firemote/wiki#why-do-i-still-need-the-adb-integration-when-there-is-an-android-remote-integration)
    - [Which languages are currently supported?](https://github.com/PRProd/HA-Firemote/wiki/#which-languages-are-currently-supported)
    - [How do I report a problem, make a request, or talk about stuff?](https://github.com/PRProd/HA-Firemote/wiki#how-do-i-report-a-problem-make-a-request-or-talk-about-stuff)
  - [How can I contribute?](https://github.com/PRProd/HA-Firemote/wiki#how-can-i-contribute)
@@ -260,6 +261,19 @@ Absolutely!  Simply ask!  Here's how: From the [Issues](https://github.com/PRPro
 
 ### Why aren't there keyboard controls for Apple or Roku devices?
 This is all a result of [how the Firemote card sends commands](https://github.com/PRProd/HA-Firemote/wiki#how-does-firemote-send-commands-to-my-devices).  The [Apple TV integration](https://www.home-assistant.io/integrations/apple_tv) for Home Assistant not include any keyboard/letter [button press commands](https://www.home-assistant.io/integrations/apple_tv#remote) for Firemote to hook into.  The [Roku Integration](https://www.home-assistant.io/integrations/roku) claims to have support for a [button literal](https://www.home-assistant.io/integrations/roku#remote) (which is how it is referred to in the [Roku API documentation](https://sdkdocs-archive.roku.com/External-Control-API_1611563.html#ExternalControlAPI-KeypressKeyValues)) but I have been unable to make that work.  [Issue 105776](https://github.com/home-assistant/core/issues/105776) was opened in the Home Assistant Github repo, but the author has not responded yet.
+<br>
+<br>
+
+### Why do I still need the ADB integration when there is an Android Remote Integration?
+You've likely noticed in the Firemote [setup instructions](https://github.com/PRProd/HA-Firemote?tab=readme-ov-file#download-and-setup-via-home-assistant-ui--hacs) that for several devices, the ADB integration is a requirement.  The reason for this comes down to using the best tool for the job.
+
+Between the two integrations, the [Android Debug Bridge / Android TV Integration](https://www.home-assistant.io/integrations/androidtv) can do almost all of the things that Firemote requires to control Android based devices.  The [Android TV Remote Integration](https://www.home-assistant.io/integrations/androidtv_remote) unfortunately does not currently have the same range of abilities and features. However, the benefit of adding the Android TV Remote Integration to your Firemote is that it can offer a level of speed and stability for some commands that just isn't possible through standard ADB commands.
+
+Firemote always defaults to using the ADB integration, but will choose to use the Android TV Remote integration based on these factors:
+ - If the Android TV Remote Integration has been configured
+ - If using the Android TV Remote Integration would have a speed advantage over the ADB integration
+
+The speed element is a big one!  ADB commands can introduce a serious lag because of how they work, where the commands sent using the Android TV integration can be nearly instantaneous.
 <br>
 <br>
 
