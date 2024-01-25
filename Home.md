@@ -10,7 +10,7 @@
      - [Request a New Button](https://github.com/PRProd/HA-Firemote/wiki#request-a-new-button)
      - [Create a Custom Button for Yourself](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-yourself)
      - [Create a Custom Button for the Community](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-the-community)
-     - [Simulate a Long Button Press event]()
+     - [Simulate a Long Button Press event](https://github.com/PRProd/HA-Firemote/wiki/#simulate-a-long-button-press-event)
    - [CEC for Volume, Power, and other controls](https://github.com/PRProd/HA-Firemote/wiki#cec-for-volume-power-and-other-controls)
  - [FAQ](https://github.com/PRProd/HA-Firemote/wiki#faq)
    - [I installed the Firemote Card, but I can't find it to add in my dashboard](https://github.com/PRProd/HA-Firemote/wiki#i-installed-the-firemote-card-but-i-cant-find-it-to-add-in-my-dashboard)
