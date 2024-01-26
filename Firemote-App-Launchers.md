@@ -112,7 +112,7 @@ Options:
 | nfl                    | NFL                   | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | nine-now               | 9now                  | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | nlziet                 | NLZIET                | ✓        | ✓       | ✓       | ✓       |         | ✓       |
-| nordvpn                | Nord VPN              |          | ✓       | ✓       | ✓       |         | ✓       |
+| nordvpn                | Nord VPN              | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | nostv                  | NOSTV                 | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | now-tv                 | Now TV                |          | ✓       |         |         |         |         |
 | npo                    | NPO (NL)              | ✓        |         | ✓       | ✓       |         | ✓       |
@@ -136,6 +136,7 @@ Options:
 | proximus-pickx         | Proximus Pick         | ✓        |         |         |         |         |         |
 | purple-cheetah         | Purple Cheetah        |          | ✓       | ✓       | ✓       |         | ✓       |
 | qmusic-be              | Qmusic-BE             | ✓        |         |         |         |         |         |
+| radio-paradise         | Radio Paradise        | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | raiplay                | RaiPlay (IT)          | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | redplay                | RedPlay               |          | ✓       | ✓       | ✓       |         | ✓       |
 | roku-channel           | Roku Channel          |          | ✓       | ✓       | ✓       | ✓       | ✓       |
@@ -205,6 +206,7 @@ Options:
 | waipuTV                | Waipu TV (DE)         |          | ✓       | ✓       | ✓       |         | ✓       |
 | watched                | WATCHED               |          | ✓       | ✓       | ✓       |         | ✓       |
 | weyd                   | weyd                  |          | ✓       | ✓       | ✓       |         | ✓       |
+| wireguard              | WireGuard             |          | ✓       | ✓       | ✓       |         | ✓       |
 | wow                    | WOW                   |          | ✓       | ✓       | ✓       |         | ✓       |
 | xciptv-player          | XCIPTV Player         | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | xfinityStream          | Xfinity Stream        | ✓        | ✓       |         | ✓       | ✓       |         |
