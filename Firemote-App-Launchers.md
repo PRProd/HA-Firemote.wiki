@@ -234,9 +234,9 @@ Options:
 | function-settings      | Launches Settings Menu|          | ✓       | ✓       | ✓       |         | ✓       |
 | function-skip-backward | Apple TV 'Skip Backward' Button | ✓ |      |         |         |         |         |
 | function-skip-forward  | Apple TV 'Skip Forward' Button  | ✓ |      |         |         |         |         |
-| hdmi_1                 | HDMI Input 1          |          | ✓*      |         |         |         |         |
-| hdmi_2                 | HDMI Input 2          |          | ✓*      |         |         |         |         |
-| hdmi_3                 | HDMI Input 3          |          | ✓*      |         |         |         |         |
-| hdmi_4                 | HDMI Input 4          |          | ✓*      |         |         |         |         |
+| hdmi_1                 | HDMI Input 1          |          | ✓*      |         |         | ✓*      |         |
+| hdmi_2                 | HDMI Input 2          |          | ✓*      |         |         | ✓*      |         |
+| hdmi_3                 | HDMI Input 3          |          | ✓*      |         |         | ✓*      |         |
+| hdmi_4                 | HDMI Input 4          |          | ✓*      |         |         | ✓*      |         |
 
 *device specific
