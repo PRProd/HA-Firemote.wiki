@@ -12,6 +12,7 @@
      - [Create a Custom Button for the Community](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-the-community)
      - [Simulate a Long Button Press event](https://github.com/PRProd/HA-Firemote/wiki/#simulate-a-long-button-press-event)
    - [CEC for Volume, Power, and other controls](https://github.com/PRProd/HA-Firemote/wiki#cec-for-volume-power-and-other-controls)
+   - [Known Limitations](https://github.com/PRProd/HA-Firemote/wiki#known-limitations)
  - [FAQ](https://github.com/PRProd/HA-Firemote/wiki#faq)
    - [I installed the Firemote Card, but I can't find it to add in my dashboard](https://github.com/PRProd/HA-Firemote/wiki#i-installed-the-firemote-card-but-i-cant-find-it-to-add-in-my-dashboard)
    - [Why won't the volume, mute, and/or power buttons work from my Firemote card?](https://github.com/PRProd/HA-Firemote/wiki#why-wont-the-volume-mute-andor-power-buttons-work-from-my-firemote-card)
@@ -232,6 +233,20 @@ If you need help or would like to read more about using CEC controls with Firemo
    - [Amazon Fire Devices](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#firetv-stick)
    - [Chromecast](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#chromecast)
    - [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Using-CEC-Controls#nvidia-shield)
+
+<br><br>
+## Known Limitations
+### Amazon Fire
+ - The [Android TV Remote Integration](https://www.home-assistant.io/integrations/androidtv_remote) does NOT support Amazon Fire devices which means that certain Fire devices may experience a considerable lag between button presses and device reactions that cannot yet be overcome.  The most heavily impacted devices are:
+    - [Fire TV Stick 4K Max 2nd Gen (2023)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick-4K-Max-2nd-Gen-(2023))
+    - [Fire TV Stick 4K 2nd Gen (2023)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick-4K-2nd-Gen-(2023))
+### Apple TV
+ - A long press on the Home button was supported a while ago, but a recent OS update to the Apple TV seems to have temporarily broken that feature.  A fix will hopefully be available soon.  [Read more about it here](https://www.reddit.com/r/homeassistant/comments/19eol16/comment/kjzgee8/?context=3)
+### Roku
+ - Keyboard functionality is not available, despite the [Roku integration's documentation](https://www.home-assistant.io/integrations/roku#remote) listing **literal** as a valid option.  Ticket [#105776](https://github.com/home-assistant/core/issues/105776) was opened to report this issue.
+ - The search feature does not work properly in with the Roku integration, so it cannot be added to the function options yet.  Ticket [#105827](https://github.com/home-assistant/core/issues/105827) was opened to report this issue.
+ - The sleep button (for compatible Roku TV devices) cannot yet be addressed through the Home Assistant integration.  Ticket [#109060](https://github.com/home-assistant/core/issues/109060) was opened to report this issue
+
 
 <br><br>
 ## FAQ
