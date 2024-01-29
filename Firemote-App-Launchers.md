@@ -1,5 +1,5 @@
 Options:
-| Value for YAML File    | App / Physical Input  | Apple Support | Fire Support | Chromecast Support | Shield Support | Roku Support | Xiaomi Support |
+| Value for YAML File | App Name / Physical Input | Apple Support | Fire Support | Chromecast Support | Shield Support | Roku Support | Xiaomi Support |
 | ---------------------- | --------------------- | :------: | :-----: | :-----: | :-----: | :-----: | :-----: |
 | abc-iview              | ABC iview (AU)        | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | ace-stream-media       | Ace Stream Media      |          | ✓       | ✓       | ✓       |         | ✓       |
