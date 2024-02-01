@@ -7,7 +7,7 @@ If your device is listed here, and is not yet officially supported by Firemote, 
 * Xiaomi F2 4K - Fire TV (2022)
 * Hisense U6 4K UHD - Fire TV (2022)
 * Funai 4K - Fire TV (2022)
-* JVC 4K - Fire TV with Freeview Play (2021) - **Coming Soon**
+* JVC 4K - Fire TV with Freeview Play (2021) - **Supported**
 * ok 4K - Fire TV (2021)
 * Toshiba 4K Far-field UHD - Fire TV (2021)
 * [Toshiba V35 Series LED FHD/HD - Fire TV (2021)](https://github.com/PRProd/HA-Firemote/wiki/Smart-TV---Toshiba-V35-Series-LED-FHD-HD---Fire-TV-(2021)) - **Supported**
