@@ -222,6 +222,9 @@ custom_launchers:
         /dev/input/event4 0 0 0
 app_launch_1: customlauncher Longpress Select
 ```
+
+Note: Long Press is not currently working properly in Apple TV devices.  [Read more about it here](https://github.com/PRProd/HA-Firemote/wiki/#apple-tv)
+
 <br>
 <br>
 
