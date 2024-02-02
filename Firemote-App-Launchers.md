@@ -60,6 +60,7 @@ Options:
 | fox-sports             | FOX Sports            | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | france-tv              | france.tv             |          | ✓       | ✓       | ✓       |         | ✓       |
 | freevee                | freevee               | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
+| freeview-play          | Freeview Play         |          | ✓       |         |         |         |         |
 | fubo                   | fubo                  | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | gcn-plus               | GCN+                  | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | globoplay              | Globoplay             | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
@@ -158,6 +159,7 @@ Options:
 | smart-tube-next-beta   | Smart Tube Next Beta  |          | ✓       | ✓       | ✓       |         | ✓       |
 | smart-tv-client-for-twitch | SmartTV Client for Twitch |  | ✓       | ✓       | ✓       |         | ✓       |
 | snappier-iptv          | Snappier IPTV         | ✓        |         |         |         |         |         |
+| sparkle-tv             | Sparkle TV            |          | ✓       | ✓       | ✓       |         | ✓       |
 | spotify                | Spotify               | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | stan                   | Stan (AU)             | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | startup-show           | Startup Show          | ✓        | ✓       | ✓       | ✓       |         | ✓       |
@@ -183,6 +185,7 @@ Options:
 | threenow               | Three Now (NZ)        |          | ✓       | ✓       | ✓       |         | ✓       |
 | tidal                  | Tidal                 | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | tivimate               | TiviMate IPTV Player  |          | ✓       | ✓       | ✓       |         | ✓       |
+| tivimax-premium        | TiviMax IPTV Player (Premium) | ✓|         |         |         |         |         |
 | tnt                    | TNT                   | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | tubi                   | tubi                  | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | tv2-play               | TV 2 Play             | ✓        |         | ✓       | ✓       |         | ✓       |
