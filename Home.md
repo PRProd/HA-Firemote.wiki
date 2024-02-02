@@ -30,16 +30,16 @@
 <br>
 
 ## Introduction
-If you're new to Firemote, and you haven't looked through the [README.md](https://github.com/PRProd/HA-Firemote/blob/main/README.md) file yet, I recommend doing that first before opening a new discussion or issue.  If you cannot find the answer you are looking for, then the resources below may be useful for you.
-
-If German is your native language, you might find this Youtube video to be helpful: https://www.youtube.com/watch?v=GdFiCbyN4Lk
-<br><br>
-### How Does Firemote Send commands to my devices?
-Firemote isn't an integration, it is a Home Assistant (lovelace) card.  This card is designed to interact with your media player devices in the most efficient way possible.  Because it is not an integration, Firemote requires Home Assistant integrations to work.  Any function that Firemote is capable of preforming could also be done without the Firemote card through Home Assistant commands and scripts.
-
 The Firemote project exists to accomplish two main goals:
  1. To provide a Home Assistant card that not only visually matches the physical remote control that shipped with a media player device, but also to allow the flexibility to configure the remote buttons in a way that works best for each individual user.
  2. To save its users from the time and hassle of researching, programming, and testing Home Assistant commands to fully control their devices through Home Assistant by doing that work for them.
+
+If you're new to Firemote, and you haven't looked through the [README.md](https://github.com/PRProd/HA-Firemote/blob/main/README.md) file yet, I recommend doing that first before opening a new discussion or issue.  If you cannot find the answer you are looking for, then the resources below may be useful for you.
+
+Sprechen Sie Deutsch?  If German is your native language, you might find this Youtube video to be helpful: https://www.youtube.com/watch?v=GdFiCbyN4Lk
+<br><br>
+### How Does Firemote Send commands to my devices?
+Firemote isn't an integration, it is a Home Assistant (lovelace) card.  This card is designed to interact with your media player devices in the most efficient way possible.  Because it is not an integration, Firemote requires Home Assistant integrations to work.  Any function that Firemote is capable of preforming could also be done without the Firemote card through Home Assistant commands and scripts.
 
 
 ## Resources
