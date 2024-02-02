@@ -75,8 +75,10 @@ Since it is expensive for me to personally purchase, evaluate, and develop suppo
 ### App/Function Launcher Buttons
 The availability of applications can vary by region and from device to device.  Currently, Firemote supports **OVER 200** unique launcher buttons for applications, device input switching, and special device features.  The majority of these options were added by community request.
 <br><br>
-#### Existing Buttons:
-A complete list of **over 215** existing app launcher buttons and device compatibility [can be found here](https://github.com/PRProd/HA-Firemote/wiki/Firemote-App-Launchers).
+#### Existing Buttons
+The list of Firemote buttons is growing every day!
+
+A complete list of **over 215** app launcher buttons, **more than 20** device specific input and function buttons, and their supported devices [can be found here](https://github.com/PRProd/HA-Firemote/wiki/Firemote-App-Launchers).
 <br><br>
 #### Request a New Button
 Do you have an app that you'd like to launch from Firemote, but it's not yet available?  No problem!  This is the BEST way to get your app shortcut added quickly:
