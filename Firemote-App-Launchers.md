@@ -241,5 +241,7 @@ Options:
 | hdmi_2                 | HDMI Input 2          |          | ✓*      |         |         | ✓*      |         |
 | hdmi_3                 | HDMI Input 3          |          | ✓*      |         |         | ✓*      |         |
 | hdmi_4                 | HDMI Input 4          |          | ✓*      |         |         | ✓*      |         |
+| av1_input              | AV Input              |          |         |         |         | ✓*      |         |
+| tuner_input            | TV Tuner              |          |         |         |         | ✓*      |         |
 
 *device specific
