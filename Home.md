@@ -248,9 +248,10 @@ If you need help or would like to read more about using CEC controls with Firemo
 ### Apple TV
  - A long press on the Home button was supported a while ago, but a recent OS update to the Apple TV seems to have temporarily broken that feature.  A fix will hopefully be available soon.  [Read more about it here](https://www.reddit.com/r/homeassistant/comments/19eol16/comment/kjzgee8/?context=3)
 ### Roku
- - Keyboard functionality is not available, despite the [Roku integration's documentation](https://www.home-assistant.io/integrations/roku#remote) listing **literal** as a valid option.  Ticket [#105776](https://github.com/home-assistant/core/issues/105776) was opened to report this issue.
-   - Pull request [#109100](https://github.com/home-assistant/core/pull/109100) has been made for the Home Assistant core which is expected to fix this issue soon!  Hooray!!
-   - **UPDATE**: The pull request was merged and is now in HA Core beta [2024.2.0b1](https://github.com/home-assistant/core/releases/tag/2024.2.0b1)
+ - ~~Keyboard functionality is not available, despite the [Roku integration's documentation](https://www.home-assistant.io/integrations/roku#remote) listing **literal** as a valid option.  Ticket [#105776](https://github.com/home-assistant/core/issues/105776) was opened to report this issue.~~
+   - ~~Pull request [#109100](https://github.com/home-assistant/core/pull/109100) has been made for the Home Assistant core which is expected to fix this issue soon!  Hooray!!~~
+   - ~~**UPDATE**: The pull request was merged and is now in HA Core beta [2024.2.0b1](https://github.com/home-assistant/core/releases/tag/2024.2.0b1)~~
+   - This function is now available as of Firemote version [v3.2.3](https://github.com/PRProd/HA-Firemote/releases/tag/v3.2.3)
  - The search feature does not work properly in with the Roku integration, so it cannot be added to the function options yet.  Ticket [#105827](https://github.com/home-assistant/core/issues/105827) was opened to report this issue.
    - **UPDATE**: The owner of this integration has [acknowledged the issue and will be looking into it soon](https://github.com/home-assistant/core/issues/105827#issuecomment-1916237730)
  - The sleep button (sleep timer for compatible Roku TV devices) cannot yet be addressed through the Home Assistant integration.  Ticket [#109060](https://github.com/home-assistant/core/issues/109060) was opened to report this issue
