@@ -65,8 +65,6 @@ flowchart LR
   A <-.-> ATR
   ATR ~~~ cardetc
   cards <--> UI(Home Assistant Dashboard)
-  click ADB href "https://www.home-assistant.io/integrations/androidtv/" _blank
-  click ATR href "https://www.home-assistant.io/integrations/androidtv_remote/" _blank
 ```
 
 ## Resources
