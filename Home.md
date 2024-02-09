@@ -45,7 +45,7 @@ Firemote isn't an integration, it is a Home Assistant (lovelace) card.  This car
 flowchart LR
     A[Media Player Device] <-->|Android Debug Bridge Integration| B((Home Assistant))
     A <-.-> | Android TV Remote Integration| B
-    B <----> | UI | C(Firemote<br>Card)
+    B <---> | UI | C(Firemote<br>Card)
 ```
 
 ## Resources
