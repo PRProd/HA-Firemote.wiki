@@ -249,6 +249,30 @@ custom_launchers:
         /dev/input/event4 0 0 0
 app_launch_1: customlauncher Longpress Select
 ```
+If you wanted to simulate the same long press event for a NVIDIA Shield device, check out this example:
+```yaml
+type: custom:firemote-card
+entity: {YOUR SHIELD ENTITY ID HERE}
+android_tv_remote_entity: {YOUR SHIELD REMOTE ENTITY ID HERE}
+device_family: nvidia-shield
+device_type: shield-tv-pro-2019
+compatibility_mode: default
+custom_launchers:
+  - friendly_name: Longpress Select
+    label: L Select
+    color: red
+    background: white
+    service: remote.send_command
+    target:
+      entity_id: {YOUR SHIELD REMOTE ENTITY ID HERE}
+    data:
+      num_repeats: 1
+      delay_secs: 0
+      command: KEYCODE_DPAD_CENTER
+      hold_secs: 1
+app_launch_1: customlauncher Longpress Select
+```
+
 
 Note: Long Press is not currently working properly in Apple TV devices.  [Read more about it here](https://github.com/PRProd/HA-Firemote/wiki/#apple-tv)
 
