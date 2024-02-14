@@ -300,7 +300,7 @@ If you need help or would like to read more about using CEC controls with Firemo
 ### Roku
  - Keyboard functionality was introduced in Firemote version [v3.2.3](https://github.com/PRProd/HA-Firemote/releases/tag/v3.2.3) with some limitations:
    - In order to work, Home Assistant version 2024.2.0 or newer is required.
-   - Not all characters work.  The characters @ $ & = ; : , do not transmit to the Roku properly.  Issue will be opened soon.
+   - Not all characters work.  The characters ``@ $ & = ; : ,`` do not transmit to the Roku properly.  [issue #110511](https://github.com/home-assistant/core/issues/110511) has been opened to request a fix.
  - The search feature does not work properly in with the Roku integration, so it cannot be added to the function options yet.  Ticket [#105827](https://github.com/home-assistant/core/issues/105827) was opened to report this issue.
    - **UPDATE**: The owner of this integration has [acknowledged the issue and will be looking into it soon](https://github.com/home-assistant/core/issues/105827#issuecomment-1916237730)
  - The sleep button (sleep timer for compatible Roku TV devices) cannot yet be addressed through the Home Assistant integration.  Ticket [#109060](https://github.com/home-assistant/core/issues/109060) was opened to report this issue
