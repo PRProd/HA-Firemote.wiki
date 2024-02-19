@@ -14,7 +14,7 @@ Options:
 | apple-tv-facetime      | FaceTime              | ✓        |         |         |         |         |         |
 | apple-tv-fitness       | Fitness               | ✓        |         |         |         |         |         |
 | apple-tv-movies        | Movies                | ✓        |         |         |         |         |         |
-| apple-tv-music         | Apple Music           | ✓        |         |         |         |         |         |
+| apple-tv-music         | Apple Music           | ✓        |         |         |         | ✓       |         |
 | apple-tv-photos        | Photos                | ✓        |         |         |         |         |         |
 | apple-tv-podcasts      | Podcasts              | ✓        |         |         |         |         |         |
 | apple-tv-shows         | TV Shows              | ✓        |         |         |         |         |         |
@@ -43,6 +43,7 @@ Options:
 | dish-anywhere          | Dish Anywhere         |          | ✓       | ✓       | ✓       |         | ✓       |
 | disney-plus            | Disney +              | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | disney-plus-middle-east| Disney + Middle East  |          |         |         |         |         | ✓       |
+| dog-tv                 | DogTV                 | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | downloader             | Downloader            |          | ✓       | ✓       | ✓       |         | ✓       |
 | dropout                | DROPOUT               | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | drtv                   | DRTV                  | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
@@ -71,6 +72,7 @@ Options:
 | home-assistant         | Home Assistant        |          | ✓       |         |         |         |         |
 | hulu                   | Hulu                  | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | ignite-tv              | Ignite TV (Shaw)      |          | ✓       |         |         |         |         |
+| implayer-tv            | iMPlayer              |          | ✓       | ✓       | ✓       |         | ✓       |
 | infuse                 | Infuse                | ✓        |         |         |         |         |         |
 | internet-silk-browser  | internet (Silk Browser) |        | ✓       |         |         |         |         |
 | i-play-tv              | iPlayTV               | ✓        |         |         |         |         |         |
@@ -85,7 +87,7 @@ Options:
 | jellyfin               | Jellyfin              |          | ✓       | ✓       | ✓       |         | ✓       |
 | joyn                   | Joyn                  |          | ✓       | ✓       | ✓       |         | ✓       |
 | justwatch-streaming-guide | JustWatch - Streaming Guide | ✓ | ✓     | ✓       | ✓       |         | ✓       |
-| kayo                   | Kayo Sports (AU)      | ✓        | ✓       |         | ✓       |         | ✓       |
+| kayo                   | Kayo Sports (AU)      | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | kinopub                | Kinopub               |          | ✓       | ✓       | ✓       |         | ✓       |
 | КиноПоиск              | КиноПоиск             |          | ✓       | ✓       | ✓       |         | ✓       |
 | kodi                   | Kodi                  |          | ✓       | ✓       | ✓       |         | ✓       |
@@ -101,7 +103,7 @@ Options:
 | moonlight-game-streaming | Moonlight Game Streaming  | ✓  | ✓       | ✓       | ✓       |         | ✓       |
 | movistar-plus          | Movistar Plus+        |          | ✓       | ✓       | ✓       |         | ✓       |
 | mrmc                   | MrMC                  |          |         |         | ✓       |         | ✓       |
-| myCanal                | my CANAL              |          | ✓       | ✓       | ✓       |         | ✓       |
+| myCanal                | my CANAL              | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | my-family-cinema       | My Family Cinema      |          | ✓       | ✓       | ✓       |         | ✓       |
 | nba-on-fire-tv         | NBA on Fire TV        |          | ✓       |         |         |         |         |
 | nbc-news               | NBC News              | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
@@ -147,6 +149,7 @@ Options:
 | sbs-on-demand          | SBS On Demand (AU)    | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | seven-plus             | 7plus (AU)            | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | seznam                 | Seznam.cz             |          |         | ✓       | ✓       |         | ✓       |
+| shahid                 | Shahid                | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | shophq                 | ShopHQ                | ✓        | ✓       |         |         | ✓       |         |
 | showtime               | Showtime              | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | showtime-anytime       | Showtime Anytime      | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
@@ -159,6 +162,7 @@ Options:
 | smart-tube-next-beta   | Smart Tube Next Beta  |          | ✓       | ✓       | ✓       |         | ✓       |
 | smart-tv-client-for-twitch | SmartTV Client for Twitch |  | ✓       | ✓       | ✓       |         | ✓       |
 | snappier-iptv          | Snappier IPTV         | ✓        |         |         |         |         |         |
+| spacedesk-display      | spacedesk Display     |          | ✓       | ✓       | ✓       |         | ✓       |
 | sparkle-tv             | Sparkle TV            |          | ✓       | ✓       | ✓       |         | ✓       |
 | spotify                | Spotify               | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | stan                   | Stan (AU)             | ✓        | ✓       | ✓       | ✓       |         | ✓       |
@@ -207,6 +211,7 @@ Options:
 | vtm-go                 | VTM GO (BE)           | ✓        |         | ✓       | ✓       |         | ✓       |
 | vrt-max                | VRT MAX (BE)          | ✓        |         | ✓       | ✓       |         | ✓       |
 | waipuTV                | Waipu TV (DE)         |          | ✓       | ✓       | ✓       |         | ✓       |
+| watch-it               | WATCH IT              | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | watched                | WATCHED               |          | ✓       | ✓       | ✓       |         | ✓       |
 | weyd                   | weyd                  |          | ✓       | ✓       | ✓       |         | ✓       |
 | wireguard              | WireGuard             |          | ✓       | ✓       | ✓       |         | ✓       |
