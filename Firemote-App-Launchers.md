@@ -143,6 +143,8 @@ Options:
 | raiplay                | RaiPlay (IT)          | ✓        | ✓       | ✓       | ✓       |         | ✓       |
 | redplay                | RedPlay               |          | ✓       | ✓       | ✓       |         | ✓       |
 | roku-channel           | Roku Channel          |          | ✓       | ✓       | ✓       | ✓       | ✓       |
+| rtl-plus               | RTL+                  | ✓        | ✓       | ✓       | ✓       |         | ✓       |
+| rtl-plus-hungary       | RTL+ Magyarország     |          | ✓       | ✓       | ✓       |         | ✓       |
 | rumble                 | rumble                | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | s0und-tv               | S0undTV               |          | ✓       | ✓       | ✓       |         | ✓       |
 | salt-tv                | Salt.tv               | ✓        |         |         |         |         |         |
@@ -166,7 +168,8 @@ Options:
 | sparkle-tv             | Sparkle TV            |          | ✓       | ✓       | ✓       |         | ✓       |
 | spotify                | Spotify               | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | stan                   | Stan (AU)             | ✓        | ✓       | ✓       | ✓       |         | ✓       |
-| startup-show           | Startup Show          | ✓        | ✓       | ✓       | ✓       |         | ✓       |
+| startup-show           | Startup Show          | ✓        |         | ✓       | ✓       |         | ✓       |
+| startup-show-tv        | Startup Show          |          | ✓       | ✓       | ✓       |         | ✓       |
 | starz                  | Starz                 | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | steam-link             | Steam Link            | ✓        |         | ✓       | ✓       |         | ✓       |
 | stream-tv              | StreamTV              |          | ✓       | ✓       | ✓       | ✓       | ✓       |
@@ -191,6 +194,7 @@ Options:
 | tivimate               | TiviMate IPTV Player  |          | ✓       | ✓       | ✓       |         | ✓       |
 | tivimax-premium        | TiviMax IPTV Player (Premium) | ✓|         |         |         |         |         |
 | tnt                    | TNT                   | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
+| towis-x-pro            | towis X pro           |          | ✓       |         |         |         |         |
 | tubi                   | tubi                  | ✓        | ✓       | ✓       | ✓       | ✓       | ✓       |
 | tv2-play               | TV 2 Play             | ✓        |         | ✓       | ✓       |         | ✓       |
 | tv4-play               | TV4 Play              | ✓        | ✓       | ✓       | ✓       |         | ✓       |
