@@ -35,6 +35,9 @@ The Firemote project exists to accomplish two main goals:
  2. To save its users from the time and hassle of researching, programming, and testing Home Assistant commands to fully control their devices through Home Assistant by doing that work for them.
 
 If you're new to Firemote, and you haven't looked through the [README.md](https://github.com/PRProd/HA-Firemote/blob/main/README.md) file yet, I recommend doing that first before opening a new discussion or issue.  If you cannot find the answer you are looking for, then the resources below may be useful for you.
+<br><br>
+
+Take a look at this quick video showcasing how Firemote can control a Chromecast device: https://www.youtube.com/watch?v=LFnNewwKY8I
 
 Sprechen Sie Deutsch?  If German is your native language, you might find this Youtube video to be helpful: https://www.youtube.com/watch?v=GdFiCbyN4Lk
 <br><br>
