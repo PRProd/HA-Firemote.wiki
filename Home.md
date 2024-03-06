@@ -400,6 +400,7 @@ The Firemote project is written in English.  In an effort to make things easier 
 | Polish         | pl    | ✓             |                    |
 | Portuguese     | pt    | ✓             | ✓                  |
 | Portuguese BR  | pt-br | ✓             | ✓                  |
+| Spanish        | es    | ✓             |                    |
 
 If a language you speak is not currently supported, please consider opening a [new language support request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=Region+Issue%2Cenhancement&projects=&template=New_Language_Support.yaml&title=%5BNew+Language+Support%5D%3A+).  If your language is supported, but you do not see it when using the Firemote visual editor, take a look at this article: [Changing Your Home Assistant Language](https://github.com/PRProd/HA-Firemote/wiki/Changing-Your-Home-Assistant-Language).
 <br>
