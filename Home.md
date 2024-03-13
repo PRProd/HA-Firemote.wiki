@@ -309,7 +309,8 @@ If you need help or would like to read more about using CEC controls with Firemo
  - The search feature does not work properly in with the Roku integration, so it cannot be added to the function options yet.  Ticket [#105827](https://github.com/home-assistant/core/issues/105827) was opened to report this issue.
    - **UPDATE**: The owner of this integration has [acknowledged the issue and will be looking into it soon](https://github.com/home-assistant/core/issues/105827#issuecomment-1916237730)
  - The sleep button (sleep timer for compatible Roku TV devices) cannot yet be addressed through the Home Assistant integration.  Ticket [#109060](https://github.com/home-assistant/core/issues/109060) was opened to report this issue
-   - **UPDATE**: I opened pull request [#682](https://github.com/ctalkington/python-rokuecp/pull/682) with the Roku integration maintainer
+   - ~I opened pull request [#682](https://github.com/ctalkington/python-rokuecp/pull/682) with the Roku integration maintainer~
+   - **UPDATE**: This will be included in HA [2024.3.1](https://github.com/home-assistant/core/milestone/653)
 
 
 <br><br>
