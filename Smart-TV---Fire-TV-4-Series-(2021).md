@@ -111,3 +111,4 @@ None
 | HDMI2                   | `adb shell input keyevent KEYCODE_TV_INPUT_HDMI_2`<br>`adb shell input keyevent 244`|         |
 | HDMI3                   | `adb shell input keyevent KEYCODE_TV_INPUT_HDMI_3`<br>`adb shell input keyevent 245`|         |
 | HDMI4                   | `adb shell input keyevent KEYCODE_TV_INPUT_HDMI_4`<br>`adb shell input keyevent 246`|         |
+| Display Mirroring       | `adb shell am start com.amazon.cast.sink/.DisplayMirroringSinkActivity` | This will start, but cannot end Display Mirroring mode |
