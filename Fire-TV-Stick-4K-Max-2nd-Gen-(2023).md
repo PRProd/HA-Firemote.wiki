@@ -5,8 +5,8 @@
 ## Current Firemote Support
 | Check              | Status | Last Update                                                                    | Related Info |
 | ------------------ |  ----  | -----------------------------------------------------------------------------  | ------------ |
-| Firemote Support   | Beta   |                                                                                |              |
-| Author Verified    | No     |                                                                                |              |
+| Firemote Support   | Yes    |                                                                                |              |
+| Author Verified    | Yes    |                                                                                |              |
 | Community Verified | No     |                                                                                |              |
 
 ***
