@@ -390,6 +390,7 @@ The Firemote project is written in English.  In an effort to make things easier 
 | Danish         | da    | ✓             | ✓                  |
 | Dutch, Flemish | nl    | ✓             | ✓                  |
 | English        | en    | ✓             | ✓                  |
+| Estonian       | et    | ✓             |                    |
 | German         | de    | ✓             |                    |
 | Hebrew         | he    | ✓             |                    |
 | Lithuanian     | lt    | ✓             |                    |
