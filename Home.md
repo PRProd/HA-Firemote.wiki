@@ -304,15 +304,9 @@ If you need help or would like to read more about using CEC controls with Firemo
 ### Apple TV
  - A long press on the Home button was supported a while ago, but a recent OS update to the Apple TV seems to have temporarily broken that feature.  A fix will hopefully be available soon.  [Read more about it here](https://www.reddit.com/r/homeassistant/comments/19eol16/comment/kjzgee8/?context=3)
 ### Roku
- - Keyboard functionality was introduced in Firemote version [v3.2.3](https://github.com/PRProd/HA-Firemote/releases/tag/v3.2.3) with some limitations:
-   - In order to work, Home Assistant version 2024.2.0 or newer is required.
-   - For all characters to work, Home Assistant Version 2024.2.3 or newer is required.  characters: ``@ $ & = ; : ,``
- - The search feature does not work properly in with the Roku integration, so it cannot be added to the function options yet.  Ticket [#105827](https://github.com/home-assistant/core/issues/105827) was opened to report this issue.
-   - **UPDATE**: The owner of this integration has [acknowledged the issue and will be looking into it soon](https://github.com/home-assistant/core/issues/105827#issuecomment-1916237730)
- - The sleep button (sleep timer for compatible Roku TV devices) cannot yet be addressed through the Home Assistant integration.  Ticket [#109060](https://github.com/home-assistant/core/issues/109060) was opened to report this issue
-   - ~I opened pull request [#682](https://github.com/ctalkington/python-rokuecp/pull/682) with the Roku integration maintainer~
-   - **UPDATE**: This will be included in HA [2024.3.1](https://github.com/home-assistant/core/milestone/653)
-
+ - Keyboard functionality was introduced in Firemote version [v3.2.3](https://github.com/PRProd/HA-Firemote/releases/tag/v3.2.3) and requires Home Assistant version 2024.2.0 or newer.
+ - The search feature does not work properly in with the Roku integration, so it cannot be added to the function options.  Ticket [#105827](https://github.com/home-assistant/core/issues/105827) was opened to report this issue, but there may not be a positive outcome.
+ - The sleep button (sleep timer for compatible Roku TV devices) requires Home Assistant 2024.3.1 or newer
 
 <br><br>
 ## FAQ
