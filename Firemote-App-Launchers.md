@@ -3,8 +3,10 @@ Options:
 | ---------------------- | ------------------------------- | :---: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
 | abc-iview              | ABC iview (AU)                  | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | ace-stream-media       | Ace Stream Media                |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| air-screen             | Air Screen                      |   | ✓ |   |   |   |   |   |
 | all-4                  | ALL4                            |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | allente                | Allente                         | ✓ |   |   |   |   |   |   |
+| amazon-music           | Amazon Music                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | amc-plus               | AMC+                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | app-opener             | App Opener                      |   | ✓ |   |   |   |   |   |
 | apple-appstore         | Apple App Store                 | ✓ |   |   |   |   |   |   |
@@ -170,6 +172,7 @@ Options:
 | snappier-iptv          | Snappier IPTV                   | ✓ |   |   |   |   |   |   |
 | spacedesk-display      | spacedesk Display               |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sparkle-tv             | Sparkle TV                      |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| sportsnet              | Sportsnet+                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | spotify                | Spotify                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | stan                   | Stan (AU)                       | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | startup-show           | Startup Show                    | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
@@ -191,6 +194,7 @@ Options:
 | tbs                    | tbs                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | telenet-tv             | Telenet TV (BE)                 |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | telia-tv-estonia       | Telia TV Estonia                |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| telus-tv-plus          | TELUS tv+                       |   |   | ✓ |   |   |   |   |
 | ten-play               | 10play (AU)                     | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | tennis-channel         | Tennis Channel                  | ✓ | ✓ |   |   |   | ✓ |   |
 | testflight             | TestFlight                      | ✓ |   |   |   |   |   |   |
