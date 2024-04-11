@@ -91,10 +91,12 @@ Options:
 | israel-station         | Israel Station                  |   | ✓ | ✓ | ✓ |   | ✓ | ✓ |
 | iVysílání-České-televize | iVysílání                     | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | jellyfin               | Jellyfin                        |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| JioCinema              | JioCinema                       |   | ✓ |   |   |   |   |   |
 | joyn                   | Joyn                            |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | justwatch-streaming-guide | JustWatch - Streaming Guide  | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | kayo                   | Kayo Sports (AU)                | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | kinopub                | Kinopub                         |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| kexp-tv-stream         | KEXP TV Stream                  | ✓ |   |   |   |   |   |   |
 | КиноПоиск              | КиноПоиск                       |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | kodi                   | Kodi                            |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | lazymedia-deluxe       | LAZYMEDIA DELUXE                |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -141,12 +143,13 @@ Options:
 | pluto-tv               | Pluto TV                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | poda-tv                | PODA.tv                         |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | prime-video            | Prime Video                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| private-internet-access | Private Internet Access        |   |   | ✓ | ✓ | ✓ |   | ✓ |
+| private-internet-access | Private Internet Access        | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | proximus-pickx         | Proximus Pick                   | ✓ |   |   |   |   |   |   |
 | purple-cheetah         | Purple Cheetah                  |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | qmusic-be              | Qmusic-BE                       | ✓ |   |   |   |   |   |   |
 | radio-paradise         | Radio Paradise                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | raiplay                | RaiPlay (IT)                    | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| red-bull-tv            | Red Bull TV                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | redplay                | RedPlay                         |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | roku-channel           | Roku Channel                    |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | rtl-plus               | RTL+                            | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -193,6 +196,7 @@ Options:
 | tailscale              | Tailscale                       | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tbs                    | tbs                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | telenet-tv             | Telenet TV (BE)                 |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| telia-play             | Telia Play                      | ✓ |   |   |   |   |   |   |
 | telia-tv-estonia       | Telia TV Estonia                |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | telus-tv-plus          | TELUS tv+                       |   |   | ✓ |   |   |   |   |
 | ten-play               | 10play (AU)                     | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
