@@ -5,8 +5,7 @@ adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp|mInputMeth
 ```
 
 ### You can do this through the Home Assistant UI by following these steps:
-IMPORTANT:  Open the app on your Android device **FIRST**
-
+0. IMPORTANT: Open the app on your device **FIRST**
 1. In Home Assistant, Open **Developer tools**
 2. Click the **SERVICES** Tab
 3. In the Service menu, select **Android Debug Bridge: ADB command**
