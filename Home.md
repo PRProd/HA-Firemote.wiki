@@ -48,28 +48,28 @@ Firemote isn't an integration, it is a Home Assistant (lovelace) card.  This car
 
 ```mermaid
 flowchart LR
-  A[/Media Player Device\]
+  UI(Home Assistant Dashboard) <--> cards
   subgraph HA[Home Assistant]
     direction LR
-    subgraph Ints[Integrations]
-      direction LR
-      ADB[Android Debug Bridge]
-      ATR[Android TV Remote]
-      intETC[etc...]
-    end
-    core[(core)]
     subgraph cards[Cards]
       direction TB
       FiremoteCard[[Firemote Card]] 
       cardetc[[etc...]]
     end
+    core[(core)]
+    subgraph Ints[Integrations]
+      direction TB
+      ADB[Android Debug Bridge]
+      ATR[Android TV Remote]
+      intETC[etc...]
+    end
   end
-  Ints <--> core
-  core <--> cards
-  A <--> ADB
-  A <-.-> ATR
-  ATR ~~~ cardetc
-  cards <--> UI(Home Assistant Dashboard)
+  cards <--> core
+  core <--> Ints
+  ADB <--> A
+  ATR <-.-> A
+  cardetc ~~~ ATR
+  A[/Media Player Device\]
 ```
 
 ## Resources
