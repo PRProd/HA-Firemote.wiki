@@ -27,6 +27,7 @@ Options:
 | bgtime-tv              | bgtime.tv                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | binge-au               | Binge (AU)                      | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | bookmarker-1           | Bookmarker 1                    |   | ✓ |   |   |   |   |   |
+| byutv                  | BYUtv                           | ✓ |   |   |   |   |   |   |
 | cbs-sports             | CBS Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cctv-viewer            | CCTV Viewer                     | ✓ |   |   |   |   |   |   |
 | cgates-tv              | Cgates TV                       |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -44,6 +45,7 @@ Options:
 | discovery-plus         | Discovery +                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | dish-anywhere          | Dish Anywhere                   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | disney-plus            | Disney +                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| disney-plus-hotstar    | Disney + hotstar                |   | ✓ |   |   |   |   |   |
 | disney-plus-middle-east| Disney + Middle East            |   |   |   |   |   |   | ✓ |
 | dog-tv                 | DogTV                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | downloader             | Downloader                      |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -90,6 +92,7 @@ Options:
 | itvx                   | ITVX                            | ✓ | ✓ | ✓ | ✓ |   |   |   |
 | israel-station         | Israel Station                  |   | ✓ | ✓ | ✓ |   | ✓ | ✓ |
 | iVysílání-České-televize | iVysílání                     | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
+| jd-farag               | JD Farag                        | ✓ |   |   |   |   | ✓ |   |
 | jellyfin               | Jellyfin                        |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | JioCinema              | JioCinema                       |   | ✓ |   |   |   |   |   |
 | joyn                   | Joyn                            |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -111,6 +114,7 @@ Options:
 | moonlight-game-streaming | Moonlight Game Streaming      | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | movistar-plus          | Movistar Plus+                  |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | mrmc                   | MrMC                            |   |   |   | ✓ |   |   | ✓ |
+| msg-plus               | msg+                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | myCanal                | my CANAL                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | my-family-cinema       | My Family Cinema                |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | nba-on-fire-tv         | NBA on Fire TV                  |   | ✓ |   |   |   |   |   |
@@ -173,6 +177,7 @@ Options:
 | smart-tube-next-beta   | Smart Tube Next Beta            |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | smart-tv-client-for-twitch | SmartTV Client for Twitch   |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | snappier-iptv          | Snappier IPTV                   | ✓ |   |   |   |   |   |   |
+| somafm                 | SomaFM                          |   | ✓ |   |   |   | ✓ |   |
 | spacedesk-display      | spacedesk Display               |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sparkle-tv             | Sparkle TV                      |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sportsnet              | Sportsnet+                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -210,6 +215,7 @@ Options:
 | towis-x-pro            | towis X pro                     |   | ✓ |   |   |   |   |   |
 | tubi                   | tubi                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | tv2-play               | TV 2 Play                       | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
+| tv2-play-norway        | TV 2 Play (Norway)              | ✓ |   |   |   |   |   |   |
 | tv4-play               | TV4 Play                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tver                   | TVer                            |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | tvexpress-br           | TVExpress (BR)                  |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -241,7 +247,7 @@ Options:
 | youtubeTV              | YouTube TV                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | zattoo                 | Zattoo                          |   | ✓ |   |   |   |   |   |
 | zdf-mediathek          | ZDF Mediathek                   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| ziggo-go               | Ziggo Go                        |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| ziggo-go               | Ziggo Go                        | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | function-app-switch    | Built-in App Switcher           | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | function-check-for-os-update | Checks for OS Update      |   |   | ✓ | ✓ | ✓ |   | ✓ |
 | function-control-center | Apple Control Center           | ✓ |   |   |   |   |   |   |
