@@ -22,7 +22,7 @@
    - [Why do only some of the Firemote buttons for the Apps that came with my Apple TV work properly, while others don't?](https://github.com/PRProd/HA-Firemote/wiki#why-do-only-some-of-the-firemote-buttons-for-the-apps-that-came-with-my-apple-tv-work-properly-while-others-dont)
    - [Can Firemote controls be exposed to scripts and voice commands?](https://github.com/PRProd/HA-Firemote/wiki#can-firemote-controls-be-exposed-to-scripts-and-voice-commands)
    - [I want a shortcut button for an app I use frequently, but it's not on the list. Can it be added?](https://github.com/PRProd/HA-Firemote/wiki#i-want-a-shortcut-button-for-an-app-i-use-frequently-but-its-not-on-the-list--can-it-be-added)
-   - [Why aren't there keyboard controls for Apple or Roku devices?](https://github.com/PRProd/HA-Firemote/wiki#why-arent-there-keyboard-controls-for-apple-or-roku-devices)
+   - [Why aren't there keyboard controls for Apple devices?](https://github.com/PRProd/HA-Firemote/wiki#why-arent-there-keyboard-controls-for-roku-devices)
    - [Why do I still need the ADB integration when there is an Android Remote Integration?](https://github.com/PRProd/HA-Firemote/wiki#why-do-i-still-need-the-adb-integration-when-there-is-an-android-remote-integration)
    - [Which languages are currently supported?](https://github.com/PRProd/HA-Firemote/wiki/#which-languages-are-currently-supported)
    - [How do I report a problem, make a request, or talk about stuff?](https://github.com/PRProd/HA-Firemote/wiki#how-do-i-report-a-problem-make-a-request-or-talk-about-stuff)
@@ -364,8 +364,8 @@ Absolutely!  Simply ask!  Here's how: From the [Issues](https://github.com/PRPro
 <br>
 <br>
 
-### Why aren't there keyboard controls for Apple or Roku devices?
-This is all a result of [how the Firemote card sends commands](https://github.com/PRProd/HA-Firemote/wiki#how-does-firemote-send-commands-to-my-devices).  The [Apple TV integration](https://www.home-assistant.io/integrations/apple_tv) for Home Assistant does not include any keyboard or letter [button press commands](https://www.home-assistant.io/integrations/apple_tv#remote) for Firemote to hook into.  The [Roku Integration](https://www.home-assistant.io/integrations/roku) claims to have support for a [button literal](https://www.home-assistant.io/integrations/roku#remote) (this is how it is referred to in the [Roku API documentation](https://sdkdocs-archive.roku.com/External-Control-API_1611563.html#ExternalControlAPI-KeypressKeyValues)) but I have been unable to make that work.  [Issue 105776](https://github.com/home-assistant/core/issues/105776) was opened in the Home Assistant Github repo, but the author has not responded yet.
+### Why aren't there keyboard controls for Apple devices?
+This is all a result of [how the Firemote card sends commands](https://github.com/PRProd/HA-Firemote/wiki#how-does-firemote-send-commands-to-my-devices).  The [Apple TV integration](https://www.home-assistant.io/integrations/apple_tv) for Home Assistant does not include any keyboard or letter [button press commands](https://www.home-assistant.io/integrations/apple_tv#remote) for Firemote to hook into.
 <br>
 <br>
 
@@ -391,6 +391,7 @@ The Firemote project is written in English.  In an effort to make things easier 
 | Dutch, Flemish | nl    | ✓             | ✓                  |
 | English        | en    | ✓             | ✓                  |
 | Estonian       | et    | ✓             |                    |
+| French         | fr    | ✓             |                    |
 | German         | de    | ✓             |                    |
 | Hebrew         | he    | ✓             |                    |
 | Lithuanian     | lt    | ✓             |                    |
