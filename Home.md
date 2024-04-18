@@ -51,23 +51,27 @@ flowchart LR
   UI(Home Assistant Dashboard) <--> cards
   subgraph HA[Home Assistant]
     direction LR
-    subgraph cards[Cards]
+    subgraph cards[Lovelace Cards]
       direction TB
       FiremoteCard[[Firemote Card]] 
       cardetc[[etc...]]
     end
     core[(core)]
-    subgraph Ints[Integrations]
+    subgraph Ints[Home Assistant Integrations]
       direction TB
       ADB[Android Debug Bridge]
       ATR[Android TV Remote]
+      RI[Roku Integration]
+      AI[Apple TV Integration]
       intETC[etc...]
     end
   end
   cards <--> core
   core <--> Ints
-  ADB <--> A
+  ADB <-.-> A
   ATR <-.-> A
+  RI <-.-> A
+  AI <-.-> A
   cardetc ~~~ ATR
   A[/Media Player Device\]
 ```
