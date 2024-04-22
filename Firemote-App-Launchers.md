@@ -101,6 +101,7 @@ Options:
 | kinopub                | Kinopub                         |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | kexp-tv-stream         | KEXP TV Stream                  | ✓ |   |   |   |   |   |   |
 | КиноПоиск              | КиноПоиск                       |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| КиноПоиск-Яндекс-tb    | КиноПоиск Яндекс ТВ             |   |   |   |   |   |   | ✓ |
 | kodi                   | Kodi                            |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | lazymedia-deluxe       | LAZYMEDIA DELUXE                |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | live-channels          | Live Channels                   |   |   | ✓ | ✓ | ✓ |   | ✓ |
@@ -140,6 +141,7 @@ Options:
 | pandora                | Pandora                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | paramount-plus         | Paramount+                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | paramount-plus-de      | Paramount+ (alt)                |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| pbs-kids-video         | PBS KIDS Video                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pbs                    | PBS                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | peacock                | Peacock                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | philo                  | philo                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -147,7 +149,7 @@ Options:
 | pluto-tv               | Pluto TV                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | poda-tv                | PODA.tv                         |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | prime-video            | Prime Video                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| private-internet-access | Private Internet Access        | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
+| private-internet-access | Private Internet Access        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | proximus-pickx         | Proximus Pick                   | ✓ |   |   |   |   |   |   |
 | purple-cheetah         | Purple Cheetah                  |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | qmusic-be              | Qmusic-BE                       | ✓ |   |   |   |   |   |   |
@@ -178,6 +180,7 @@ Options:
 | smart-tv-client-for-twitch | SmartTV Client for Twitch   |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | snappier-iptv          | Snappier IPTV                   | ✓ |   |   |   |   |   |   |
 | somafm                 | SomaFM                          |   | ✓ |   |   |   | ✓ |   |
+| sony-liv               | Sony LIV                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | spacedesk-display      | spacedesk Display               |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sparkle-tv             | Sparkle TV                      |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sportsnet              | Sportsnet+                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -274,6 +277,6 @@ Options:
 | hdmi_3                 | HDMI Input 3                    |   | ✓*|   |   |   | ✓*|   |
 | hdmi_4                 | HDMI Input 4                    |   | ✓*|   |   |   | ✓*|   |
 | av1_input              | AV Input                        |   |   |   |   |   | ✓*|   |
-| tuner_input            | TV Tuner                        |   |   |   |   |   | ✓*|   |
+| tuner_input            | TV Tuner                        |   | ✓*|   |   |   | ✓*|   |
 
 *device specific
