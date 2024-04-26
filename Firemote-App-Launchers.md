@@ -130,7 +130,7 @@ Options:
 | nlziet                 | NLZIET                          | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | nordvpn                | Nord VPN                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | nostv                  | NOSTV                           | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
-| now-tv                 | Now TV                          | ✓ | ✓ |   |   |   |   |   |
+| now-tv                 | Now                             | ✓ | ✓ |   |   |   |   |   |
 | npo                    | NPO (NL)                        | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | nrk-tv                 | NRK TV                          | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | odido                  | Odido                           | ✓ |   |   |   |   |   |   |
