@@ -21,6 +21,7 @@ Options:
 | apple-tv-podcasts      | Podcasts                        | ✓ |   |   |   |   |   |   |
 | apple-tv-shows         | TV Shows                        | ✓ |   |   |   |   |   |   |
 | ard-mediathek          | ARD Mediathek                   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| aptv                   | APTV                            | ✓ |   |   |   |   |   |   |
 | arte                   | ARTE                            | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | bbc-iplayer            | BBC iPlayer (UK)                | ✓ | ✓ | ✓ | ✓ |   |   |   |
 | bell-fibe-tv           | Bell Fibe TV (CA)               | ✓ | ✓ |   |   |   |   |   |
@@ -58,11 +59,13 @@ Options:
 | err-jupiter            | ERR Jupiter                     | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | ertflix                | ERT FLIX                        |   |   | ✓ | ✓ | ✓ | ✓ | ✓ |
 | espn                   | ESPN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| eurosport-player       | Eurosport Player                |   |   | ✓ |   |   |   |   |
 | f-droid                | F-Droid                         |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | f1-tv                  | F1 TV                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | firetv-store           | FireTV Store                    |   | ✓ |   |   |   |   |   |
 | flash                  | Flash                           | ✓ |   |   |   |   |   |   |
 | fotoo                  | fotoo                           |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| fox-local              | Fox Local                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fox-news               | Fox News                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fox-sports             | FOX Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | france-tv              | france.tv                       |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -75,6 +78,7 @@ Options:
 | go-play                | GOPLAY                          |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | go-tv                  | GO TV                           |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | google-play-store      | Google Play Store               |   |   | ✓ | ✓ | ✓ |   | ✓ |
+| greek-tv-live-and-radio-player | Greek TV Live & Radio Player |   |   | ✓ | ✓ | ✓ |   | ✓ |
 | hbo-max                | HBO Max - Netherlands           | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | hdhomerun              | HDHomeRun                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | home-assistant         | Home Assistant                  |   | ✓ |   |   |   |   |   |
@@ -174,6 +178,7 @@ Options:
 | sky-news               | Sky News                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | sky-showtime           | Skyshowtime                     | ✓ | ✓ |   |   |   |   |   |
 | sky-sport-now          | Sky Sport Now                   |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| sky-q                  | Sky Q                           | ✓ |   |   |   |   |   |   |
 | sling                  | Sling                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | smart-tube-next        | Smart Tube Next                 |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | smart-tube-next-beta   | Smart Tube Next Beta            |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -183,6 +188,7 @@ Options:
 | sony-liv               | Sony LIV                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | spacedesk-display      | spacedesk Display               |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sparkle-tv             | Sparkle TV                      |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| spectrum-tv            | Spectrum TV                     | ✓ |   |   |   |   |   |   |
 | sportsnet              | Sportsnet+                      |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | spotify                | Spotify                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | stan                   | Stan (AU)                       | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
