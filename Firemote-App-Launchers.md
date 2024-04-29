@@ -183,7 +183,7 @@ Options:
 | sony-liv               | Sony LIV                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | spacedesk-display      | spacedesk Display               |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sparkle-tv             | Sparkle TV                      |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| sportsnet              | Sportsnet+                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| sportsnet              | Sportsnet+                      |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | spotify                | Spotify                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | stan                   | Stan (AU)                       | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | startup-show           | Startup Show                    | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
