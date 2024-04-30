@@ -108,6 +108,8 @@ Firemote has tested and currently supports devices from the following families o
 ### Devices Not Officially Supported by Firemote
 If you own a device that **IS** in one of the families listed above, but that device does not yet have official Firemote support, then I invite you to open a new [Device Support Request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=New+Device+Support%2Cenhancement&projects=&template=device_support_request.yaml&title=%5BNew+Device+Support%5D%3A+)
 
+If you own a device that is not listed as being supported, you can still use Firemote! There is an [entity: none](https://github.com/PRProd/HA-Firemote/wiki/entity:-none) feature that makes this possible.
+
 If you own a device from a new device family that you want added to this project, [cast your vote here](https://github.com/PRProd/HA-Firemote/discussions/41)!
 
 Please keep in mind that in order to add your device request to the Firemote card, I will likely need to have the device in my hand for proper testing, or I will need to work closely with you (frequent communication) to work out the details.  Each device seems to have its own unique characteristics.  
