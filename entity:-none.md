@@ -23,6 +23,8 @@ For users of the [Broadlink integration](https://www.home-assistant.io/integrati
 <br>
 
 ## How do I use it?
+
+### Build your card
 After selecting the **None / Other** option in the **Device Family** menu of the UI, or using ``entity: none`` in the YAML config, many of the menu options that are normally present will disappear.
 
 ![image](https://github.com/PRProd/HA-Firemote/assets/25486599/7fbba629-b47c-4514-9808-333de3ccea17)
@@ -49,3 +51,11 @@ visible_name_text: 🔥 Firemote 🔥
 name_position: top
 visible_name_text_color: '#4d0000'
 ```
+<br>
+
+### Program your buttons
+After saving your new card with the look that you want it to have, we will need to use [Button Overrides](https://github.com/PRProd/HA-Firemote?tab=readme-ov-file#button-overrides) to assign an action for each of the buttons on our Firemote card, and/or [Launcher Button Customizations](https://github.com/PRProd/HA-Firemote?tab=readme-ov-file#launcher-button-customizations) to add additional buttons as well.  It is important that you read the documentation and understand how overrides and customizations work before continuing.
+
+
+https://github.com/PRProd/HA-Firemote/assets/25486599/95b375de-5cd6-4b44-9bc4-227b8218c9c1
+
