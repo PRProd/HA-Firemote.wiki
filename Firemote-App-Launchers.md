@@ -29,6 +29,7 @@ Options:
 | binge-au               | Binge (AU)                      | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | bookmarker-1           | Bookmarker 1                    |   | ✓ |   |   |   |   |   |
 | byutv                  | BYUtv                           | ✓ |   |   |   |   |   |   |
+| canal-plus             | CANAL+                          |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cbs-sports             | CBS Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cctv-viewer            | CCTV Viewer                     | ✓ |   |   |   |   |   |   |
 | cgates-tv              | Cgates TV                       |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -36,7 +37,7 @@ Options:
 | channels-dvr           | Channels: whole home DVR        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cnn                    | CNN                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cosmote-tv             | COSMOTE TV                      |   |   | ✓ | ✓ | ✓ |   | ✓ |
-| crave-tv               | Crave TV (CA)                   |   | ✓ |   |   |   |   |   |
+| crave-tv               | Crave TV                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | crunchyroll            | Crunchyroll                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | curiosity-stream       | Curiosity Stream                | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cyberghost             | CyberGhost VPN                  |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -134,6 +135,7 @@ Options:
 | nlziet                 | NLZIET                          | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | nordvpn                | Nord VPN                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | nostv                  | NOSTV                           | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
+| nova-video-player      | Nova Video Player               |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | now-tv                 | Now                             | ✓ | ✓ |   |   |   |   |   |
 | npo                    | NPO (NL)                        | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | nrk-tv                 | NRK TV                          | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
