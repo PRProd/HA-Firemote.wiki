@@ -3,6 +3,7 @@ Options:
 | ---------------------- | ------------------------------- | :---: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
 | abc-iview              | ABC iview (AU)                  | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | ace-stream-media       | Ace Stream Media                |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| acorn-tv               | Acorn TV                        | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ |
 | air-screen             | Air Screen                      |   | ✓ |   |   |   |   |   |
 | all-4                  | ALL4                            |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | allente                | Allente                         | ✓ |   |   |   |   |   |   |
@@ -23,18 +24,21 @@ Options:
 | ard-mediathek          | ARD Mediathek                   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | aptv                   | APTV                            | ✓ |   |   |   |   |   |   |
 | arte                   | ARTE                            | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| bbc-iplayer            | BBC iPlayer (UK)                | ✓ | ✓ | ✓ | ✓ |   |   |   |
+| bbc-iplayer            | BBC iPlayer (UK)                | ✓ | ✓ | ✓ | ✓ |   | ✓ |   |
 | bell-fibe-tv           | Bell Fibe TV (CA)               | ✓ | ✓ |   |   |   |   |   |
 | bgtime-tv              | bgtime.tv                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | binge-au               | Binge (AU)                      | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
+| binge-au-alt           | Binge (AU) alt                  |   | ✓ |   |   |   |   |   |
+| britbox                | BritBox                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | bookmarker-1           | Bookmarker 1                    |   | ✓ |   |   |   |   |   |
 | byutv                  | BYUtv                           | ✓ |   |   |   |   |   |   |
 | canal-plus             | CANAL+                          |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cbs-sports             | CBS Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cctv-viewer            | CCTV Viewer                     | ✓ |   |   |   |   |   |   |
 | cgates-tv              | Cgates TV                       |   | ✓ | ✓ | ✓ |   |   | ✓ |
-| channel-four           | Channel 4                       | ✓ |   |   |   |   |   |   |
+| channel-four           | Channel 4                       | ✓ |   |   |   |   | ✓ |   |
 | channels-dvr           | Channels: whole home DVR        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| cheers-danmu-player    | Cheers - Danmu Player           | ✓ |   |   |   |   |   |   |
 | cnn                    | CNN                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cosmote-tv             | COSMOTE TV                      |   |   | ✓ | ✓ | ✓ |   | ✓ |
 | crave-tv               | Crave TV                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -94,7 +98,7 @@ Options:
 | iptvx                  | IPTVX                           | ✓ |   |   |   |   |   |   |
 | ipvanish               | IPVanish VPN                    | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | iqiyi                  | iQIYI                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| itvx                   | ITVX                            | ✓ | ✓ | ✓ | ✓ |   |   |   |
+| itvx                   | ITVX                            | ✓ | ✓ | ✓ | ✓ |   | ✓ |   |
 | israel-station         | Israel Station                  |   | ✓ | ✓ | ✓ |   | ✓ | ✓ |
 | iVysílání-České-televize | iVysílání                     | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | jd-farag               | JD Farag                        | ✓ |   |   |   |   | ✓ |   |
@@ -121,6 +125,7 @@ Options:
 | movistar-plus          | Movistar Plus+                  |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | mrmc                   | MrMC                            |   |   |   | ✓ |   |   | ✓ |
 | msg-plus               | msg+                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| my5                    | My5                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | myCanal                | my CANAL                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | my-family-cinema       | My Family Cinema                |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | nba-on-fire-tv         | NBA on Fire TV                  |   | ✓ |   |   |   |   |   |
@@ -160,9 +165,11 @@ Options:
 | purple-cheetah         | Purple Cheetah                  |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | qmusic-be              | Qmusic-BE                       | ✓ |   |   |   |   |   |   |
 | radio-paradise         | Radio Paradise                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| radioplayer-uk         | Radioplayer (UK)                |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | raiplay                | RaiPlay (IT)                    | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | red-bull-tv            | Red Bull TV                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | redplay                | RedPlay                         |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| retroarch              | RetroArch                       | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | roku-channel           | Roku Channel                    |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | rtl-plus               | RTL+                            | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | rtl-plus-hungary       | RTL+ Magyarország               |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -224,6 +231,7 @@ Options:
 | tivimax-premium        | TiviMax IPTV Player (Premium)   | ✓ |   |   |   |   |   |   |
 | tnt                    | TNT                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | towis-x-pro            | towis X pro                     |   | ✓ |   |   |   |   |   |
+| triller-tv             | TrillerTV                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | tubi                   | tubi                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | tv2-play               | TV 2 Play                       | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | tv2-play-norway        | TV 2 Play (Norway)              | ✓ |   |   |   |   |   |   |
@@ -235,9 +243,12 @@ Options:
 | twire                  | Twire                           |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | twitch                 | Twitch                          | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | u-next                 | U-NEXT                          | ✓ |   |   |   |   |   |   |
+| uhf                    | UHF                             | ✓ |   |   |   |   |   |   |
+| uktv-play              | UKTV Play                       | ✓ |   |   |   |   | ✓ |   |
 | unifi-protect          | Unifi Protect                   | ✓ |   |   |   | ✓ |   |   |
 | viaplay                | Viaplay                         | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | videoland              | Videoland (NL)                  | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
+| vidhub                 | VidHub                          | ✓ |   |   |   |   |   |   |
 | vivo-play              | Vivo Play                       |   | ✓ |   |   |   |   |   |
 | vlc                    | VLC                             | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | volleyball-tv          | Volleyball TV                   | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
