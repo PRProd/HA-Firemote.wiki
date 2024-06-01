@@ -392,6 +392,8 @@ Firemote always defaults to using the ADB integration, but will choose to use th
  - If using the Android TV Remote Integration would have a speed advantage over the ADB integration
 
 The speed element is a big one!  ADB commands can introduce a serious lag because of how they work, where the commands sent using the Android TV integration can be nearly instantaneous.
+
+If you want a quick tutorial to help you to enable ADB, I've created a YouTube video titled [Enable ADB & USB Debugging](https://www.youtube.com/watch?v=XL7neKn1d-Y) just for you!
 <br>
 <br>
 
