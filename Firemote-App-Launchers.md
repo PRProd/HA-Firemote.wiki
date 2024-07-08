@@ -21,9 +21,11 @@ Options:
 | apple-tv-photos        | Photos                          | ✓ |   |   |   |   |   |   |
 | apple-tv-podcasts      | Podcasts                        | ✓ |   |   |   |   |   |   |
 | apple-tv-shows         | TV Shows                        | ✓ |   |   |   |   |   |   |
+| architv-for-archillect | ArchiTV for Archillect          |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | ard-mediathek          | ARD Mediathek                   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | aptv                   | APTV                            | ✓ |   |   |   |   |   |   |
 | arte                   | ARTE                            | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| b-tv                   | B tv                            | ✓ |   |   |   |   |   |   |
 | bbc-iplayer            | BBC iPlayer (UK)                | ✓ | ✓ | ✓ | ✓ |   | ✓ |   |
 | bell-fibe-tv           | Bell Fibe TV (CA)               | ✓ | ✓ |   |   |   |   |   |
 | bgtime-tv              | bgtime.tv                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -39,6 +41,8 @@ Options:
 | channel-four           | Channel 4                       | ✓ |   |   |   |   | ✓ |   |
 | channels-dvr           | Channels: whole home DVR        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cheers-danmu-player    | Cheers - Danmu Player           | ✓ |   |   |   |   |   |   |
+| cloudstream            | Cloudstream                     |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| cloudstream-prerelease | Cloudstream prerelease          |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cnn                    | CNN                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cosmote-tv             | COSMOTE TV                      |   |   | ✓ | ✓ | ✓ |   | ✓ |
 | crave-tv               | Crave TV                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -47,6 +51,7 @@ Options:
 | cyberghost             | CyberGhost VPN                  |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | daily-wire             | Daily Wire                      | ✓ |   |   |   |   | ✓ |   |
 | dazn                   | DAZN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| deezer                 | Deezer                          | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | directv-stream         | DIRECTV stream                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | discovery-plus         | Discovery +                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | dish-anywhere          | Dish Anywhere                   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -66,7 +71,8 @@ Options:
 | espn                   | ESPN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | eurosport-player       | Eurosport Player                |   |   | ✓ |   |   |   |   |
 | f-droid                | F-Droid                         |   | ✓ | ✓ | ✓ |   |   | ✓ |
-| f1-tv                  | F1 TV                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| f1-tv                  | Fandango at Home                | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| fandango-at-home       | F1 TV                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | firetv-store           | FireTV Store                    |   | ✓ |   |   |   |   |   |
 | flash                  | Flash                           | ✓ |   |   |   |   |   |   |
 | fotoo                  | fotoo                           |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -84,6 +90,7 @@ Options:
 | go-tv                  | GO TV                           |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | google-play-store      | Google Play Store               |   |   | ✓ | ✓ | ✓ |   | ✓ |
 | greek-tv-live-and-radio-player | Greek TV Live & Radio Player |   |   | ✓ | ✓ | ✓ |   | ✓ |
+| hayu                   | Hayu                            | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | hbo-max                | HBO Max - Netherlands           | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | hdhomerun              | HDHomeRun                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | home-assistant         | Home Assistant                  |   | ✓ |   |   |   |   |   |
@@ -120,7 +127,8 @@ Options:
 | mediaset-infinity      | Mediaset Infinity               | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | mediaset-infinity-alt  | Mediaset Infinity (alt)         |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | meo-go                 | MEO Go                          | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
-| mlb                    | MLB                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| mlb                    | Molotov                         |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| molotov                | MLB                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | moonlight-game-streaming | Moonlight Game Streaming      | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | movistar-plus          | Movistar Plus+                  |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | mrmc                   | MrMC                            |   |   |   | ✓ |   |   | ✓ |
@@ -128,6 +136,8 @@ Options:
 | my5                    | My5                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | myCanal                | my CANAL                        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | my-family-cinema       | My Family Cinema                |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| national-theatre-at-home | National Theatre at Home      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| nba                    | NBA                             | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ |
 | nba-on-fire-tv         | NBA on Fire TV                  |   | ✓ |   |   |   |   |   |
 | nbc-news               | NBC News                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | nbc-sports             | NBC Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -177,6 +187,7 @@ Options:
 | s0und-tv               | S0undTV                         |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | salt-tv                | Salt.tv                         | ✓ |   |   |   |   |   |   |
 | sbs-on-demand          | SBS On Demand (AU)              | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
+| screencloud            | ScreenCloud                     |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | seven-plus             | 7plus (AU)                      | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | seznam                 | Seznam.cz                       |   |   | ✓ | ✓ | ✓ |   | ✓ |
 | shahid                 | Shahid                          | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -212,6 +223,7 @@ Options:
 | surfshark-vpn          | Surfshark VPN                   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | svt-play               | SVT Play                        | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | swiftfin               | Swiftfin                        | ✓ |   |   |   |   |   |   |
+| swisscom-blue-tv       | Swisscom blue TV                | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | syncler                | SYNCLER                         |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | syncnext               | Syncnext                        | ✓ |   |   |   |   |   |   |
 | synology-photos        | Synology Photos                 | ✓ |   |   |   |   |   |   |
@@ -225,6 +237,7 @@ Options:
 | ten-play               | 10play (AU)                     | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | tennis-channel         | Tennis Channel                  | ✓ | ✓ |   |   |   | ✓ |   |
 | testflight             | TestFlight                      | ✓ |   |   |   |   |   |   |
+| tf1-plus               | TF1+                            |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | threenow               | Three Now (NZ)                  |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | tidal                  | Tidal                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | tivimate               | TiviMate IPTV Player            |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -263,11 +276,13 @@ Options:
 | wow                    | WOW                             |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | xciptv-player          | XCIPTV Player                   | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | xfinityStream          | Xfinity Stream                  | ✓ | ✓ |   | ✓ |   | ✓ |   |
+| youcine                | YouCine                         |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | youtube                | YouTube                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | youtubekids            | YouTube Kids                    | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | youtube-revanced       | YouTube ReVanced                |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | youtubeTV              | YouTube TV                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | zattoo                 | Zattoo                          |   | ✓ |   |   |   |   |   |
+| zdf-heute              | ZDFheute                        |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | zdf-mediathek          | ZDF Mediathek                   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | ziggo-go               | Ziggo Go                        | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | function-app-switch    | Built-in App Switcher           | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
