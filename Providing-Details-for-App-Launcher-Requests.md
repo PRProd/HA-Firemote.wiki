@@ -4,6 +4,9 @@ One of the most helpful ways to fast track a new app shortcut request is to prov
 adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp|mInputMethodTarget|mSurface'
 ```
 
+[A video tutorial can be found at https://youtu.be/XMBs51zkD7k](https://youtu.be/XMBs51zkD7k), or you can follow the instructions listed below.
+<br>
+
 ### You can do this through the Home Assistant UI by following these steps:
 0. IMPORTANT: Open the app on your device **FIRST**
 1. In Home Assistant, Open **Developer tools**
