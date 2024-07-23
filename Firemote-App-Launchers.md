@@ -41,6 +41,8 @@ Options:
 | channel-four           | Channel 4                       | ✓ |   |   |   |   | ✓ |   |
 | channels-dvr           | Channels: whole home DVR        | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cheers-danmu-player    | Cheers - Danmu Player           | ✓ |   |   |   |   |   |   |
+| cinema-hd-v2           | Cinema HD V2                    |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| cinema-hd-v3           | Cinema HD V3                    |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cloudstream            | Cloudstream                     |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cloudstream-prerelease | Cloudstream prerelease          |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cnn                    | CNN                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -95,6 +97,7 @@ Options:
 | hdhomerun              | HDHomeRun                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | home-assistant         | Home Assistant                  |   | ✓ |   |   |   |   |   |
 | hulu                   | Hulu                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ibo-player-pro         | Ibo Player Pro                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ignite-tv              | Ignite TV (Shaw)                |   | ✓ |   |   |   |   |   |
 | implayer-tv            | iMPlayer                        |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | infuse                 | Infuse                          | ✓ |   |   |   |   |   |   |
@@ -157,6 +160,7 @@ Options:
 | odido                  | Odido                           | ✓ |   |   |   |   |   |   |
 | optimum-tv             | Optimum TV                      | ✓ |   |   |   |   |   |   |
 | optus-sport            | Optus Sport (AU)                | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
+| orange-tv-fr           | Orange TV (FR)                  |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | ott-navigator          | OTT Navigator                   |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | oqee-by-free           | OQEE by Free (FR)               | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | pandora                | Pandora                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -228,6 +232,7 @@ Options:
 | syncnext               | Syncnext                        | ✓ |   |   |   |   |   |   |
 | synology-photos        | Synology Photos                 | ✓ |   |   |   |   |   |   |
 | t2-tv                  | T-2 TV                          |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| tablo-tv               | Tablo TV                        |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | tailscale              | Tailscale                       | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tbs                    | tbs                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | telenet-tv             | Telenet TV (BE)                 |   | ✓ | ✓ | ✓ |   |   | ✓ |
