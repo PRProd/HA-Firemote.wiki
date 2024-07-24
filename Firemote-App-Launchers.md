@@ -71,7 +71,6 @@ Options:
 | err-jupiter            | ERR Jupiter                     | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | ertflix                | ERT FLIX                        |   |   | ✓ | ✓ | ✓ | ✓ | ✓ |
 | espn                   | ESPN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| eurosport-player       | Eurosport Player                |   |   | ✓ |   |   |   |   |
 | f-droid                | F-Droid                         |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | f1-tv                  | Fandango at Home                | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fandango-at-home       | F1 TV                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
