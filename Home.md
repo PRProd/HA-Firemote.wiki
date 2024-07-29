@@ -20,7 +20,7 @@
    - [How do I get a new kind of device added?](https://github.com/PRProd/HA-Firemote/wiki#i-own-a-device-that-isnt-a-part-of-any-of-the-existing-device-families-can-it-be-added)
    - [Why isn't my Amazon Fire Device supported?](https://github.com/PRProd/HA-Firemote/wiki#why-isnt-the-model-of-my-amazon-fire-device-supported)
    - [Why do only some of the Firemote buttons for the Apps that came with my Apple TV work properly, while others don't?](https://github.com/PRProd/HA-Firemote/wiki#why-do-only-some-of-the-firemote-buttons-for-the-apps-that-came-with-my-apple-tv-work-properly-while-others-dont)
-   - [Can Firemote controls be exposed to scripts and voice commands?](https://github.com/PRProd/HA-Firemote/wiki#can-firemote-controls-be-exposed-to-scripts-and-voice-commands)
+   - [Can I make a dashboard button, voice command, or Home Assistant script that calls Firemote?](https://github.com/PRProd/HA-Firemote/wiki#can-i-make-a-dashboard-button-voice-command-or-home-assistant-script-that-calls-firemote)
    - [I want a shortcut button for an app I use frequently, but it's not on the list. Can it be added?](https://github.com/PRProd/HA-Firemote/wiki#i-want-a-shortcut-button-for-an-app-i-use-frequently-but-its-not-on-the-list--can-it-be-added)
    - [Why aren't there keyboard controls for Apple devices?](https://github.com/PRProd/HA-Firemote/wiki#why-arent-there-keyboard-controls-for-roku-devices)
    - [Why do I still need the ADB integration when there is an Android Remote Integration?](https://github.com/PRProd/HA-Firemote/wiki#why-do-i-still-need-the-adb-integration-when-there-is-an-android-remote-integration)
@@ -367,8 +367,8 @@ Apple TV app shortcuts work simply by passing the name of the app to the apple t
 <br>
 <br>
 
-### Can Firemote controls be exposed to scripts and voice commands?
-No.  As far as I'm aware, there isn't a way to glue a card's buttons and functions to a script or voice command.
+### Can I make a dashboard button, voice command, or Home Assistant script that calls Firemote?
+No.  As far as I'm aware there isn't a way to access a card's buttons, functions, or features by calling an outside script or using a voice command.
 <br>
 <br>
 
