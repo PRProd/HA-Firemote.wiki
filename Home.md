@@ -401,19 +401,22 @@ If you want a quick tutorial to help you to enable ADB, I've created a YouTube v
 The Firemote project is written in English.  In an effort to make things easier for all users, language translations are being added to the Firemote visual editor through the help of the community.  Additionally, Apple TV users who do not have their devices set to English might experience problems when trying to launch the Apple native apps with Firemote, so in those cases language translations are required.
 
 | Language       | [Code](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes)  | Visual Editor | Apple TV App Names |
-| -------------- | ----- | :-----------: | :----------------: |
-| Danish         | da    | ✓             | ✓                  |
-| Dutch, Flemish | nl    | ✓             | ✓                  |
-| English        | en    | ✓             | ✓                  |
-| Estonian       | et    | ✓             |                    |
-| French         | fr    | ✓             |                    |
-| German         | de    | ✓             |                    |
-| Hebrew         | he    | ✓             |                    |
-| Lithuanian     | lt    | ✓             |                    |
-| Polish         | pl    | ✓             |                    |
-| Portuguese     | pt    | ✓             | ✓                  |
-| Portuguese BR  | pt-br | ✓             | ✓                  |
-| Spanish        | es    | ✓             | ✓                  |
+| ----------------------- | ------ | :-----------: | :----------------: |
+| Danish                  | da     | ✓             | ✓                  |
+| Dutch, Flemish          | nl     | ✓             | ✓                  |
+| English                 | en     | ✓             | ✓                  |
+| Estonian                | et     | ✓             |                    |
+| French                  | fr     | ✓             |                    |
+| German                  | de     | ✓             |                    |
+| Hebrew                  | he     | ✓             |                    |
+| Lithuanian              | lt     | ✓             |                    |
+| Polish                  | pl     | ✓             |                    |
+| Portuguese              | pt     | ✓             | ✓                  |
+| Portuguese BR           | pt-br  | ✓             | ✓                  |
+| Spanish                 | es     | ✓             | ✓                  |
+| Spanish (Latin America) | es-419 | (✓ in beta)   | (✓ in beta)        |
+| Swedish                 | sv     | (✓ in beta)   |                    |
+
 
 If a language you speak is not currently supported, please consider opening a [new language support request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=Region+Issue%2Cenhancement&projects=&template=New_Language_Support.yaml&title=%5BNew+Language+Support%5D%3A+).  If your language is supported, but you do not see it when using the Firemote visual editor, take a look at this article: [Changing Your Home Assistant Language](https://github.com/PRProd/HA-Firemote/wiki/Changing-Your-Home-Assistant-Language).
 <br>
