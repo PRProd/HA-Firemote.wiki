@@ -51,14 +51,14 @@ Take a look at some quick videos showcasing how Firemote can control a
 Sprechen Sie Deutsch?  If German is your native language, you might find this Youtube video to be helpful: https://www.youtube.com/watch?v=GdFiCbyN4Lk
 <br><br>
 ### How Does Firemote Send commands to my devices?
-Firemote isn't an integration, it is a Home Assistant (lovelace) card.  This card is designed to interact with your media player devices in the most efficient way possible.  Because it is not an integration, Firemote requires Home Assistant integrations to work.  Any function that Firemote is capable of preforming could also be done without the Firemote card through Home Assistant commands and scripts.
+Firemote isn't an integration, it is a Home Assistant card.  This card is designed to interact with your media player devices in the most efficient way possible.  Because it is not an integration, Firemote requires Home Assistant integrations to work.  Any function that Firemote is capable of preforming could also be done without the Firemote card through Home Assistant commands and scripts.
 
 ```mermaid
 flowchart LR
   UI(Home Assistant Dashboard) <--> cards
   subgraph HA[Home Assistant]
     direction LR
-    subgraph cards[Lovelace Cards]
+    subgraph cards[HA Dashboard Cards]
       direction TB
       FiremoteCard[[Firemote Card]] 
       cardetc[[etc...]]
