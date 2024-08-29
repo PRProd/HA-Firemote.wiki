@@ -133,7 +133,7 @@ Do you have an app that you'd like to launch from Firemote, but it's not yet ava
  - After you have submitted the request, if the app on the platform you requested is available to download for free in the U.S. region, your request will likely be completed and added to the next Firemote release.  If it is not available for me to easily download and confirm that it's working, I will contact you to request more information.  Please do your best to reply in a timely manner.  I don't like having too many issues open at once.
 <br><br>
 #### Create a Custom Button for Yourself
-You are not limited to only using the launcher buttons that come with Firemote.  Through YAML, you can define your own working buttons in one of two ways: defining a script or constructing a service call.
+You are not limited to only using the launcher buttons that come with Firemote.  Through YAML, you can define your own working buttons in one of two ways: defining a script or constructing an action call.
 
 Example:
 ```yaml
@@ -154,7 +154,7 @@ custom_launchers:
     icon: mdi:lamp
     color: red
     background: blue
-    service: light.toggle
+    action: light.toggle
     target:
       entity_id: light.bedroom_lamp
     data:
@@ -177,9 +177,9 @@ YAML usage:
 | color         | css color value | no                        | custom color for your text label or your mdi icon<br>ex: white<br>ex: '#ff0000' |
 | background    | css color value | no                        | custom color for your button's background<br>ex: green<br>ex: '#ffffff'         |
 | script        | string          | yes if calling a script   | The name of your Home Assistant script                                          |
-| service       | string          | yes if not using a script | The name of the Home Assistant service you want to call                         |
-| target        | object          | yes if not using a script | Define the entity for your service to act upon                                  |
-| data          | object          | no                        | optional parameters for your service call                                       |
+| action        | string          | yes if not using a script | The name of the Home Assistant action you want to call                         |
+| target        | object          | yes if not using a script | Define the entity for your action  to act upon                                  |
+| data          | object          | no                        | optional parameters for your action call                                       |
 
 
 Once defined, a custom button can be assigned to a Firemote button location through the YAML config itself, or it can be selected through the Visual Editor dropdown
