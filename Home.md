@@ -10,7 +10,6 @@
      - [Request a New Button](https://github.com/PRProd/HA-Firemote/wiki#request-a-new-button)
      - [Create a Custom Button for Yourself](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-yourself)
      - [Create a Custom Button for the Community](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-the-community)
-     - [Simulate a Long Button Press event](https://github.com/PRProd/HA-Firemote/wiki/#simulate-a-long-button-press-event)
    - [CEC for Volume, Power, and other controls](https://github.com/PRProd/HA-Firemote/wiki#cec-for-volume-power-and-other-controls)
    - [Known Limitations](https://github.com/PRProd/HA-Firemote/wiki#known-limitations)
  - [FAQ](https://github.com/PRProd/HA-Firemote/wiki#faq)
@@ -122,7 +121,7 @@ The availability of applications can vary by region and from device to device.  
 #### Existing Buttons
 The list of Firemote buttons is growing every day!
 
-A complete list of **over 280** app launcher buttons, **more than 25** device specific input and function buttons, and their supported devices [can be found here](https://github.com/PRProd/HA-Firemote/wiki/Firemote-App-Launchers).
+A complete list of **over 290** app launcher buttons, **more than 25** device specific input and function buttons, and their supported devices [can be found here](https://github.com/PRProd/HA-Firemote/wiki/Firemote-App-Launchers).
 <br><br>
 #### Request a New Button
 Do you have an app that you'd like to launch from Firemote, but it's not yet available?  No problem!  This is the BEST way to get your app shortcut added quickly:
@@ -241,62 +240,6 @@ Inside the static **styles** scroll down until you see app names listed, then co
     }
 ```
 <br>
-<br>
-
-#### Simulate a Long Button Press event
-The Firemote card does not currently have a way of sensing a "long press" on a remote button.  However, using the built in [custom launchers](https://github.com/PRProd/HA-Firemote/wiki#create-a-custom-button-for-yourself) feature, you can use a custom command to simulate the pressing and holding of a button on a physical remote.
-
-For example, In [discussion #270](https://github.com/PRProd/HA-Firemote/discussions/270) I provided this solution when asked how to simulate a long press on the Center/OK button of a Fire TV remote:
-```yaml
-type: custom:firemote-card
-entity: {YOUR ENTITY ID HERE}
-device_family: amazon-fire
-device_type: fire_stick_4k
-compatibility_mode: default
-custom_launchers:
-  - friendly_name: Longpress Select
-    label: L Select
-    color: red
-    background: white
-    service: androidtv.adb_command
-    target:
-      entity_id: {YOUR ENTITY ID HERE}
-    data:
-      command: >-
-        sendevent /dev/input/event4 1 28 1 && sendevent /dev/input/event4 0 0 0
-        && sleep 1 && sendevent /dev/input/event4 1 28 0 && sendevent
-        /dev/input/event4 0 0 0
-app_launch_1: customlauncher Longpress Select
-```
-If you wanted to simulate the same long press event for a NVIDIA Shield device, check out this example:
-```yaml
-type: custom:firemote-card
-entity: {YOUR SHIELD ENTITY ID HERE}
-android_tv_remote_entity: {YOUR SHIELD REMOTE ENTITY ID HERE}
-device_family: nvidia-shield
-device_type: shield-tv-pro-2019
-compatibility_mode: default
-custom_launchers:
-  - friendly_name: Longpress Select
-    label: L Select
-    color: red
-    background: white
-    service: remote.send_command
-    target:
-      entity_id: {YOUR SHIELD REMOTE ENTITY ID HERE}
-    data:
-      num_repeats: 1
-      delay_secs: 0
-      command: KEYCODE_DPAD_CENTER
-      hold_secs: 1
-app_launch_1: customlauncher Longpress Select
-```
-
-
-Note: Long Press is not currently working properly in Apple TV devices.  [Read more about it here](https://github.com/PRProd/HA-Firemote/wiki/#apple-tv)
-
-<br>
-<br>
 
 ***
 ### CEC for Volume, Power, and other controls
@@ -315,7 +258,7 @@ If you need help or would like to read more about using CEC controls with Firemo
     - [Fire TV Stick 4K 2nd Gen (2023)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Stick-4K-2nd-Gen-(2023))
  - After a restart or other similar type of interruption, a button press on your physical remote control may be required to regain control with your Firemote.
 ### Apple TV
- - A long press on the Home button was supported a while ago, but a recent OS update to the Apple TV seems to have temporarily broken that feature.  A fix will hopefully be available soon.  [Read more about it here](https://www.reddit.com/r/homeassistant/comments/19eol16/comment/kjzgee8/?context=3)
+ - There is currently no way to simulate keyboard input for Apple TV devices through the Apple TV Home Assistant integration, so that means that Firemote also has that limitation
 ### Roku
  - Keyboard functionality was introduced in Firemote version [v3.2.3](https://github.com/PRProd/HA-Firemote/releases/tag/v3.2.3) and requires Home Assistant version 2024.2.0 or newer.
  - The search feature does not work properly in with the Roku integration, so it cannot be added to the function options.  Ticket [#105827](https://github.com/home-assistant/core/issues/105827) was opened to report this issue, but there may not be a positive outcome.
@@ -414,8 +357,8 @@ The Firemote project is written in English.  In an effort to make things easier 
 | Portuguese              | pt     | ✓             | ✓                  |
 | Portuguese BR           | pt-br  | ✓             | ✓                  |
 | Spanish                 | es     | ✓             | ✓                  |
-| Spanish (Latin America) | es-419 | (✓ in beta)   | (✓ in beta)        |
-| Swedish                 | sv     | (✓ in beta)   |                    |
+| Spanish (Latin America) | es-419 | ✓             | ✓                  |
+| Swedish                 | sv     | ✓             |                    |
 
 
 If a language you speak is not currently supported, please consider opening a [new language support request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=Region+Issue%2Cenhancement&projects=&template=New_Language_Support.yaml&title=%5BNew+Language+Support%5D%3A+).  If your language is supported, but you do not see it when using the Firemote visual editor, take a look at this article: [Changing Your Home Assistant Language](https://github.com/PRProd/HA-Firemote/wiki/Changing-Your-Home-Assistant-Language).
