@@ -9,6 +9,7 @@ Options:
 | allente                | Allente                         | ✓ |   |   |   |   |   |   |
 | amazon-music           | Amazon Music                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | amc-plus               | AMC+                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| apollo-group-tv        | Apollo Group TV                 |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | app-opener             | App Opener                      |   | ✓ |   |   |   |   |   |
 | apple-appstore         | Apple App Store                 | ✓ |   |   |   |   |   |   |
 | apple-tv               | Apple TV                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -25,6 +26,7 @@ Options:
 | ard-mediathek          | ARD Mediathek                   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | aptv                   | APTV                            | ✓ |   |   |   |   |   |   |
 | arte                   | ARTE                            | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| babytv                 | BabyTV                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | b-tv                   | B tv                            | ✓ |   |   |   |   |   |   |
 | bbc-iplayer            | BBC iPlayer (UK)                | ✓ | ✓ | ✓ | ✓ |   | ✓ |   |
 | bell-fibe-tv           | Bell Fibe TV (CA)               | ✓ | ✓ |   |   |   |   |   |
@@ -43,6 +45,7 @@ Options:
 | cheers-danmu-player    | Cheers - Danmu Player           | ✓ |   |   |   |   |   |   |
 | cinema-hd-v2           | Cinema HD V2                    |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cinema-hd-v3           | Cinema HD V3                    |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| claro-tv-plus          | Claro tv+                       | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cloudstream            | Cloudstream                     |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cloudstream-prerelease | Cloudstream prerelease          |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cnn                    | CNN                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -54,6 +57,7 @@ Options:
 | daily-wire             | Daily Wire                      | ✓ |   |   |   |   | ✓ |   |
 | dazn                   | DAZN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | deezer                 | Deezer                          | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
+| defsquid               | DefSquid                        |   | ✓ |   |   |   |   |   |
 | directv-stream         | DIRECTV stream                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | discovery-plus         | Discovery +                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | dish-anywhere          | Dish Anywhere                   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -77,6 +81,7 @@ Options:
 | firetv-store           | FireTV Store                    |   | ✓ |   |   |   |   |   |
 | flash                  | Flash                           | ✓ |   |   |   |   |   |   |
 | fotoo                  | fotoo                           |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| fox-business           | Fox Business                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fox-local              | Fox Local                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fox-news               | Fox News                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fox-sports             | FOX Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -165,8 +170,9 @@ Options:
 | pandora                | Pandora                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | paramount-plus         | Paramount+                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | paramount-plus-de      | Paramount+ (alt)                |   | ✓ | ✓ | ✓ |   |   | ✓ |
-| pbs-kids-video         | PBS KIDS Video                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| pathe-thuis            | Pathé Thuis                     | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | pbs                    | PBS                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| pbs-kids-video         | PBS KIDS Video                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | peacock                | Peacock                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | philo                  | philo                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | plex                   | Plex                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -199,6 +205,7 @@ Options:
 | showtime-anytime       | Showtime Anytime                | ✓ | ✓ | ✓ | ✓ |   | ✓ | ✓ |
 | siriusxm               | SiriusXM                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | sky-news               | Sky News                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| sky-plus-br            | Sky + (BR)                      |   |   | ✓ |   |   |   |   |
 | sky-showtime           | Skyshowtime                     | ✓ | ✓ |   |   |   |   |   |
 | sky-sport-now          | Sky Sport Now                   |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | sky-q                  | Sky Q                           | ✓ |   |   |   |   |   |   |
