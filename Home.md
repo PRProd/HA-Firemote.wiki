@@ -187,6 +187,55 @@ Once defined, a custom button can be assigned to a Firemote button location thro
 ![image](https://github.com/PRProd/HA-Firemote/assets/25486599/ce6ccb6c-fae1-4757-8ee8-087831e4b5b5)
 
 <br>
+This format can also be used to make your own app launcher buttons too!  Here are 3 example snippets of code that would create a button in position 2, and launch the Netflix app on an Amazon Fire device:
+
+```yaml
+custom_launchers:
+  - friendly_name: NETFLIX
+    label: red
+    icon: mdi:netflix
+    color: red
+    background: white
+    action: androidtv.adb_command
+    target:
+      entity_id: {YOUR MEDIA PLAYER ENTITY GOES HERE}
+    data:
+      command: adb shell am start -n com.netflix.ninja/.MainActivity
+app_launch_2: customlauncher NETFLIX
+```
+
+```yaml
+custom_launchers:
+  - friendly_name: NETFLIX
+    label: red
+    icon: mdi:netflix
+    color: red
+    background: white
+    action: media_player.select_source
+    target:
+      entity_id: {YOUR MEDIA PLAYER ENTITY GOES HERE}
+    data:
+      source: com.netflix.ninja
+app_launch_2: customlauncher NETFLIX
+```
+
+```yaml
+custom_launchers:
+  - friendly_name: NETFLIX
+    label: red
+    icon: mdi:netflix
+    color: red
+    background: white
+    action: media_player.select_source
+    target:
+      entity_id: {YOUR MEDIA PLAYER ENTITY GOES HERE}
+    data:
+      source: Netflix
+app_launch_2: customlauncher NETFLIX
+```
+
+
+<br>
 <br>
 
 #### Create a Custom Button for the Community
