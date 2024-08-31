@@ -1,6 +1,7 @@
 Options:
 | Value for YAML File | App Name / Physical Input | Apple Support | Fire Support | Chromecast Support | Nvidia Shield Support | onn. Support | Roku Support | Xiaomi Support |
 | ---------------------- | ------------------------------- | :---: | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
+| 13news-now-wvec        | 13News Now - WVEC               | ✓ | ✓ |   |   |   | ✓ |   |
 | abc-iview              | ABC iview (AU)                  | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | ace-stream-media       | Ace Stream Media                |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | acorn-tv               | Acorn TV                        | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -34,6 +35,7 @@ Options:
 | binge-au               | Binge (AU)                      | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | binge-au-alt           | Binge (AU) alt                  |   | ✓ |   |   |   |   |   |
 | britbox                | BritBox                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| btv-app                | btvApp                          |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | bookmarker-1           | Bookmarker 1                    |   | ✓ |   |   |   |   |   |
 | byutv                  | BYUtv                           | ✓ |   |   |   |   |   |   |
 | canal-plus             | CANAL+                          |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -161,6 +163,7 @@ Options:
 | now-tv                 | Now                             | ✓ | ✓ |   |   |   |   |   |
 | npo                    | NPO (NL)                        | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | nrk-tv                 | NRK TV                          | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| odeon-vod              | ODEON VOD                       |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | odido                  | Odido                           | ✓ |   |   |   |   |   |   |
 | optimum-tv             | Optimum TV                      | ✓ |   |   |   |   |   |   |
 | optus-sport            | Optus Sport (AU)                | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
