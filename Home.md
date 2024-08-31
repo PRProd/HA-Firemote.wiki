@@ -198,7 +198,7 @@ custom_launchers:
     background: white
     action: androidtv.adb_command
     target:
-      entity_id: {YOUR MEDIA PLAYER ENTITY GOES HERE}
+      entity_id: {YOUR AMAZON FIRE MEDIA PLAYER ENTITY GOES HERE}
     data:
       command: adb shell am start -n com.netflix.ninja/.MainActivity
 app_launch_2: customlauncher NETFLIX
@@ -213,7 +213,7 @@ custom_launchers:
     background: white
     action: media_player.select_source
     target:
-      entity_id: {YOUR MEDIA PLAYER ENTITY GOES HERE}
+      entity_id: {YOUR AMAZON FIRE MEDIA PLAYER ENTITY GOES HERE}
     data:
       source: com.netflix.ninja
 app_launch_2: customlauncher NETFLIX
@@ -228,12 +228,42 @@ custom_launchers:
     background: white
     action: media_player.select_source
     target:
-      entity_id: {YOUR MEDIA PLAYER ENTITY GOES HERE}
+      entity_id: {YOUR AMAZON FIRE MEDIA PLAYER ENTITY GOES HERE}
     data:
       source: Netflix
 app_launch_2: customlauncher NETFLIX
 ```
+<br>
 
+The YAML is nearly identical for a Roku device.  You can open the app/channel by name, or by ID number
+```yaml
+custom_launchers:
+  - friendly_name: NETFLIX
+    label: red
+    icon: mdi:netflix
+    color: red
+    background: white
+    action: media_player.select_source
+    target:
+      entity_id: {YOUR ROKU MEDIA PLAYER ENTITY GOES HERE}
+    data:
+      source: Netflix
+app_launch_2: customlauncher NETFLIX
+```
+```yaml
+custom_launchers:
+  - friendly_name: NETFLIX
+    label: red
+    icon: mdi:netflix
+    color: red
+    background: white
+    action: media_player.select_source
+    target:
+      entity_id: {YOUR ROKU MEDIA PLAYER ENTITY GOES HERE}
+    data:
+      source: "12"
+app_launch_2: customlauncher NETFLIX
+```
 
 <br>
 <br>
