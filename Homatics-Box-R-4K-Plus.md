@@ -34,10 +34,10 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 ### ADB Commands for Existing Buttons
 | Action          | ADB Command(s)                                                                |
 | --------------- | ----------------------------------------------------------------------------- |
-| Toggle Power    |                                                                               |
+| Toggle Power    | `adb shell input keyevent KEYCODE_POWER`<br>`adb shell input keyevent POWER`<br>`adb shell input keyevent 26`|
 | Input           |                                                                               |
-| Bookmark        |                                                                               |
-| Settings        |                                                                               |
+| Bookmark        | `adb shell input keyevent KEYCODE_BOOKMARK`<br>`adb shell input keyevent 174` |
+| Settings        | `adb shell am start -n com.android.tv.settings/.MainSettings`<br>             |
 | D-Pad Up        |                                                                               |
 | D-Pad Down      |                                                                               |
 | D-Pad Left      |                                                                               |
@@ -54,7 +54,38 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 | YouTube         |                                                                               |
 | Netflix         |                                                                               |
 | Prime Video     |                                                                               |
-| Custom App      |                                                                               |
+| Custom App      | `adb shell input keyevent KEYCODE_BUTTON_16`<br>`adb shell input keyevent BUTTON_16`<br>`adb shell input keyevent 203`|
+
+<br>
+
+### Additional ADB Commands
+| Action                    | ADB Command(s)                                                                                          |
+| ------------------------- | ------------------------------------------------------------------------------------------------------- |
+| View/Close Open Apps      | `adb shell am start -n com.nes.recents/com.nes.recents.RecentsActivity`                                 |
+| Install unknown Apps Menu | `adb shell am start -n com.android.tv.settings/.device.apps.specialaccess.ExternalSourcesActivity`      |
+| Allow display over other apps Menu | `adb shell am start -n com.android.tv.settings/.device.apps.specialaccess.SystemAlertActivity` |
+| Notification access Menu  | `adb shell am start -n com.android.tv.settings/.privacy.NotificationAccessActivity`                     | 
+| App Key Definition Menu   | `adb shell am start -n com.android.tv.settings/.device.apps.SingleButtonDefinitionActivity`             |
+| Manage Default Apps       | `adb shell am start -a android.settings.MANAGE_DEFAULT_APPS_SETTINGS`                                   |
+| Default Home App Settings | `adb shell am start -a android.settings.HOME_SETTINGS`                                                  |
+| Network Settings Menu     | `adb shell am start -n com.android.tv.settings/.connectivity.NetworkActivity`                           |
+| Location Settings Menu    | `adb shell am start -n com.android.tv.settings/.system.LocationActivity`                                |
+| Developer Options Menu    | `adb shell am start -n com.android.tv.settings/.system.development.DevelopmentActivity`                 |
+| Add Account               | `adb shell am start -n com.android.tv.settings/.accounts.AddAccountWithTypeActivity`                    |
+| Usage Access Settings     | `adb shell am start -n com.android.tv.settings/.device.apps.specialaccess.AppUsageAccessActivity`       |
+| Open Source Licenses      | `adb shell am start -n com.android.tv.settings/.about.LicenseActivity`                                  |
+| Apps Settings Menu        | `adb shell am start -n com.android.tv.settings/.device.apps.AppsActivity`                               |
+| All Apps Settings Menu    | `adb shell am start -n com.android.tv.settings/.device.apps.AllAppsActivity`                            |
+| Storage Settings Menu     | `adb shell am start -n com.android.tv.settings/.device.StorageResetActivity`                            |
+| Display and Sound Menu    | `adb shell am start -n com.android.tv.settings/.device.displaysound.DisplaySoundActivity`               |
+| Keyboard Settings Menu    | `adb shell am start -n com.android.tv.settings/.inputmethod.KeyboardActivity`                           |
+| Settings / About Menu     | `adb shell am start -n com.android.tv.settings/.about.AboutActivity`                                    |
+| Settings -> About -> Status| `adb shell am start -n com.android.tv.settings/.about.StatusActivity`                                  |
+| Change Device Name        | `adb shell am start -n com.android.tv.settings/.name.DeviceNameSuggestionActivity`                      |
+| Input Type/Subtype Menu   | `adb shell am start -n com.android.tv.settings/.inputmethod.InputMethodAndSubtypeEnablerActivity`       |
+
+
+
 
 <br>
 
@@ -261,7 +292,7 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 | button 13                 | `adb shell input keyevent 200`   | behaves like the DPad Center button                        |
 | button 14                 | `adb shell input keyevent 201`   | behaves like the DPad Center button                        |
 | button 15                 | `adb shell input keyevent 202`   | behaves like the DPad Center button                        |
-| ?? app key or app def menu | `adb shell input keyevent 203`  |                                                            |
+| custom app key            | `adb shell input keyevent 203`   |                                                            |
 | ?? language switch ??     | `adb shell input keyevent 204`   |                                                            |
 |                           | `adb shell input keyevent 205`   |                                                            |
 |                           | `adb shell input keyevent 206`   |                                                            |
