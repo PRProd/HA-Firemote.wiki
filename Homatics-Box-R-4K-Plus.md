@@ -37,7 +37,8 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 | Toggle Power    | `adb shell input keyevent KEYCODE_POWER`<br>`adb shell input keyevent POWER`<br>`adb shell input keyevent 26`|
 | Input           |                                                                               |
 | Bookmark        | `adb shell input keyevent KEYCODE_BOOKMARK`<br>`adb shell input keyevent 174` |
-| Settings        | `adb shell am start -n com.android.tv.settings/.MainSettings`<br>             |
+| Settings        | `adb shell am start -n com.android.tv.settings/.MainSettings`<br>`adb shell input keyevent SETTINGS`<br>`adb shell input keyevent KEYCODE SETTINGS`<br>`adb shell input keyevent 176` |
+| Apps Menu       | `adb shell input keyevent KEYCODE_ALL_APPS`<br>`adb shell input keyevent 284` |
 | D-Pad Up        | `adb shell input keyevent DPAD_UP`<br>`adb shell input keyevent KEYCODE DPAD_UP`<br>`adb shell input keyevent 19` |
 | D-Pad Down      | `adb shell input keyevent DPAD_DOWN`<br>`adb shell input keyevent KEYCODE DPAD_DOWN`<br>`adb shell input keyevent 20` |
 | D-Pad Left      | `adb shell input keyevent DPAD_LEFT`<br>`adb shell input keyevent KEYCODE DPAD_LEFT`<br>`adb shell input keyevent 21` |
@@ -61,7 +62,11 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 ### Additional ADB Commands
 | Action                    | ADB Command(s)                                                                                          |
 | ------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Reboot                    | `adb shell reboot`                                                                                      |
 | View/Close Open Apps      | `adb shell am start -n com.nes.recents/com.nes.recents.RecentsActivity`                                 |
+| System Update             | `adb shell am start -n com.google.android.gms/com.google.android.gms.update.SystemUpdatePanoActivity`   |
+| Google Assistant          | `adb shell input keyevent KEYCODE_SEARCH`                                                               |
+| Add Bluetooth Accessory   | `adb shell am start -n com.android.tv.settings/.accessories.AddAccessoryActivity`                       |
 | Install unknown Apps Menu | `adb shell am start -n com.android.tv.settings/.device.apps.specialaccess.ExternalSourcesActivity`      |
 | Allow display over other apps Menu | `adb shell am start -n com.android.tv.settings/.device.apps.specialaccess.SystemAlertActivity` |
 | Notification access Menu  | `adb shell am start -n com.android.tv.settings/.privacy.NotificationAccessActivity`                     | 
@@ -314,7 +319,7 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 | ?? media - audio track??  | `adb shell input keyevent 222`   |                                                            |
 | Sleep (power off)         | `adb shell input keyevent 223`   |                                                            |
 | Wake (power on)           | `adb shell input keyevent 224`   |                                                            |
-| ??? pairing ???           | `adb shell input keyevent 225`   |                                                            |
+|                           | `adb shell input keyevent 225`   |                                                            |
 | ??? media top menu ???    | `adb shell input keyevent 226`   |                                                            |
 |                           | `adb shell input keyevent 227`   |                                                            |
 |                           | `adb shell input keyevent 228`   |                                                            |
