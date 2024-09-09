@@ -38,22 +38,22 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 | Input           |                                                                               |
 | Bookmark        | `adb shell input keyevent KEYCODE_BOOKMARK`<br>`adb shell input keyevent 174` |
 | Settings        | `adb shell am start -n com.android.tv.settings/.MainSettings`<br>             |
-| D-Pad Up        |                                                                               |
-| D-Pad Down      |                                                                               |
-| D-Pad Left      |                                                                               |
-| D-Pad Right     |                                                                               |
-| D-Pad Center    |                                                                               |
-| Back            |                                                                               |
-| Home            |                                                                               |
-| TV/Live Guide   |                                                                               |
-| Mute            |                                                                               |
-| Volume Up       |                                                                               |
-| Volume Down     |                                                                               |
-| Channel Up      |                                                                               |
-| Channel Down    |                                                                               |
-| YouTube         |                                                                               |
-| Netflix         |                                                                               |
-| Prime Video     |                                                                               |
+| D-Pad Up        | `adb shell input keyevent DPAD_UP`<br>`adb shell input keyevent KEYCODE DPAD_UP`<br>`adb shell input keyevent 19` |
+| D-Pad Down      | `adb shell input keyevent DPAD_DOWN`<br>`adb shell input keyevent KEYCODE DPAD_DOWN`<br>`adb shell input keyevent 20` |
+| D-Pad Left      | `adb shell input keyevent DPAD_LEFT`<br>`adb shell input keyevent KEYCODE DPAD_LEFT`<br>`adb shell input keyevent 21` |
+| D-Pad Right     | `adb shell input keyevent DPAD_RIGHT`<br>`adb shell input keyevent KEYCODE DPAD_RIGHT`<br>`adb shell input keyevent 22`|
+| D-Pad Center    | `adb shell input keyevent DPAD_CENTER`<br>`adb shell input keyevent KEYCODE DPAD_CENTER`<br>`adb shell input keyevent 23`|
+| Back            | `adb shell input keyevent BACK`<br>`adb shell input keyevent KEYCODE BACK`<br>`adb shell input keyevent 4` |
+| Home            | `adb shell input keyevent HOME`<br>`adb shell input keyevent KEYCODE HOME`<br>`adb shell input keyevent 3` |
+| TV/Live Guide   | `adb shell input keyevent GUIDE`<br>`adb shell input keyevent KEYCODE GUIDE`<br>`adb shell input keyevent 172` |
+| Mute            | `adb shell input keyevent VOLUME_MUTE`<br>`adb shell input keyevent KEYCODE VOLUME_MUTE`<br>`adb shell input keyevent 164` |
+| Volume Up       | `adb shell input keyevent VOLUME_UP`<br>`adb shell input keyevent KEYCODE VOLUME_UP`<br>`adb shell input keyevent 24` |
+| Volume Down     | `adb shell input keyevent VOLUME_DOWN`<br>`adb shell input keyevent KEYCODE VOLUME_DOWN`<br>`adb shell input keyevent 25` |
+| Channel Up      | `adb shell input keyevent CHANNEL_UP`<br>`adb shell input keyevent KEYCODE CHANNEL_UP`<br>`adb shell input keyevent 166` |
+| Channel Down    | `adb shell input keyevent CHANNEL_DOWN`<br>`adb shell input keyevent KEYCODE CHANNEL_DOWN`<br>`adb shell input keyevent 167` |
+| YouTube         | `adb shell am start -n com.google.android.youtube.tv/com.google.android.apps.youtube.tv.activity.ShellActivity`<br>`adb shell input keyevent 136` |
+| Netflix         | `adb shell am start -n com.netflix.ninja/.MainActivity`<br>`adb shell input keyevent 138`<br>`adb shell input keyevent 265` |
+| Prime Video     | `adb shell am start com.amazon.amazonvideo.livingroom/com.amazon.ignition.IgnitionActivity`<br> `adb shell input keyevent 139` |
 | Custom App      | `adb shell input keyevent KEYCODE_BUTTON_16`<br>`adb shell input keyevent BUTTON_16`<br>`adb shell input keyevent 203`|
 
 <br>
@@ -95,8 +95,8 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 |                           | `adb shell input keyevent 1`     |                                                            |
 |                           | `adb shell input keyevent 2`     |                                                            |
 | Home                      | `adb shell input keyevent 3`     |                                                            |
-| Cursor Home               | `adb shell input keyevent 4`     |                                                            |
-| ----UNKNOWN----           | `adb shell input keyevent 5`     | Android "call" button                                      |
+| Back                      | `adb shell input keyevent 4`     |                                                            |
+|                           | `adb shell input keyevent 5`     | Android "call" button                                      |
 | Power Off                 | `adb shell input keyevent 6`     |                                                            |
 | Literal number 0          | `adb shell input keyevent 7`     |                                                            |
 | Literal number 1          | `adb shell input keyevent 8`     |                                                            |
@@ -182,7 +182,7 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 | fast forward media        | `adb shell input keyevent 90`    |                                                            |
 |                           | `adb shell input keyevent 91`    |                                                            |
 |                           | `adb shell input keyevent 92`    |                                                            |
-| ??? Bottom (end) ???      | `adb shell input keyevent 93`    |                                                            |
+| page down                 | `adb shell input keyevent 93`    |                                                            |
 |                           | `adb shell input keyevent 94`    |                                                            |
 |                           | `adb shell input keyevent 95`    |                                                            |
 | gamepad button a          | `adb shell input keyevent 96`    |                                                            |
@@ -233,34 +233,34 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 | F11                       | `adb shell input keyevent 141`   | launches System FService Stub                              |
 | F12                       | `adb shell input keyevent 142`   | launches Disney Plus                                       |
 | NUM Lock                  | `adb shell input keyevent 143`   |                                                            |
-| ??? Numpad 0 ???          | `adb shell input keyevent 144`   |                                                            |
-| ??? Numpad 1 / End ???    | `adb shell input keyevent 145`   |                                                            |
-| ??? Numpad 2 / down ???   | `adb shell input keyevent 146`   |                                                            |
-| ??? Numpad 3 / end ???    | `adb shell input keyevent 147`   |                                                            |
-| ??? Numpad 4 / left ???   | `adb shell input keyevent 148`   |                                                            |
-| ??? Numpad 5 / select ??? | `adb shell input keyevent 149`   |                                                            |
-| ??? Numpad 6 / right ???  | `adb shell input keyevent 150`   |                                                            |
-| ??? Numpad 7 / csr home ??| `adb shell input keyevent 151`   |                                                            |
-| ??? Numpad 8 / up ???     | `adb shell input keyevent 152`   |                                                            |
-| ??? Numpad 9 / page up ?? | `adb shell input keyevent 153`   |                                                            |
+| Numpad 0                  | `adb shell input keyevent 144`   |                                                            |
+| Numpad 1 / csr end        | `adb shell input keyevent 145`   |                                                            |
+| Numpad 2 / down           | `adb shell input keyevent 146`   |                                                            |
+| Numpad 3 / page down      | `adb shell input keyevent 147`   |                                                            |
+| Numpad 4 / left           | `adb shell input keyevent 148`   |                                                            |
+| Numpad 5 / select         | `adb shell input keyevent 149`   |                                                            |
+| Numpad 6 / right          | `adb shell input keyevent 150`   |                                                            |
+| Numpad 7 / csr home       | `adb shell input keyevent 151`   |                                                            |
+| Numpad 8 / up             | `adb shell input keyevent 152`   |                                                            |
+| Numpad 9 / page up        | `adb shell input keyevent 153`   |                                                            |
 | numpad /                  | `adb shell input keyevent 154`   |                                                            |
 | numpad *                  | `adb shell input keyevent 155`   |                                                            |
 | numpad -                  | `adb shell input keyevent 156`   |                                                            |
 | numpad +                  | `adb shell input keyevent 157`   |                                                            |
-| ??? numpad . ???          | `adb shell input keyevent 158`   |                                                            |
+|                           | `adb shell input keyevent 158`   |                                                            |
 | numpad ,                  | `adb shell input keyevent 159`   |                                                            |
 | numpad enter              | `adb shell input keyevent 160`   |                                                            |
 | numpad =                  | `adb shell input keyevent 161`   |                                                            |
 | numpad (                  | `adb shell input keyevent 162`   |                                                            |
 | numpad )                  | `adb shell input keyevent 163`   |                                                            |
 | mute                      | `adb shell input keyevent 164`   |                                                            |
-| ??? info ???              | `adb shell input keyevent 165`   |                                                            |
-| ??? channel up ???        | `adb shell input keyevent 166`   |                                                            |
-| ??? channel down ???      | `adb shell input keyevent 167`   |                                                            |
-| ??? zoom in ???           | `adb shell input keyevent 168`   |                                                            |
-| ??? zoom out ???          | `adb shell input keyevent 169`   |                                                            |
-| ??? TV ???                | `adb shell input keyevent 170`   |                                                            |
-| ??? PIP/Window ???        | `adb shell input keyevent 171`   |                                                            |
+| ??? info ???              | `adb shell input keyevent 165`   |  Needs verification                                        |
+| ??? channel up ???        | `adb shell input keyevent 166`   |  Needs verification                                        |
+| ??? channel down ???      | `adb shell input keyevent 167`   |  Needs verification                                        |
+|                           | `adb shell input keyevent 168`   |                                                            |
+|                           | `adb shell input keyevent 169`   |                                                            |
+|                           | `adb shell input keyevent 170`   |                                                            |
+|                           | `adb shell input keyevent 171`   |                                                            |
 | Guide / TV Button         | `adb shell input keyevent 172`   |                                                            |
 | ??? DVR ???               | `adb shell input keyevent 173`   |                                                            |
 | bookmark / add to watchlist | `adb shell input keyevent 174` |                                                            |
@@ -276,7 +276,7 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 | green                     | `adb shell input keyevent 184`   |                                                            |
 | yellow                    | `adb shell input keyevent 185`   |                                                            |
 | blue                      | `adb shell input keyevent 186`   |                                                            |
-| ??? app switch ???        | `adb shell input keyevent 187`   |                                                            |
+|                           | `adb shell input keyevent 187`   |                                                            |
 | button 1                  | `adb shell input keyevent 188`   | behaves like the DPad Center button                        |
 | button 2                  | `adb shell input keyevent 189`   | behaves like the DPad Center button                        |
 | button 3                  | `adb shell input keyevent 190`   | behaves like the DPad Center button                        |
@@ -293,7 +293,7 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 | button 14                 | `adb shell input keyevent 201`   | behaves like the DPad Center button                        |
 | button 15                 | `adb shell input keyevent 202`   | behaves like the DPad Center button                        |
 | custom app key            | `adb shell input keyevent 203`   |                                                            |
-| ?? language switch ??     | `adb shell input keyevent 204`   |                                                            |
+|                           | `adb shell input keyevent 204`   |                                                            |
 |                           | `adb shell input keyevent 205`   |                                                            |
 |                           | `adb shell input keyevent 206`   |                                                            |
 |                           | `adb shell input keyevent 207`   |                                                            |
@@ -316,8 +316,8 @@ _Note: These are NOT accessible using ADB commands on this model. The manufactur
 | Wake (power on)           | `adb shell input keyevent 224`   |                                                            |
 | ??? pairing ???           | `adb shell input keyevent 225`   |                                                            |
 | ??? media top menu ???    | `adb shell input keyevent 226`   |                                                            |
-| ??? literal 11 key ???    | `adb shell input keyevent 227`   |                                                            |
-| ??? literal 12 key ???    | `adb shell input keyevent 228`   |                                                            |
+|                           | `adb shell input keyevent 227`   |                                                            |
+|                           | `adb shell input keyevent 228`   |                                                            |
 | ??? last channel ???      | `adb shell input keyevent 229`   |                                                            |
 | ??? TV Data Service ???   | `adb shell input keyevent 230`   |                                                            |
 | Google Assistant          | `adb shell input keyevent 231`   | Voice Search                                               |
