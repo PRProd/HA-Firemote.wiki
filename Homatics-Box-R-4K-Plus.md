@@ -1,6 +1,6 @@
 | Specs | Image |
 | ------------------------- | :-------------------------: |
-**Product Page:** [https://www.homatics.com/products/box-r-4k-plus](https://www.homatics.com/products/box-r-4k-plus)<br><br>**Shell:** YYJ<br><br>**HDMI Inputs:** No | ![Homatics Box R 4K Plus](https://github.com/user-attachments/assets/256677cb-654f-4971-b0fc-4f77d29f5c41)|
+**Product Page:** [https://www.homatics.com/products/box-r-4k-plus](https://www.homatics.com/products/box-r-4k-plus)<br><br>**Shell:** YYJ<br><br>**HDMI Inputs:** No | ![Homatics Box R 4K Plus](https://github.com/user-attachments/assets/f72bb608-162d-44f7-804d-97051352f0bc)|
 
 ## Current Firemote Support
 | Check              | Status | Last Update                                                                    | Related Info |
