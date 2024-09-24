@@ -8,29 +8,29 @@ adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp|mInputMeth
 <br>
 
 ### You can do this through the Home Assistant UI by following these steps:
-0. IMPORTANT: Open the app on your device **FIRST**
-1. In Home Assistant, Open **Developer tools**
-2. Click the **SERVICES** Tab
-3. In the Service menu, select **Android Debug Bridge: ADB command**
-4. Select your device by clicking on the **+ Choose Entity** button in the Targets section
-5. Enter or copy/paste `adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp|mInputMethodTarget|mSurface'` into the command field
-6. Click the **CALL SERVICE** button
+1. Open the app on your device **FIRST**  ⚠️ IMPORTANT ⚠️ 
+2. In Home Assistant, open **Developer tools**
+3. Click the **ACTIONS** tab
+4. In the Action menu, select **Android Debug Bridge: ADB command**
+5. Select your device by clicking on the **+ Choose Entity** button in the Targets section
+6. Enter or copy/paste `adb shell dumpsys window windows | grep -E 'mCurrentFocus|mFocusedApp|mInputMethodTarget|mSurface'` into the command field
+7. Click the **PERFORM ACTION** button
 
-![image](https://github.com/PRProd/HA-Firemote/assets/25486599/2af61ebc-b5c9-479c-a363-4100d721e781)
+![image](https://github.com/user-attachments/assets/8d8c1137-b29c-4cbb-936d-411d049f5ab3)
 
-7. Click over to the Developer tools **STATES** tab
-8. Locate the entity that you had targeted in step 4
-9. Copy and paste the "Attributes" data under the heading "adb_response:" into your app request issue submission
+8. Click over to the Developer tools **STATES** tab
+9. Locate the entity that you had targeted in step 5 by scrolling or typing its name into the **filter entities** field
+10. The information that appears in the "adb_response:" section is the required information that needs to be submitted with your request. 
+ Please copy and paste this into your app request issue submission
+
+![image](https://github.com/user-attachments/assets/d9e06009-311d-4b53-b19f-00b37c598af6)
 
 For example, when the Netflix app is open, following these steps will provide this useful output (or similar)
 
-> adb_response: mSurface=Surface(name=com.netflix.ninja/com.netflix.ninja.MainActivity)/@0x743bfe6
->      mSurface=Surface(name=com.android.systemui.ImageWallpaper)/@0x7ec776e
-<br>
+> adb_response: mSurface=Surface(name=com.netflix.ninja/com.netflix.ninja.MainActivity)/@0xaf2310
+>      mSurface=Surface(name=com.android.systemui.ImageWallpaper)/@0xc578b22
+>  mInputMethodTarget in display# 0 Window{7707ec6 u0 com.netflix.ninja/com.netflix.ninja.MainActivity}
 
-
-
-![image](https://github.com/PRProd/HA-Firemote/assets/25486599/5bf9da87-1fb4-441f-9b7a-53308e10f75d)
 
 <br><br>
 
