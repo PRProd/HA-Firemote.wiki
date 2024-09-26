@@ -5,8 +5,8 @@
 ## Current Firemote Support
 | Check              | Status | Last Update                                                                    | Related Info |
 | ------------------ |  ----  | -----------------------------------------------------------------------------  | ------------ |
-| Firemote Support   | Unreleased   |                                                                          |              |
-| Author Verified    | N/A    |                                                                                |              |
+| Firemote Support   | Beta   | [v4.1.0b1](https://github.com/PRProd/HA-Firemote/releases/tag/v4.1.0b1)        |  [#514](https://github.com/PRProd/HA-Firemote/discussions/514) |
+| Author Verified    | Yes    |                                                                                |              |
 | Community Verified | No     |                                                                                |              |
 
 ***
