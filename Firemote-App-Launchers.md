@@ -3,7 +3,7 @@ Options:
 | ---------------------- | ------------------------------- | :---------: | :------: | :--------: | :------: | :-----------: | :---: | :---: | :----: |
 | 13news-now-wvec        | 13News Now - WVEC               | ✓ | ✓ |   |   |   |   | ✓ |   |
 | abc-iview              | ABC iview (AU)                  | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
-| ace-stream-media       | Ace Stream Media                | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| ace-stream-media       | Ace Stream                      | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | acorn-tv               | Acorn TV                        |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | air-screen             | Air Screen                      | ✓ |   |   |   |   |   |   |   |
 | all-4                  | ALL4                            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -59,7 +59,7 @@ Options:
 | crunchyroll            | Crunchyroll                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | curiosity-stream       | Curiosity Stream                | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cyberghost             | CyberGhost VPN                  | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| daily-wire             | Daily Wire                      |   | ✓ |   | ✓ |   |   | ✓ |   |
+| daily-wire             | Daily Wire                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | dazn                   | DAZN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | deezer                 | Deezer                          |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | defsquid               | DefSquid                        | ✓ |   |   |   |   |   |   |   |
@@ -74,13 +74,13 @@ Options:
 | dropout                | DROPOUT                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | drtv                   | DRTV                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ds-video               | DS Video                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| elisa-elamus           | Elisa Elamus                    |   |   | ✓ |   | ✓ |   |   | ✓ |
+| elisa-elamus           | Elisa Elamus                    |   |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | emby                   | Emby                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | eon-tv                 | EON TV                          |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | err-jupiter            | ERR Jupiter                     |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | ertflix                | ERT FLIX                        |   |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | espn                   | ESPN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| f-droid                | F-Droid                         | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
+| f-droid                | F-Droid                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | f1-tv                  | Fandango at Home                | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fandango-at-home       | F1 TV                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fioptics-plus          | Fioptics+                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -91,19 +91,19 @@ Options:
 | fox-local              | Fox Local                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fox-news               | Fox News                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fox-sports             | FOX Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| france-tv              | france.tv                       | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
+| france-tv              | france.tv                       | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | freecast               | Freecast                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | freevee                | freevee                         | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ | ✓ |
 | freeview-play          | Freeview Play                   | ✓ |   |   |   |   |   |   |   |
 | fubo                   | fubo                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| gcn-plus               | GCN+                            | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
+| gcn-plus               | GCN+                            | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | globoplay              | Globoplay                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | go3-estonia            | Go3 Estonia                     | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | go-play                | GOPLAY                          | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
-| go-tv                  | GO TV                           | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
+| go-tv                  | GO TV                           | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | google-play-store      | Google Play Store               |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | greek-tv-live-and-radio-player | Greek TV Live & Radio Player |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| hayu                   | Hayu                            |   | ✓ | ✓ |   | ✓ | ✓ |   | ✓ |
+| hayu                   | Hayu                            |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | hbo-max                | HBO Max - Netherlands           | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
 | hdhomerun              | HDHomeRun                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | hdo-box                | HDO Box                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -117,21 +117,21 @@ Options:
 | internet-silk-browser  | internet (Silk Browser)         | ✓ |   |   |   |   |   |   |   |
 | i-play-tv              | iPlayTV                         |   | ✓ |   |   |   |   |   |   |
 | iptv-extreme-pro       | IPTV Extreme Pro                | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| iptv-smarters-pro      | IPTV Smarters Pro               | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
+| iptv-smarters-pro      | IPTV Smarters Pro               | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | iptvx                  | IPTVX                           |   | ✓ |   |   |   |   |   |   |
 | ipvanish               | IPVanish VPN                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | iqiyi                  | iQIYI                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | itvx                   | ITVX                            | ✓ | ✓ | ✓ |   | ✓ |   | ✓ |   |
-| israel-station         | Israel Station                  | ✓ |   | ✓ |   | ✓ |   | ✓ | ✓ |
+| israel-station         | Israel Station                  | ✓ |   | ✓ | ✓ | ✓ |   | ✓ | ✓ |
 | iVysílání-České-televize | iVysílání                     |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | jd-farag               | JD Farag                        |   | ✓ |   |   |   |   | ✓ |   |
 | jellyfin               | Jellyfin                        | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| JioCinema              | JioCinema                       | ✓ |   |   |   |   |   |   |   |
-| joyn                   | Joyn                            | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
+| JioCinema              | JioCinema                       | ✓ |   |   | ✓ |   |   |   |   |
+| joyn                   | Joyn                            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | justwatch-streaming-guide | JustWatch - Streaming Guide  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| kayo                   | Kayo Sports (AU)                | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
+| kayo                   | Kayo Sports (AU)                | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | kexp-tv-stream         | KEXP TV Stream                  |   | ✓ |   |   |   |   |   |   |
-| kinopub                | Kinopub                         | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
+| kinopub                | Kinopub                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | КиноПоиск              | КиноПоиск                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | КиноПоиск-Яндекс-tb    | КиноПоиск Яндекс ТВ             |   |   |   |   |   |   |   | ✓ |
 | kodi                   | Kodi                            | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -177,7 +177,7 @@ Options:
 | odido                  | Odido                           |   | ✓ |   |   |   |   |   |   |
 | optimum-tv             | Optimum TV                      |   | ✓ |   |   |   |   |   |   |
 | optus-sport            | Optus Sport (AU)                | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
-| orange-tv-fr           | Orange TV (FR)                  | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
+| orange-tv-fr           | Orange TV (FR)                  | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | ott-navigator          | OTT Navigator                   | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | oqee-by-free           | OQEE by Free (FR)               | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | pandora                | Pandora                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -190,7 +190,7 @@ Options:
 | philo                  | philo                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | plex                   | Plex                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pluto-tv               | Pluto TV                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| poda-tv                | PODA.tv                         | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
+| poda-tv                | PODA.tv                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | prime-video            | Prime Video                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | private-internet-access | Private Internet Access        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | proximus-pickx         | Proximus Pick                   |   | ✓ |   |   |   |   |   |   |
@@ -211,7 +211,7 @@ Options:
 | salt-tv                | Salt.tv                         |   | ✓ |   |   |   |   |   |   |
 | sbs-on-demand          | SBS On Demand (AU)              | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | screencloud            | ScreenCloud                     | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| seven-plus             | 7plus (AU)                      | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
+| seven-plus             | 7plus (AU)                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | seznam                 | Seznam.cz                       |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | shahid                 | Shahid                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | shophq                 | ShopHQ                          | ✓ | ✓ |   |   |   |   | ✓ |   |
@@ -234,7 +234,7 @@ Options:
 | spacedesk-display      | spacedesk - USB                 | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sparkle-tv             | Sparkle TV                      | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | spectrum-tv            | Spectrum TV                     |   | ✓ |   |   |   |   |   |   |
-| sportsnet              | Sportsnet+                      | ✓ |   | ✓ |   | ✓ | ✓ |   | ✓ |
+| sportsnet              | Sportsnet+                      | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | spotify                | Spotify                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | stan                   | Stan (AU)                       | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | startup-show           | Startup Show                    |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -243,7 +243,7 @@ Options:
 | steam-link             | Steam Link                      |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sting-tv               | STINGTV / STING+                |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | stream-tv              | StreamTV                        | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| streamz                | streamz (BE)                    |   | ✓ | ✓ |   | ✓ |   |   | ✓ |
+| streamz                | streamz (BE)                    |   | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | stremio                | Stremio                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | strim                  | Strim                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | surfshark-vpn          | Surfshark VPN                   | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -276,18 +276,18 @@ Options:
 | tubi                   | tubi                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | tv-vlaanderen          | TV VLAANDEREN (BE)              |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tv2-play               | TV 2 Play                       |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| tv2-play-norway        | TV 2 Play (Norway)              |   | ✓ |   | ✓ |   |   |   |   |
+| tv2-play-norway        | TV 2 Play (Norway)              |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tv4-play               | TV4 Play                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| tver                   | TVer                            | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
+| tver                   | TVer                            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | tvexpress-br           | TVExpress (BR)                  | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
-| tving                  | TVING                           |   |   | ✓ |   | ✓ |   |   | ✓ |
+| tving                  | TVING                           |   |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | tvnz-plus              | TVNZ+ (NZ)                      | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | twire                  | Twire                           | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | twitch                 | Twitch                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | u-next                 | U-NEXT                          |   | ✓ |   |   |   |   |   |   |
 | uhf                    | UHF                             |   | ✓ |   |   |   |   |   |   |
 | uktv-play              | UKTV Play                       |   | ✓ |   |   |   |   | ✓ |   |
-| unifi-protect          | Unifi Protect                   |   | ✓ |   | ✓ |   | ✓ |   |   |
+| unifi-protect          | Unifi Protect                   |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | viaplay                | Viaplay                         | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | videoland              | Videoland (NL)                  |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | vidhub                 | VidHub                          |   | ✓ |   |   |   |   |   |   |
@@ -297,14 +297,14 @@ Options:
 | voyo-cz                | Voyo.cz                         | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | vtm-go                 | VTM GO (BE)                     |   | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | vrt-max                | VRT MAX (BE)                    |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| waipuTV                | Waipu TV (DE)                   | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| waipuTV                | Waipu TV (DE)                   | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | watch-it               | WATCH IT                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | watched                | WATCHED                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | weyd                   | weyd                            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | wireguard              | WireGuard                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | wow                    | WOW                             | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
 | xciptv-player          | XCIPTV Player                   | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
-| xfinityStream          | Xfinity Stream                  | ✓ | ✓ |   |   | ✓ |   | ✓ |   |
+| xfinityStream          | Xfinity Stream                  | ✓ | ✓ |   | ✓ | ✓ |   | ✓ |   |
 | youcine                | YouCine                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | youtube                | YouTube                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | youtubekids            | YouTube Kids                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
