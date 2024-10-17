@@ -419,6 +419,11 @@ If you want a quick tutorial to help you to enable ADB, I've created a YouTube v
 <br>
 <br>
 
+### How do I write an ADB command?
+If you need some help to write an ADB app launch command, take a look at this article: [How to write an ADB command to launch an app](https://github.com/PRProd/HA-Firemote/wiki/How-to-write-an-ADB-command-to-launch-an-app)  It builds upon the instructions [[article](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests#for-fire-tv-chromecast-nvidia-shield-xiaomi-mi-and-other-android-based-devices) | [video](https://youtu.be/XMBs51zkD7k)] given for learning more about the active app
+<br>
+<br>
+
 ### Which languages are currently supported?
 The Firemote project is written in English.  In an effort to make things easier for all users, language translations are being added to the Firemote visual editor through the help of the community.  Additionally, Apple TV users who do not have their devices set to English might experience problems when trying to launch the Apple native apps with Firemote, so in those cases language translations are required.
 
