@@ -36,7 +36,9 @@ The Firemote project exists to accomplish two main goals:
 If you're new to Firemote, and you haven't looked through the [README.md](https://github.com/PRProd/HA-Firemote/blob/main/README.md) file yet, I recommend doing that first before opening a new discussion or issue.  If you cannot find the answer you are looking for, then the resources below may be useful for you.
 <br><br>
 
-For an excellent overview of how the card works, YouTube's [@BeardedTinker](https://www.youtube.com/@BeardedTinker) created a fantastic video about this card!<br>
+If you're just getting started, I highly recommend watching this video https://youtu.be/AggYjQ4vI-U - It shows everything from setup to startup!
+
+For another excellent overview of how the card works, YouTube's [@BeardedTinker](https://www.youtube.com/@BeardedTinker) created a fantastic video about this card!<br>
  - https://www.youtube.com/watch?v=hbEHaspKvWs
 
 Be sure to give him a sub and a like if you enjoy it!
@@ -44,8 +46,9 @@ Be sure to give him a sub and a like if you enjoy it!
 <br>
 
 Take a look at some quick videos showcasing how Firemote can control a
- - Chromecast device: https://www.youtube.com/watch?v=LFnNewwKY8I
+ - Chromecast device: https://youtu.be/LFnNewwKY8I
  - Roku Device: https://youtu.be/aZ9F4V9dAfQ
+ - Homatics Device: https://youtu.be/AggYjQ4vI-U
 
 Sprechen Sie Deutsch?  If German is your native language, you might find this Youtube video to be helpful: https://www.youtube.com/watch?v=GdFiCbyN4Lk
 <br><br>
