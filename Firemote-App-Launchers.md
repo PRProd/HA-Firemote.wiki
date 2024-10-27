@@ -30,6 +30,7 @@ Options:
 | babytv                 | BabyTV                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | bally-sports           | Bally Sports                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | b-tv                   | B tv                            |   | ✓ |   |   |   |   |   |   |
+| b-tv-fr                | B.tv (fr)                       |   | ✓ |   |   |   |   |   |   |
 | bbc-iplayer            | BBC iPlayer (UK)                | ✓ | ✓ | ✓ |   | ✓ |   | ✓ |   |
 | bell-fibe-tv           | Bell Fibe TV (CA)               | ✓ | ✓ |   |   |   |   |   |   |
 | bgtime-tv              | bgtime.tv                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -110,12 +111,13 @@ Options:
 | home-assistant         | Home Assistant                  | ✓ |   |   |   |   |   |   |   |
 | hulu                   | Hulu                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ibo-player-pro         | Ibo Player Pro                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| ici-tou-tv             | ICI TOU.TV                      |   | ✓ |   |   |   |   |   |   |
+| ici-tou-tv             | ICI TOU.TV                      |   | ✓ | ✓ |   |   |   |   |   |
 | ignite-tv              | Ignite TV (Shaw)                | ✓ |   |   |   |   |   |   |   |
 | implayer-tv            | iMPlayer                        | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | infuse                 | Infuse                          |   | ✓ |   |   |   |   |   |   |
 | internet-silk-browser  | internet (Silk Browser)         | ✓ |   |   |   |   |   |   |   |
 | i-play-tv              | iPlayTV                         |   | ✓ |   |   |   |   |   |   |
+| iptv-camera-viewer-ipcams | IP Camera Viewer - IPCams    |   | ✓ |   |   |   |   |   |   |
 | iptv-extreme-pro       | IPTV Extreme Pro                | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | iptv-smarters-pro      | IPTV Smarters Pro               | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | iptvx                  | IPTVX                           |   | ✓ |   |   |   |   |   |   |
@@ -188,6 +190,7 @@ Options:
 | pbs-kids-video         | PBS KIDS Video                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | peacock                | Peacock                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | philo                  | philo                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| planetapl-tv           | PlanetaPL TV                    | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | plex                   | Plex                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pluto-tv               | Pluto TV                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | poda-tv                | PODA.tv                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -261,13 +264,14 @@ Options:
 | telia-play             | Telia Play                      |   | ✓ |   |   |   |   |   |   |
 | telia-play-sweden      | Telia Play (Sweden)             | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | telia-tv-estonia       | Telia TV Estonia                | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
-| telus-tv-plus          | TELUS tv+                       |   |   | ✓ |   |   |   |   |   |
+| telus-tv-plus          | TELUS tv+                       |   |   | ✓ |   | ✓ |   |   |   |
 | ten-play               | 10play (AU)                     | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
 | tennis-channel         | Tennis Channel                  | ✓ | ✓ |   |   |   |   | ✓ |   |
 | testflight             | TestFlight                      |   | ✓ |   |   |   |   |   |   |
 | tf1-plus               | TF1+                            | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | threenow               | Three Now (NZ)                  | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | tidal                  | Tidal                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| tinycam-monitor-pro    | tinyCam Monitor PRO             |   |   |   |   | ✓ | ✓ |   |   |
 | tivimate               | TiviMate IPTV Player            | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tivimax-premium        | TiviMax IPTV Player (Premium)   |   | ✓ |   |   |   |   |   |   |
 | tnt                    | TNT                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
