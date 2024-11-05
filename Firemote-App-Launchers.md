@@ -1,6 +1,7 @@
 Options:
 | Value for YAML File    | App Name / Physical Input       | Amazon Fire | Apple TV | Chromecast | Homatics | NVIDIA Shield | onn.  | Roku  | Xiaomi |
 | ---------------------- | ------------------------------- | :---------: | :------: | :--------: | :------: | :-----------: | :---: | :---: | :----: |
+| 12-plus                | 12+                             |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | 13news-now-wvec        | 13News Now - WVEC               | ✓ | ✓ |   |   |   |   | ✓ |   |
 | abc-iview              | ABC iview (AU)                  | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | ace-stream-media       | Ace Stream                      | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -87,6 +88,7 @@ Options:
 | fioptics-plus          | Fioptics+                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | firetv-store           | FireTV Store                    | ✓ |   |   |   |   |   |   |   |
 | flash                  | Flash                           |   | ✓ |   |   |   |   |   |   |
+| flow                   | flow                            | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | fotoo                  | fotoo                           | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | fox-business           | Fox Business                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fox-local              | Fox Local                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -146,6 +148,7 @@ Options:
 | mediaset-infinity      | Mediaset Infinity               | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | mediaset-infinity-alt  | Mediaset Infinity (alt)         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | meo-go                 | MEO Go                          | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
+| mitele                 | MiTele                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | mlb                    | MLB                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | molotov                | Molotov                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | moonlight-game-streaming | Moonlight Game Streaming      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -172,7 +175,7 @@ Options:
 | norlys-play            | Norlys Play                     |   | ✓ |   |   |   |   |   |   |
 | nostv                  | NOSTV                           | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | nova-video-player      | Nova Video Player               | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| now-tv                 | Now                             | ✓ | ✓ |   |   |   |   |   |   |
+| now-tv                 | Now                             | ✓ | ✓ |   |   |   |   | ✓ |   |
 | npo                    | NPO (NL)                        |   | ✓ | ✓ |   | ✓ | ✓ |   | ✓ |
 | nrk-tv                 | NRK TV                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | odeon-vod              | ODEON VOD                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -225,8 +228,9 @@ Options:
 | sky-news               | Sky News                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | sky-plus-br            | Sky + (BR)                      |   |   | ✓ |   |   |   |   |   |
 | sky-showtime           | Skyshowtime                     | ✓ | ✓ |   |   |   |   |   |   |
-| sky-sport-now          | Sky Sport Now                   | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| sky-sport-now          | Sky Sport Now                   | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | sky-q                  | Sky Q                           |   | ✓ |   |   |   |   |   |   |
+| skylink-sk             | Skylink SK                      |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sling                  | Sling                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | smart-tube-next        | Smart Tube Next                 | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | smart-tube-next-beta   | Smart Tube Next Beta            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -269,7 +273,7 @@ Options:
 | tennis-channel         | Tennis Channel                  | ✓ | ✓ |   |   |   |   | ✓ |   |
 | testflight             | TestFlight                      |   | ✓ |   |   |   |   |   |   |
 | tf1-plus               | TF1+                            | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| threenow               | Three Now (NZ)                  | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| threenow               | Three Now (NZ)                  | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | tidal                  | Tidal                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | tinycam-monitor-pro    | tinyCam Monitor PRO             |   |   |   |   | ✓ | ✓ |   |   |
 | tivimate               | TiviMate IPTV Player            | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -295,6 +299,7 @@ Options:
 | viaplay                | Viaplay                         | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | videoland              | Videoland (NL)                  |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | vidhub                 | VidHub                          |   | ✓ |   |   |   |   |   |   |
+| viki                   | Viki                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | vivo-play              | Vivo Play                       | ✓ |   |   |   |   |   |   |   |
 | vlc                    | VLC                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | volleyball-tv          | Volleyball TV                   |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
