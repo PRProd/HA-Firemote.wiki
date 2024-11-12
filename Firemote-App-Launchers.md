@@ -38,6 +38,7 @@ Options:
 | big-ten-network-plus   | Big Ten Network Plus            | ✓ | ✓ |   |   |   |   | ✓ |   |
 | binge-au               | Binge (AU)                      | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
 | binge-au-alt           | Binge (AU) alt                  | ✓ |   |   |   |   |   |   |   |
+| blaze-tv               | BlazeTV                         | ✓ | ✓ |   |   |   |   | ✓ |   |
 | bookmarker-1           | Bookmarker 1                    | ✓ |   |   |   |   |   |   |   |
 | britbox                | BritBox                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | btv-app                | btvApp                          | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -55,6 +56,7 @@ Options:
 | cloudstream            | Cloudstream                     | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cloudstream-prerelease | Cloudstream prerelease          | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cnn                    | CNN                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| corridor-digital       | Corridor Digital                | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cosmote-tv             | COSMOTE TV                      |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | coupang-play           | coupang play                    |   |   | ✓ |   |   |   |   |   |
 | crave-tv               | Crave TV                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -100,6 +102,7 @@ Options:
 | freeview-play          | Freeview Play                   | ✓ |   |   |   |   |   |   |   |
 | fubo                   | fubo                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | gcn-plus               | GCN+                            | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
+| geforce-now            | GEFORCE NOW                     |   |   |   |   | ✓ |   |   |   |
 | globoplay              | Globoplay                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | go3-estonia            | Go3 Estonia                     | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | go-play                | GOPLAY                          | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -110,6 +113,7 @@ Options:
 | hbo-max                | HBO Max - Netherlands           | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
 | hdhomerun              | HDHomeRun                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | hdo-box                | HDO Box                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| helix-tv               | Helix TV                        | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | home-assistant         | Home Assistant                  | ✓ |   |   |   |   |   |   |   |
 | hulu                   | Hulu                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ibo-player-pro         | Ibo Player Pro                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -235,6 +239,7 @@ Options:
 | smart-tube-next        | Smart Tube Next                 | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | smart-tube-next-beta   | Smart Tube Next Beta            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | smart-tv-client-for-twitch | SmartTV Client for Twitch   | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| smarters-pro           | Smarters Pro                    |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | snappier-iptv          | Snappier IPTV                   |   | ✓ |   |   |   |   |   |   |
 | somafm                 | SomaFM                          | ✓ |   |   |   |   |   | ✓ |   |
 | sony-liv               | Sony LIV                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -324,6 +329,7 @@ Options:
 | zdf-mediathek          | ZDF Mediathek                   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | ziggo-go               | Ziggo Go                        | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | zinema-5-0             | ZINEMA 5.0                      | ✓ |   |   |   |   |   |   |   |
+| zwift                  | Zwift                           |   | ✓ |   |   |   |   |   |   |
 | function-app-switch    | Built-in App Switcher           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | function-check-for-os-update | Checks for OS Update      |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | function-control-center | Apple Control Center           |   | ✓ |   |   |   |   |   |   |
