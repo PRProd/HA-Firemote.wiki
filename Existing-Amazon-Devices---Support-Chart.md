@@ -4,7 +4,7 @@ If your device is listed here, and is not yet officially supported by Firemote, 
 
 ## Smart TV
 * Fire TV Omni QLED Series (2022)
-* Xiaomi F2 4K - Fire TV (2022)
+* [Xiaomi F2 4K - Fire TV (2022)](https://github.com/PRProd/HA-Firemote/wiki/Xiaomi-F2-4K-%E2%80%90-Fire-TV-(2022))
 * Hisense U6 4K UHD - Fire TV (2022)
 * Funai 4K - Fire TV (2022)
 * JVC 4K - Fire TV with Freeview Play (2021) - **Supported**
