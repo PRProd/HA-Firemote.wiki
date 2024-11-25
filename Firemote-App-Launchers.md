@@ -96,6 +96,7 @@ Options:
 | fox-local              | Fox Local                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fox-news               | Fox News                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fox-sports             | FOX Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| foxtel-au              | foxtel (AU)                     | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | france-tv              | france.tv                       | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | freecast               | Freecast                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | freevee                | freevee                         | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ | ✓ |
@@ -124,6 +125,7 @@ Options:
 | internet-silk-browser  | internet (Silk Browser)         | ✓ |   |   |   |   |   |   |   |
 | i-play-tv              | iPlayTV                         |   | ✓ |   |   |   |   |   |   |
 | iptv-camera-viewer-ipcams | IP Camera Viewer - IPCams    |   | ✓ |   |   |   |   |   |   |
+| iptv-camera-viewer-pro | IP Camera Viewer - Pro          |   |   |   |   |   |   | ✓ |   |
 | iptv-extreme-pro       | IPTV Extreme Pro                | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | iptv-smarters-pro      | IPTV Smarters Pro               | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | iptvx                  | IPTVX                           |   | ✓ |   |   |   |   |   |   |
@@ -184,6 +186,7 @@ Options:
 | nrk-tv                 | NRK TV                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | odeon-vod              | ODEON VOD                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | odido                  | Odido                           |   | ✓ |   |   |   |   |   |   |
+| okoo                   | Okoo dessins animés et vidéos   |   | ✓ |   |   |   |   |   |   |
 | optimum-tv             | Optimum TV                      |   | ✓ |   |   |   |   |   |   |
 | optus-sport            | Optus Sport (AU)                | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | orange-tv-fr           | Orange TV (FR)                  | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -315,6 +318,7 @@ Options:
 | watch-it               | WATCH IT                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | watched                | WATCHED                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | weyd                   | weyd                            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| windscribe-vpn         | Windscribe VPN                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | wireguard              | WireGuard                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | wow                    | WOW                             | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
 | xciptv-player          | XCIPTV Player                   | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
