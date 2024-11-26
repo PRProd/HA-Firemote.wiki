@@ -59,11 +59,20 @@ If your device is listed here, and is not yet officially supported by Firemote, 
 <br>
 
 # Apple TV
+ * Apple TV 4K Gen3 2022
+ * Apple TV 4K - Gen2 2021
+ * Apple TV 4K - Gen1 2017
+ * Apple TV HD - Gen4 2015
+ * Apple TV Gen3 2012
+ * Apple TV Gen2 2010
+ * Apple TV Gen1 2007
 
 <br>
 <br>
 
 # Chromecast
+ * Chromecast 4K
+ * Chromecast HD
 
 <br>
 <br>
@@ -133,4 +142,4 @@ If you own one of these devices that is tagged with **Untested Support**, we'd l
 <br>
 
 # Xiaomi
- * Xiaomi Mi Box S
+ * Xiaomi Mi Box S **Supported**
