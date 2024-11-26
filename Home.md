@@ -100,13 +100,15 @@ If you would like to share the Firemote project with a friend or on a forum, you
 ***
 ### Devices Officially Supported by Firemote
 Firemote has tested and currently supports devices from the following families of products.  Click on a product family for more details.
- - [Amazon Fire](https://github.com/PRProd/HA-Firemote/wiki/Existing-Amazon-Devices---Support-Chart)
- - [Apple TV](https://github.com/PRProd/HA-Firemote/wiki/Apple-TV-Device-Support-Chart)
- - Chromecast
- - [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Existing-NVIDIA-Shield-Devices-Support-Chart)
- - [onn.](https://github.com/PRProd/HA-Firemote/wiki/onn.-Device-Support-Chart)
- - [Roku](https://github.com/PRProd/HA-Firemote/wiki/Roku-Device-Support-Chart)
- - Xiaomi Mi
+ * [Amazon Fire Smart TV, Fire Stick, or Fire Cube](https://github.com/PRProd/HA-Firemote/wiki/Supported-Devices#amazon-fire-tv)
+ * [Apple TV](https://github.com/PRProd/HA-Firemote/wiki/Supported-Devices#apple-tv)
+ * [Chromecast](https://github.com/PRProd/HA-Firemote/wiki/Supported-Devices#chromecast)
+ * [Homatics](https://github.com/PRProd/HA-Firemote/wiki/Supported-Devices#homatics)
+ * [NVIDIA Shield](https://github.com/PRProd/HA-Firemote/wiki/Supported-Devices#nvidia-shield)
+ * [onn. Media Player](https://github.com/PRProd/HA-Firemote/wiki/Supported-Devices#onn-media-player)
+ * [Roku TV, and Media Player](https://github.com/PRProd/HA-Firemote/wiki/Supported-Devices#roku)
+ * [Xiaomi](https://github.com/PRProd/HA-Firemote/wiki/Supported-Devices#xiaomi)
+
 ### Devices Not Officially Supported by Firemote
 If you own a device that **IS** in one of the families listed above, but that device does not yet have official Firemote support, then I invite you to open a new [Device Support Request](https://github.com/PRProd/HA-Firemote/issues/new?assignees=PRProd&labels=New+Device+Support%2Cenhancement&projects=&template=device_support_request.yaml&title=%5BNew+Device+Support%5D%3A+)
 
