@@ -53,7 +53,7 @@ If your device is listed here, and is not yet officially supported by Firemote, 
 ## Fire TV Cube
 * [Fire TV Cube - 3rd Gen (2022)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Cube---3rd-Gen-(2022)) - **Supported**
 * [Fire TV Cube - 2nd Gen (2019)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Cube---2nd-Gen-(2019)) - **Supported**
-* [Fire TV Cube - 1st Gen (2018)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Cube---1st-Gen-(2018)) - **Coming Soon**
+* [Fire TV Cube - 1st Gen (2018)](https://github.com/PRProd/HA-Firemote/wiki/Fire-TV-Cube---1st-Gen-(2018))
 
 <br>
 <br>
@@ -92,7 +92,7 @@ If your device is listed here, and is not yet officially supported by Firemote, 
 If your onn. device is not yet officially supported by Firemote, we'd love to hear from you!  A few minutes of your time will allow for proper support of your device, and also help everyone else who has the same thing!  Click on the [Issues](https://github.com/PRProd/HA-Firemote/issues) button on the top of this page, click 'New Issue' and then click the "Get Started" button next to the "Device Support Request" option.  Your help is VERY appreciated!
 
 ## Set Top Box
- - [onn. Google TV 4K Pro Streaming Device - (2024)](https://www.walmart.com/ip/5193222892) - **Coming Soon**
+ - [onn. Google TV 4K Pro Streaming Device - (2024)](https://www.walmart.com/ip/5193222892) - **Supported**
  - [onn. Google TV 4K Streaming Box - (2023)](https://github.com/PRProd/HA-Firemote/wiki/onn.-Google-TV-4K-Streaming-Box-(2023)) - **Supported**
 
 <br>
