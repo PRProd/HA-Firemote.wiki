@@ -282,7 +282,7 @@ Inside the const **fastappchoices** is a JSON structure that defines a button.  
       "button": "{value}",
       "friendlyName": "{value}",
       "className": "{value}",
-      "deviceFamily": ["amazon-fire", "apple-tv", "chromecast", "nvidia-shield", "xiaomi"],
+      "deviceFamily": ["amazon-fire", "apple-tv", "chromecast", "homatics", "nvidia-shield", "onn", "roku", "xiaomi"],
       "amazon-fire": {
           "appName": "{value}",
           "androidName": "{value}",
@@ -295,10 +295,24 @@ Inside the const **fastappchoices** is a JSON structure that defines a button.  
           "androidName": "{value}",
           "adbLaunchCommand": "{value}",
       },
+      "homatics": {
+          "appName": "{value}",
+          "androidName": "{value}",
+          "adbLaunchCommand": "{value}",
+      },
       "nvidia-shield": {
           "appName": "{value}",
           "androidName": "{value}",
           "adbLaunchCommand": "{value}",
+      },
+      "onn": {
+          "appName": "{value}",
+          "androidName": "{value}",
+          "adbLaunchCommand": "{value}",
+      },
+      "roku": {
+          "appName": "{value}",
+          "app-id": {integer value},
       },
       "xiaomi": {
           "appName": "{value}",
@@ -315,7 +329,7 @@ Inside the const **fastappchoices** is a JSON structure that defines a button.  
 | deviceFamily | Array value containing one or more of the example values listed above. Any device family listed here MUST have a corresponding key below |
 | appName      | The **source:** attribute found in Home Assistant developer tools when this app is active |
 | androidName  | For Android Devices Only<br>The **app_id:** attribute found in Home Assistant developer tools when this app is active, typically the same as appName |
-| adbLaunchCommand | For Android Devices Only<br>Optional, but recommended for speed<br>An ADB shell command that will launch this app, typically beginning with `adb shell am start -n ` followed by a value found from the output of following the directions [here](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests#for-fire-tv-chromecast-nvidia-shield-xiaomi-mi-and-other-android-based-devices)|
+| adbLaunchCommand | For Android Devices Only<br>Optional, but recommended for speed<br>An ADB shell command that will launch this app, typically beginning with `adb shell am start -n ` followed by a value found from the output of following [these directions](https://github.com/PRProd/HA-Firemote/wiki/Providing-Details-for-App-Launcher-Requests#for-fire-tv-chromecast-nvidia-shield-xiaomi-mi-and-other-android-based-devices).  For a more in depth description, please read the wiki article [How to write an ADB command to launch an app](https://github.com/PRProd/HA-Firemote/wiki/How-to-write-an-ADB-command-to-launch-an-app)|
 
 Inside the static **styles** scroll down until you see app names listed, then continue scrolling to where your **className** would fit _alphabetically_ in the list.  Insert a small CSS block describing the background of the button
 ```css
