@@ -69,12 +69,13 @@ If your device is listed here, and is not yet officially supported by Firemote, 
 <br>
 
 # Homatics
-
+ * [Homatics Box R 4K Plus](https://github.com/PRProd/HA-Firemote/wiki/Homatics-Box-R-4K-Plus) - **Supported**
+ * Dune HD Box R 4K Plus - **Supported**
 <br>
 <br>
 
 # NVIDIA Shield
-
+Updated product list found at [https://www.nvidia.com/en-us/shield/](https://www.nvidia.com/en-us/shield/)<br>
 <br>
 <br>
 
