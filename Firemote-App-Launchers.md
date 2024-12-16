@@ -64,11 +64,13 @@ Options:
 | curiosity-stream       | Curiosity Stream                | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cyberghost             | CyberGhost VPN                  | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | daily-wire             | Daily Wire                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| dakboard               | DAKboard                        | ✓ |   |   |   |   |   |   |   |
 | dazn                   | DAZN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | deezer                 | Deezer                          |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | defsquid               | DefSquid                        | ✓ |   |   |   |   |   |   |   |
 | directv-stream         | DIRECTV stream                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | discovery-plus         | Discovery +                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| discovery-plus-alt     | Discovery+ (alt)                | ✓ |   |   |   |   |   |   |   |
 | dish-anywhere          | Dish Anywhere                   | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | disney-plus            | Disney +                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | disney-plus-hotstar    | Disney + hotstar                | ✓ |   |   |   |   |   |   |   |
@@ -125,6 +127,7 @@ Options:
 | internet-silk-browser  | internet (Silk Browser)         | ✓ |   |   |   |   |   |   |   |
 | i-play-tv              | iPlayTV                         |   | ✓ |   |   |   |   |   |   |
 | iptv-camera-viewer-ipcams | IP Camera Viewer - IPCams    |   | ✓ |   |   |   |   |   |   |
+| iptv-camera-viewer-basic | IP Camera Viewer - Basic      |   |   |   |   |   |   | ✓ |   |
 | iptv-camera-viewer-pro | IP Camera Viewer - Pro          |   |   |   |   |   |   | ✓ |   |
 | iptv-extreme-pro       | IPTV Extreme Pro                | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | iptv-smarters-pro      | IPTV Smarters Pro               | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -142,13 +145,13 @@ Options:
 | kayo                   | Kayo Sports (AU)                | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | kexp-tv-stream         | KEXP TV Stream                  |   | ✓ |   |   |   |   |   |   |
 | kinopub                | Kinopub                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
-| КиноПоиск              | КиноПоиск                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| КиноПоиск              | КиноПоиск                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | КиноПоиск-Яндекс-tb    | КиноПоиск Яндекс ТВ             |   |   |   |   |   |   |   | ✓ |
 | kodi                   | Kodi                            | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | kpn-itv                | KPN iTV                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | lazymedia-deluxe       | LAZYMEDIA DELUXE                | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | live-channels          | Live Channels                   |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| magenta-tv             | Magenta TV                      | ✓ | ✓ |   |   | ✓ |   |   | ✓ |
+| magenta-tv             | Magenta TV                      | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
 | max                    | Max                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | max-player             | MaxPlayer                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | mediaset-infinity      | Mediaset Infinity               | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -182,6 +185,7 @@ Options:
 | nostv                  | NOSTV                           | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | nova-video-player      | Nova Video Player               | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | now-tv                 | Now                             | ✓ | ✓ |   |   |   |   | ✓ |   |
+| now-tv-it              | NOW (IT)                        | ✓ |   |   |   |   |   |   |   |
 | npo                    | NPO (NL)                        |   | ✓ | ✓ |   | ✓ | ✓ |   | ✓ |
 | nrk-tv                 | NRK TV                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | odeon-vod              | ODEON VOD                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -224,6 +228,7 @@ Options:
 | salt-tv                | Salt.tv                         |   | ✓ |   |   |   |   |   |   |
 | sbs-on-demand          | SBS On Demand (AU)              | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | screencloud            | ScreenCloud                     | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| seasons4u              | Seasons4U                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | seven-plus             | 7plus (AU)                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | seznam                 | Seznam.cz                       |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | shahid                 | Shahid                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -290,6 +295,7 @@ Options:
 | towis-x-pro            | towis X pro                     | ✓ |   |   |   |   |   |   |   |
 | triller-tv             | TrillerTV                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | tubi                   | tubi                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| tv-browser             | TV Browser                      |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tv-vlaanderen          | TV VLAANDEREN (BE)              |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tv2-play               | TV 2 Play                       |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tv2-play-norway        | TV 2 Play (Norway)              |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
