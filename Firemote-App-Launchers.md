@@ -68,6 +68,7 @@ Options:
 | dazn                   | DAZN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | deezer                 | Deezer                          |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | defsquid               | DefSquid                        | ✓ |   |   |   |   |   |   |   |
+| dgo                    | DGO                             | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | directv-stream         | DIRECTV stream                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | discovery-plus         | Discovery +                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | discovery-plus-alt     | Discovery+ (alt)                | ✓ |   |   |   |   |   |   |   |
@@ -151,6 +152,7 @@ Options:
 | kpn-itv                | KPN iTV                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | lazymedia-deluxe       | LAZYMEDIA DELUXE                | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | live-channels          | Live Channels                   |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| magenta-sport          | Magenta Sport                   | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | magenta-tv             | Magenta TV                      | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
 | max                    | Max                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | max-player             | MaxPlayer                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -203,6 +205,7 @@ Options:
 | pbs                    | PBS                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | pbs-kids-video         | PBS KIDS Video                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | peacock                | Peacock                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| peivo-media            | Peivo Media                     |   |   |   |   |   |   | ✓ |   |
 | philo                  | philo                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | planetapl-tv           | PlanetaPL TV                    | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | plex                   | Plex                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -239,7 +242,7 @@ Options:
 | sky-go                 | Sky Go                          |   | ✓ |   |   |   |   |   |   |
 | sky-news               | Sky News                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | sky-plus-br            | Sky + (BR)                      |   |   | ✓ |   |   |   |   |   |
-| sky-showtime           | Skyshowtime                     | ✓ | ✓ |   |   |   |   |   |   |
+| sky-showtime           | Skyshowtime                     | ✓ | ✓ |   | ✓ | ✓ |   |   |   |
 | sky-sport-now          | Sky Sport Now                   | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | sky-q                  | Sky Q                           |   | ✓ |   |   |   |   |   |   |
 | skylink-sk             | Skylink SK                      |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -277,6 +280,7 @@ Options:
 | tablo-tv               | Tablo TV                        | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | tailscale              | Tailscale                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tbs                    | tbs                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| teleboy-tv             | Teleboy TV                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | telenet-tv             | Telenet TV (BE)                 | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | telia-play             | Telia Play                      |   | ✓ |   |   |   |   |   |   |
 | telia-play-sweden      | Telia Play (Sweden)             | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
