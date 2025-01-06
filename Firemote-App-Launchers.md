@@ -9,8 +9,10 @@ Options:
 | air-screen             | Air Screen                      | ✓ |   |   |   |   |   |   |   |
 | all-4                  | ALL4                            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | allente                | Allente                         |   | ✓ |   |   |   |   |   |   |
+| altibox                | altibox                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | amazon-music           | Amazon Music                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | amc-plus               | AMC+                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| angel-studios          | Angel Studios                   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | apollo-group-tv        | Apollo Group TV                 | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | app-opener             | App Opener                      | ✓ |   |   |   |   |   |   |   |
 | apple-appstore         | Apple App Store                 |   | ✓ |   |   |   |   |   |   |
@@ -93,6 +95,7 @@ Options:
 | fioptics-plus          | Fioptics+                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | firetv-store           | FireTV Store                    | ✓ |   |   |   |   |   |   |   |
 | flash                  | Flash                           |   | ✓ |   |   |   |   |   |   |
+| flo-sports             | FloSports                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | flow                   | flow                            | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | fotoo                  | fotoo                           | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | fox-business           | Fox Business                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -154,6 +157,7 @@ Options:
 | live-channels          | Live Channels                   |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | magenta-sport          | Magenta Sport                   | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | magenta-tv             | Magenta TV                      | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
+| magistv                | MagisTV                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | max                    | Max                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | max-player             | MaxPlayer                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | mediaset-infinity      | Mediaset Infinity               | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -224,6 +228,7 @@ Options:
 | retroarch              | RetroArch                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | rocket-launcher-btn    | Rocket App Launcher             |   |   |   | ✓ |   |   |   |   |
 | roku-channel           | Roku Channel                    | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| rtl-play-for-tv        | RTLPlay for TV                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | rtl-plus               | RTL+                            | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | rtl-plus-hungary       | RTL+ Magyarország               | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | rumble                 | rumble                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -333,17 +338,19 @@ Options:
 | wow                    | WOW                             | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
 | xciptv-player          | XCIPTV Player                   | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | xfinityStream          | Xfinity Stream                  | ✓ | ✓ |   | ✓ | ✓ |   | ✓ |   |
+| yes-plus               | yes+                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | youcine                | YouCine                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | youtube                | YouTube                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | youtubekids            | YouTube Kids                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | youtube-revanced       | YouTube ReVanced                | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
 | youtubeTV              | YouTube TV                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| zattoo                 | Zattoo                          | ✓ |   |   |   |   |   |   |   |
+| zattoo                 | Zattoo                          | ✓ | ✓ |   |   |   |   |   |   |
 | zdf-heute              | ZDFheute                        | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | zdf-mediathek          | ZDF Mediathek                   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | ziggo-go               | Ziggo Go                        | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | zinema-5-0             | ZINEMA 5.0                      | ✓ |   |   |   |   |   |   |   |
 | zwift                  | Zwift                           |   | ✓ |   |   |   |   |   |   |
+| function-app-manage    | Manage Installed Apps Shortcut  | ✓ |   |   |   |   |   |   |   |
 | function-app-switch    | Built-in App Switcher           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | function-check-for-os-update | Checks for OS Update      |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | function-control-center | Apple Control Center           |   | ✓ |   |   |   |   |   |   |
