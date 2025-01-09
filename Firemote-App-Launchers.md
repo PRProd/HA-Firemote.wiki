@@ -46,6 +46,7 @@ Options:
 | btv-app                | btvApp                          | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | byutv                  | BYUtv                           |   | ✓ |   |   |   |   |   |   |
 | canal-plus             | CANAL+                          | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| cartoon-network        | Cartoon Network                 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cbs-sports             | CBS Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cctv-viewer            | CCTV Viewer                     |   | ✓ |   |   |   |   |   |   |
 | cgates-tv              | Cgates TV                       | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
@@ -72,6 +73,7 @@ Options:
 | defsquid               | DefSquid                        | ✓ |   |   |   |   |   |   |   |
 | dgo                    | DGO                             | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | directv-stream         | DIRECTV stream                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| dirtvision             | DIRTVision                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | discovery-plus         | Discovery +                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | discovery-plus-alt     | Discovery+ (alt)                | ✓ |   |   |   |   |   |   |   |
 | dish-anywhere          | Dish Anywhere                   | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -104,6 +106,7 @@ Options:
 | fox-sports             | FOX Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | foxtel-au              | foxtel (AU)                     | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | france-tv              | france.tv                       | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| free-tv                | FreeTV                          | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | freecast               | Freecast                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | freevee                | freevee                         | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ | ✓ |
 | freeview-play          | Freeview Play                   | ✓ |   |   |   |   |   |   |   |
@@ -130,6 +133,7 @@ Options:
 | infuse                 | Infuse                          |   | ✓ |   |   |   |   |   |   |
 | internet-silk-browser  | internet (Silk Browser)         | ✓ |   |   |   |   |   |   |   |
 | i-play-tv              | iPlayTV                         |   | ✓ |   |   |   |   |   |   |
+| ip-cam-viewer-free     | IP Cam Viewer Free              | ✓ |   |   |   |   |   |   |   |
 | iptv-camera-viewer-ipcams | IP Camera Viewer - IPCams    |   | ✓ |   |   |   |   |   |   |
 | iptv-camera-viewer-basic | IP Camera Viewer - Basic      |   |   |   |   |   |   | ✓ |   |
 | iptv-camera-viewer-pro | IP Camera Viewer - Pro          |   |   |   |   |   |   | ✓ |   |
@@ -261,8 +265,9 @@ Options:
 | sony-liv               | Sony LIV                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | spacedesk-display      | spacedesk - USB                 | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sparkle-tv             | Sparkle TV                      | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| spectrum-tv            | Spectrum TV                     |   | ✓ |   |   |   |   |   |   |
+| spectrum-tv            | Spectrum TV                     |   | ✓ |   |   |   |   | ✓ |   |
 | sportsnet              | Sportsnet+                      | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| sport-tv               | sport tv                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | spotify                | Spotify                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | stan                   | Stan (AU)                       | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | startup-show           | Startup Show                    |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
