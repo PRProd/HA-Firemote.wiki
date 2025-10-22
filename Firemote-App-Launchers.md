@@ -45,6 +45,7 @@ Options:
 | britbox                | BritBox                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | btv-app                | btvApp                          | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | byutv                  | BYUtv                           |   | ✓ |   |   |   |   |   |   |
+| caiway-tv              | Caiway TV                       |   | ✓ |   |   | ✓ |   |   |   |
 | canal-plus             | CANAL+                          | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cartoon-network        | Cartoon Network                 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | cbs-sports             | CBS Sports                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -71,7 +72,7 @@ Options:
 | dazn                   | DAZN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | deezer                 | Deezer                          |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | defsquid               | DefSquid                        | ✓ |   |   |   |   |   |   |   |
-| dgo                    | DGO                             | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| dgo                    | DGO                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | directv-stream         | DIRECTV stream                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | dirtvision             | DIRTVision                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | discovery-plus         | Discovery +                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -124,6 +125,7 @@ Options:
 | hdhomerun              | HDHomeRun                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | hdo-box                | HDO Box                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | helix-tv               | Helix TV                        | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| history-vault          | History Vault                   | ✓ | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | home-assistant         | Home Assistant                  | ✓ |   |   |   |   |   |   |   |
 | hulu                   | Hulu                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ibo-player-pro         | Ibo Player Pro                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -158,6 +160,7 @@ Options:
 | kodi                   | Kodi                            | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | kpn-itv                | KPN iTV                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | lazymedia-deluxe       | LAZYMEDIA DELUXE                | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| legacy-tablo           | Legacy Tablo                    |   | ✓ |   |   |   |   |   |   |
 | live-channels          | Live Channels                   |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | magenta-sport          | Magenta Sport                   | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | magenta-tv             | Magenta TV                      | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
@@ -169,7 +172,7 @@ Options:
 | meo-go                 | MEO Go                          | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
 | mitele                 | MiTele                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | mlb                    | MLB                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| molotov                | Molotov                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| molotov                | Molotov                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | moonlight-game-streaming | Moonlight Game Streaming      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | movistar-plus          | Movistar Plus+                  | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | mrmc                   | MrMC                            |   |   |   |   | ✓ |   |   | ✓ |
@@ -206,6 +209,7 @@ Options:
 | orange-tv-fr           | Orange TV (FR)                  | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | ott-navigator          | OTT Navigator                   | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | oqee-by-free           | OQEE by Free (FR)               | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
+| orf-on                 | ORF ON                          | ✓ | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | pandora                | Pandora                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | paramount-plus         | Paramount+                      | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | paramount-plus-de      | Paramount+ (alt)                | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
@@ -311,6 +315,7 @@ Options:
 | tubi                   | tubi                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | tv-browser             | TV Browser                      |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tv-vlaanderen          | TV VLAANDEREN (BE)              |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| tv-2go                 | TV-2GO                          |   |   |   | ✓ | ✓ | ✓ |   | ✓ |
 | tv2-play               | TV 2 Play                       |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tv2-play-norway        | TV 2 Play (Norway)              |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | tv4-play               | TV4 Play                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -338,6 +343,7 @@ Options:
 | watch-it               | WATCH IT                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | watched                | WATCHED                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | weyd                   | weyd                            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| willow                 | Willow                          | ✓ | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | windscribe-vpn         | Windscribe VPN                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | wireguard              | WireGuard                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | wow                    | WOW                             | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
