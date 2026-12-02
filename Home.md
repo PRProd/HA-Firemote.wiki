@@ -121,12 +121,12 @@ Please keep in mind that in order to add your device request to the Firemote car
 Since it is expensive for me to personally purchase, evaluate, and develop support for all of your device requests, I've set up an [Amazon Wish List (US)](https://www.amazon.com/hz/wishlist/ls/2UDS10RPJ6F5K?ref_=wl_share) and an [Amazon Wish List (DE)](https://www.amazon.de/hz/wishlist/ls/HFABU3R70GWE?ref_=wl_share) for any of you who are feeling incredibly generous and want to send me something that I don't already own.  
 ***
 ### App/Function Launcher Buttons
-The availability of applications can vary by region and from device to device.  Currently, Firemote supports **OVER 360** unique launcher buttons for applications, device input switching, and special device features.  The majority of these options were added by community request.
+The availability of applications can vary by region and from device to device.  Currently, Firemote supports **391** unique launcher buttons for applications, device input switching, and special device features.  The majority of these options were added by community request.
 <br><br>
 #### Existing Buttons
 The list of Firemote buttons is growing every day!
 
-A complete list of **over 330** app launcher buttons, **more than 25** device specific input and function buttons, and their supported devices [can be found here](https://github.com/PRProd/HA-Firemote/wiki/Firemote-App-Launchers).
+A complete list of **362** app launcher buttons, **29** device specific input and function buttons, and their supported devices [can be found here](https://github.com/PRProd/HA-Firemote/wiki/Firemote-App-Launchers).
 <br><br>
 #### Request a New Button
 Do you have an app that you'd like to launch from Firemote, but it's not yet available?  No problem!  This is the BEST way to get your app shortcut added quickly:

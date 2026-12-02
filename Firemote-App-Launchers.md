@@ -25,13 +25,12 @@ Options:
 | apple-tv-music         | Apple Music                     |   | ✓ |   |   |   |   | ✓ |   |
 | apple-tv-photos        | Photos                          |   | ✓ |   |   |   |   |   |   |
 | apple-tv-podcasts      | Podcasts                        |   | ✓ |   |   |   |   |   |   |
-| apple-tv-shows         | TV Shows                        |   | ✓ |   |   |   |   |   |   |
+| apple-tv-tvshows       | Apple TV Shows - iTunes         |   | ✓ |   |   |   |   |   |   |
 | architv-for-archillect | ArchiTV for Archillect          | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | ard-mediathek          | ARD Mediathek                   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | aptv                   | APTV                            |   | ✓ |   |   |   |   |   |   |
 | arte                   | ARTE                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | babytv                 | BabyTV                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| bally-sports           | Bally Sports                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | b-tv                   | B tv                            |   | ✓ |   |   |   |   |   |   |
 | b-tv-fr                | B.tv (fr)                       |   | ✓ |   |   |   |   |   |   |
 | bbc-iplayer            | BBC iPlayer (UK)                | ✓ | ✓ | ✓ |   | ✓ |   | ✓ |   |
@@ -57,6 +56,7 @@ Options:
 | cinema-hd-v2           | Cinema HD V2                    | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cinema-hd-v3           | Cinema HD V3                    | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | claro-tv-plus          | Claro tv+                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| clipious               | Clipious                        | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cloudstream            | Cloudstream                     | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cloudstream-prerelease | Cloudstream prerelease          | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | cnn                    | CNN                             | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -93,8 +93,9 @@ Options:
 | ertflix                | ERT FLIX                        |   |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | espn                   | ESPN                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | f-droid                | F-Droid                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
-| f1-tv                  | Fandango at Home                | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| fandango-at-home       | F1 TV                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| f1-tv                  | F1 TV                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| fandango-at-home       | Fandango at Home                | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| fanduel-sports-network | FanDuel Sports Network          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | fioptics-plus          | Fioptics+                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | firetv-store           | FireTV Store                    | ✓ |   |   |   |   |   |   |   |
 | flash                  | Flash                           |   | ✓ |   |   |   |   |   |   |
@@ -115,17 +116,17 @@ Options:
 | gcn-plus               | GCN+                            | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | geforce-now            | GEFORCE NOW                     |   |   |   |   | ✓ |   |   |   |
 | globoplay              | Globoplay                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| go3-estonia            | Go3 Estonia                     | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
-| go-play                | GOPLAY                          | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| go3-estonia            | Go3 Estonia                     |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| go-play                | GO PLAY (BE)                    | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | go-tv                  | GO TV                           | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | google-play-store      | Google Play Store               |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | greek-tv-live-and-radio-player | Greek TV Live & Radio Player |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | hayu                   | Hayu                            |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| hbo-max                | HBO Max - Netherlands           | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
+| hbo-max                | HBO Max - Denmark/Netherlands   | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
 | hdhomerun              | HDHomeRun                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | hdo-box                | HDO Box                         | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | helix-tv               | Helix TV                        | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| history-vault          | History Vault                   | ✓ | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
+| history-vault          | History Vault                   | ✓ | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ |
 | home-assistant         | Home Assistant                  | ✓ |   |   |   |   |   |   |   |
 | hulu                   | Hulu                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | ibo-player-pro         | Ibo Player Pro                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -136,21 +137,21 @@ Options:
 | internet-silk-browser  | internet (Silk Browser)         | ✓ |   |   |   |   |   |   |   |
 | i-play-tv              | iPlayTV                         |   | ✓ |   |   |   |   |   |   |
 | ip-cam-viewer-free     | IP Cam Viewer Free              | ✓ |   |   |   |   |   |   |   |
-| iptv-camera-viewer-ipcams | IP Camera Viewer - IPCams    |   | ✓ |   |   |   |   |   |   |
-| iptv-camera-viewer-basic | IP Camera Viewer - Basic      |   |   |   |   |   |   | ✓ |   |
-| iptv-camera-viewer-pro | IP Camera Viewer - Pro          |   |   |   |   |   |   | ✓ |   |
+| ip-camera-viewer-ipcams   | IP Camera Viewer - IPCams    |   | ✓ |   |   |   |   |   |   |
+| ip-camera-viewer-basic   | IP Camera Viewer - Basic      |   |   |   |   |   |   | ✓ |   |
+| ip-camera-viewer-pro   | IP Camera Viewer - Pro          |   |   |   |   |   |   | ✓ |   |
 | iptv-extreme-pro       | IPTV Extreme Pro                | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | iptv-smarters-pro      | IPTV Smarters Pro               | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | iptvx                  | IPTVX                           |   | ✓ |   |   |   |   |   |   |
 | ipvanish               | IPVanish VPN                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | iqiyi                  | iQIYI                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| itvx                   | ITVX                            | ✓ | ✓ | ✓ |   | ✓ |   | ✓ |   |
+| itvx                   | ITVX                            | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |   |
 | israel-station         | Israel Station                  | ✓ |   | ✓ | ✓ | ✓ |   | ✓ | ✓ |
 | iVysílání-České-televize | iVysílání                     |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | jd-farag               | JD Farag                        |   | ✓ |   |   |   |   | ✓ |   |
 | jellyfin               | Jellyfin                        | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | JioCinema              | JioCinema                       | ✓ |   |   | ✓ |   |   |   |   |
-| joyn                   | Joyn                            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| joyn                   | Joyn                            | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | justwatch-streaming-guide | JustWatch - Streaming Guide  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | kayo                   | Kayo Sports (AU)                | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | kexp-tv-stream         | KEXP TV Stream                  |   | ✓ |   |   |   |   |   |   |
@@ -198,7 +199,7 @@ Options:
 | nostv                  | NOSTV                           | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | nova-video-player      | Nova Video Player               | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | now-tv                 | Now                             | ✓ | ✓ |   |   |   |   | ✓ |   |
-| now-tv-it              | NOW (IT)                        | ✓ |   |   |   |   |   |   |   |
+| now-tv-it              | NOW (IT)                        | ✓ |   |   |   |   |   |   | ✓ |
 | npo                    | NPO (NL)                        |   | ✓ | ✓ |   | ✓ | ✓ |   | ✓ |
 | nrk-tv                 | NRK TV                          | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | odeon-vod              | ODEON VOD                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -225,14 +226,14 @@ Options:
 | poda-tv                | PODA.tv                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | prime-video            | Prime Video                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | private-internet-access | Private Internet Access        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| proximus-pickx         | Proximus Pick                   |   | ✓ |   |   |   |   |   |   |
+| proximus-pickx         | Proximus Pickx                  |   | ✓ |   |   |   |   |   |   |
 | purple-cheetah         | Purple Cheetah                  | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | qmusic-be              | Qmusic-BE                       |   | ✓ |   |   |   |   |   |   |
 | radio-paradise         | Radio Paradise                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | radioplayer-uk         | Radioplayer (UK)                | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | raiplay                | RaiPlay (IT)                    | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | red-bull-tv            | Red Bull TV                     | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| redplay                | RedPlay                         | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| redplay                | RedPlay Live                    | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | retroarch              | RetroArch                       | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | rocket-launcher-btn    | Rocket App Launcher             |   |   |   | ✓ |   |   |   |   |
 | roku-channel           | Roku Channel                    | ✓ |   | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
@@ -256,12 +257,12 @@ Options:
 | sky-news               | Sky News                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | sky-plus-br            | Sky + (BR)                      |   |   | ✓ |   |   |   |   |   |
 | sky-showtime           | Skyshowtime                     | ✓ | ✓ |   | ✓ | ✓ |   |   |   |
-| sky-sport-now          | Sky Sport Now                   | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
+| sky-sport-now          | Sky Sport Now (NZ)              | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | sky-q                  | Sky Q                           |   | ✓ |   |   |   |   |   |   |
 | skylink-sk             | Skylink SK                      |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sling                  | Sling                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| smart-tube-next        | Smart Tube Next                 | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
-| smart-tube-next-beta   | Smart Tube Next Beta            | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
+| smart-tube-next        | SmartTube                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| smart-tube-next-beta   | SmartTube Beta                  | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | smart-tv-client-for-twitch | SmartTV Client for Twitch   | ✓ |   | ✓ | ✓ | ✓ |   |   | ✓ |
 | smarters-pro           | Smarters Pro                    |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | snappier-iptv          | Snappier IPTV                   |   | ✓ |   |   |   |   |   |   |
@@ -274,8 +275,8 @@ Options:
 | sport-tv               | sport tv                        | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | spotify                | Spotify                         | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | stan                   | Stan (AU)                       | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
-| startup-show           | Startup Show                    |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| startup-show-tv        | Startup Show                    | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| startup-show           | StartupShow                     |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
+| startup-show-tv        | Startup Show TV                 | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | starz                  | Starz                           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | steam-link             | Steam Link                      |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | sting-tv               | STINGTV / STING+                |   | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -346,7 +347,8 @@ Options:
 | willow                 | Willow                          | ✓ | ✓ |   | ✓ | ✓ | ✓ |   | ✓ |
 | windscribe-vpn         | Windscribe VPN                  | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | wireguard              | WireGuard                       | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
-| wow                    | WOW                             | ✓ |   | ✓ |   | ✓ |   |   | ✓ |
+| wnba                   | WNBA                            | ✓ | ✓ |   |   |   |   | ✓ |   |
+| wow                    | WOW                             | ✓ | ✓ | ✓ |   | ✓ |   |   | ✓ |
 | xciptv-player          | XCIPTV Player                   | ✓ | ✓ | ✓ | ✓ | ✓ |   |   | ✓ |
 | xfinityStream          | Xfinity Stream                  | ✓ | ✓ |   | ✓ | ✓ |   | ✓ |   |
 | yes-plus               | yes+                            | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -365,7 +367,7 @@ Options:
 | function-app-switch    | Built-in App Switcher           | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | function-check-for-os-update | Checks for OS Update      |   |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | function-control-center | Apple Control Center           |   | ✓ |   |   |   |   |   |   |
-| function-find-my-remote | Remote Locator                 |   |   |   |   | ✓ |   | ✓ |   |
+| function-find-my-remote | Remote Locator                 |   |   |   |   | ✓ | ✓ | ✓ |   |
 | function-volume-up     | Volume + for Roku               |   |   |   |   |   |   | ✓ |   |
 | function-volume-down   | Volume - for Roku               |   |   |   |   |   |   | ✓ |   |
 | function-captions      | Captions Menu (if applicable)   | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
@@ -374,7 +376,7 @@ Options:
 | function-mute          | Mutes your device               | ✓ |   |   |   | ✓ |   | ✓ | ✓ |
 | function-next          | Apple TV 'Next' Button          |   | ✓ |   |   |   |   |   |   |
 | function-previous      | Apple TV 'Previous' Button      |   | ✓ |   |   |   |   |   |   |
-| function-reboot        | Reboots your device             | ✓ |   | ✓ |   | ✓ | ✓ |   | ✓ |
+| function-reboot        | Reboots your device             | ✓ |   | ✓ | ✓ | ✓ | ✓ |   | ✓ |
 | function-recents       | Open or exit from recent apps   |   |   |   | ✓ |   |   |   |   |
 | function-search        | Apple TV 'Search' Button        |   | ✓ |   |   |   |   |   |   |
 | function-search-googletv | Search with Google            |   |   |   | ✓ |   | ✓ |   |   |
